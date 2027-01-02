@@ -1,0 +1,15 @@
+{
+  "bake":{"resolution":512,"seed":728,"bit_depth":8,"ao_samples":1,"ao_radius":0.004,"edge_width":0.0004},
+  "materials":[{"id":"print","self_ao_only":true,"color":[40,38,30],"roughness":0.46,
+    "graph":{"nodes":{
+      "p":{"op":"local_mm"},
+      "frame":{"op":"project","coord":"p","origin":[0,0,0],"u":[0.8,-0.6,0],"v":[0.6,0.8,0]},
+      "marks":{"op":"repeat","coord":"frame","pitch":[11,11],"count":[3,3],"seed":18},
+      "edge":{"op":"sdf2d","coord":"marks","shape":"rounded_rect","size":[4,4],"radius":2},
+      "off":{"op":"smooth","input":"edge","range":[-0.25,0.25]},
+      "ink":{"op":"color","srgb":[40,198,205]},
+      "paper":{"op":"color","srgb":[40,38,30]},
+      "mix":{"op":"mix","a":"ink","b":"paper","mask":"off"}
+    },"outputs":{"base_color":"mix"}}}],
+  "parts":[{"part_id":"plate","material":"print","shape":{"type":"box","size":[0.1,0.06,0.003]}}]
+}

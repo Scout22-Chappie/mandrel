@@ -1,0 +1,477 @@
+{
+  "grade": "character",
+  "studio_yaw_deg": 24,
+  "humanoid": {
+    "stature_mm": 1756,
+    "shoulder_width_mm": 424,
+    "chest_scale": 1,
+    "head": {
+      "width_mm": 154,
+      "occiput_depth_mm": 106,
+      "chin_mm": 1520,
+      "eye_spacing_mm": 63,
+      "orbit_depth_mm": 9,
+      "nose_projection_mm": 21,
+      "mouth_width_mm": 49
+    },
+    "hands": {
+      "opposition_deg": 47,
+      "spread": 1,
+      "length_scale": 1
+    },
+    "hair": {
+      "counts": [
+        16,
+        18,
+        16
+      ],
+      "fringe_mm": 0,
+      "sweep": 0.4,
+      "seed": 307
+    },
+    "uniform": {
+      "ease_mm": 24,
+      "strap_width_mm": 32,
+      "strap_offset_mm": 0,
+      "pocket_x_mm": 132,
+      "fold_depth_mm": 4
+    },
+    "idle": {
+      "chest_deg": 2,
+      "head_turn_deg": 6,
+      "flexion_deg": [
+        10,
+        19,
+        9
+      ]
+    }
+  },
+  "bake": {
+    "resolution": 4096,
+    "seed": 83151,
+    "bit_depth": 8,
+    "ao_samples": 4,
+    "ao_radius": 0.046,
+    "atlas_ao_radius": {
+      "portrait": 0.019
+    },
+    "edge_width": 0.0012,
+    "min_chart_px": 3
+  },
+  "materials": [
+    {
+      "id": "dermis",
+      "color": [
+        196,
+        130,
+        100
+      ],
+      "roughness": 0.52,
+      "metallic": 0,
+      "finish": {
+        "id": "dermis_grain",
+        "pattern": "skin",
+        "period_mm": 1.4,
+        "relief_mm": 0.11,
+        "roughness_variation": 0.16
+      }
+    },
+    {
+      "id": "rose",
+      "color": [
+        161,
+        69,
+        52
+      ],
+      "roughness": 0.4,
+      "metallic": 0,
+      "finish": {
+        "id": "rose_grain",
+        "pattern": "leather",
+        "period_mm": 0.88,
+        "relief_mm": 0.06,
+        "roughness_variation": 0.12
+      }
+    },
+    {
+      "id": "nail",
+      "color": [
+        231,
+        161,
+        139
+      ],
+      "roughness": 0.33,
+      "metallic": 0,
+      "finish": {
+        "id": "nail_grain",
+        "pattern": "brushed",
+        "period_mm": 0.71,
+        "relief_mm": 0.045,
+        "roughness_variation": 0.14
+      }
+    },
+    {
+      "id": "sclera",
+      "color": [
+        237,
+        222,
+        199
+      ],
+      "roughness": 0.29,
+      "metallic": 0,
+      "finish": {
+        "id": "sclera_grain",
+        "pattern": "iris",
+        "period_mm": 0.74,
+        "relief_mm": 0.15,
+        "roughness_variation": 0.13
+      }
+    },
+    {
+      "id": "cornea",
+      "color": [
+        206,
+        234,
+        240
+      ],
+      "roughness": 0.08,
+      "metallic": 0,
+      "opacity": 0.07
+    },
+    {
+      "id": "umber",
+      "color": [
+        66,
+        39,
+        34
+      ],
+      "roughness": 0.43,
+      "metallic": 0,
+      "finish": {
+        "id": "umber_grain",
+        "pattern": "hair",
+        "period_mm": 1.2,
+        "relief_mm": 0.09,
+        "roughness_variation": 0.16
+      }
+    },
+    {
+      "id": "auburn",
+      "color": [
+        117,
+        58,
+        35
+      ],
+      "roughness": 0.35,
+      "metallic": 0,
+      "finish": {
+        "id": "auburn_grain",
+        "pattern": "hair",
+        "period_mm": 0.94,
+        "relief_mm": 0.074,
+        "roughness_variation": 0.13
+      }
+    },
+    {
+      "id": "ripstop",
+      "color": [
+        222,
+        91,
+        37
+      ],
+      "roughness": 0.64,
+      "metallic": 0,
+      "finish": {
+        "id": "ripstop_grain",
+        "pattern": "cloth",
+        "period_mm": 3.2,
+        "relief_mm": 0.16,
+        "roughness_variation": 0.22
+      },
+      "patina": {
+        "id": "ripstop_trail",
+        "wear": 0.34,
+        "scratches": 0.32,
+        "dirt": 0.21,
+        "oil": 0.13,
+        "oxide": 0.08
+      },
+      "graph": {
+        "nodes": {
+          "p": {
+            "op": "local_mm"
+          },
+          "frame": {
+            "op": "project",
+            "coord": "p",
+            "origin": [
+              0,
+              1332,
+              0
+            ],
+            "u": [
+              -1,
+              0,
+              0
+            ],
+            "v": [
+              0,
+              1,
+              0
+            ]
+          },
+          "print": {
+            "op": "stencil",
+            "coord": "frame",
+            "text": "MRD-07",
+            "height": 35,
+            "spacing": 3,
+            "stroke": 4
+          },
+          "z": {
+            "op": "component",
+            "input": "p",
+            "axis": "z"
+          },
+          "front": {
+            "op": "smooth",
+            "input": "z",
+            "range": [
+              -66,
+              -54
+            ]
+          },
+          "mask": {
+            "op": "subtract",
+            "a": "one",
+            "b": "front"
+          },
+          "one": {
+            "op": "scalar",
+            "value": 1
+          },
+          "back": {
+            "op": "multiply",
+            "a": "mask",
+            "b": "print"
+          },
+          "ink": {
+            "op": "color",
+            "srgb": [
+              255,
+              224,
+              154
+            ]
+          },
+          "matte": {
+            "op": "scalar",
+            "value": 0.38
+          },
+          "foil": {
+            "op": "scalar",
+            "value": 0.16
+          }
+        },
+        "outputs": {
+          "metallic": "back"
+        },
+        "layers": [
+          {
+            "id": "transfer",
+            "blend": "mix",
+            "mask": "back",
+            "channels": {
+              "base_color": "ink",
+              "roughness": "matte",
+              "metallic": "foil"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "storm",
+      "color": [
+        36,
+        89,
+        96
+      ],
+      "roughness": 0.76,
+      "metallic": 0,
+      "finish": {
+        "id": "storm_grain",
+        "pattern": "cloth",
+        "period_mm": 2.8,
+        "relief_mm": 0.14,
+        "roughness_variation": 0.19
+      },
+      "patina": {
+        "id": "storm_trail",
+        "wear": 0.34,
+        "scratches": 0.32,
+        "dirt": 0.21,
+        "oil": 0.13,
+        "oxide": 0.08
+      }
+    },
+    {
+      "id": "thermal",
+      "color": [
+        226,
+        198,
+        139
+      ],
+      "roughness": 0.88,
+      "metallic": 0,
+      "finish": {
+        "id": "thermal_grain",
+        "pattern": "cloth",
+        "period_mm": 3.8,
+        "relief_mm": 0.21,
+        "roughness_variation": 0.22
+      }
+    },
+    {
+      "id": "rubber",
+      "color": [
+        45,
+        53,
+        64
+      ],
+      "roughness": 0.78,
+      "metallic": 0,
+      "finish": {
+        "id": "rubber_grain",
+        "pattern": "leather",
+        "period_mm": 2.6,
+        "relief_mm": 0.21,
+        "roughness_variation": 0.18
+      },
+      "patina": {
+        "id": "rubber_trail",
+        "wear": 0.34,
+        "scratches": 0.32,
+        "dirt": 0.21,
+        "oil": 0.13,
+        "oxide": 0.08
+      }
+    },
+    {
+      "id": "saddle",
+      "color": [
+        124,
+        70,
+        38
+      ],
+      "roughness": 0.46,
+      "metallic": 0,
+      "finish": {
+        "id": "saddle_grain",
+        "pattern": "leather",
+        "period_mm": 3,
+        "relief_mm": 0.21,
+        "roughness_variation": 0.16
+      },
+      "patina": {
+        "id": "saddle_trail",
+        "wear": 0.34,
+        "scratches": 0.32,
+        "dirt": 0.21,
+        "oil": 0.13,
+        "oxide": 0.08
+      }
+    },
+    {
+      "id": "ochre",
+      "color": [
+        245,
+        180,
+        67
+      ],
+      "roughness": 0.83,
+      "metallic": 0,
+      "finish": {
+        "id": "ochre_grain",
+        "pattern": "cloth",
+        "period_mm": 2,
+        "relief_mm": 0.14,
+        "roughness_variation": 0.2
+      }
+    },
+    {
+      "id": "fatigue",
+      "color": [
+        42,
+        72,
+        83
+      ],
+      "roughness": 0.74,
+      "metallic": 0,
+      "finish": {
+        "id": "fatigue_grain",
+        "pattern": "cloth",
+        "period_mm": 3,
+        "relief_mm": 0.18,
+        "roughness_variation": 0.21
+      },
+      "patina": {
+        "id": "fatigue_trail",
+        "wear": 0.34,
+        "scratches": 0.32,
+        "dirt": 0.21,
+        "oil": 0.13,
+        "oxide": 0.08
+      }
+    },
+    {
+      "id": "titanium",
+      "color": [
+        191,
+        188,
+        165
+      ],
+      "roughness": 0.26,
+      "metallic": 0.94,
+      "finish": {
+        "id": "titanium_grain",
+        "pattern": "brushed",
+        "period_mm": 2,
+        "relief_mm": 0.11,
+        "roughness_variation": 0.16
+      },
+      "patina": {
+        "id": "titanium_trail",
+        "wear": 0.34,
+        "scratches": 0.32,
+        "dirt": 0.21,
+        "oil": 0.13,
+        "oxide": 0.08
+      }
+    },
+    {
+      "id": "gunmetal",
+      "color": [
+        88,
+        110,
+        120
+      ],
+      "roughness": 0.38,
+      "metallic": 0.82,
+      "finish": {
+        "id": "gunmetal_grain",
+        "pattern": "brushed",
+        "period_mm": 1.7,
+        "relief_mm": 0.11,
+        "roughness_variation": 0.18
+      },
+      "patina": {
+        "id": "gunmetal_trail",
+        "wear": 0.34,
+        "scratches": 0.32,
+        "dirt": 0.21,
+        "oil": 0.13,
+        "oxide": 0.08
+      }
+    }
+  ]
+}

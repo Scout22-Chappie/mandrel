@@ -1,0 +1,3436 @@
+{
+  "seed": 6202,
+  "cases": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "hardware": true,
+  "timeout_s": 120,
+  "python": "3.15.3 (tags/v3.15.3:3c3c05e, Dec  8 2026, 12:38:11) [MSC v.1952 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "independent_holdout": "not_verified",
+  "client_sha256": {
+    "client.py": "df9f940c82f849dc76f1522396278b48294d4bbecdd646c5461dd55d603f8908",
+    "cases.py": "0d2f968830939592c82ef1df9717b6a6c4baa6297e71771b2fa17ef5f836c99a",
+    "case_assets.py": "d5c4dc57d4524d3bcc360b699d7214695f2d8d08833f75e34bd1215409135625",
+    "mgb_oracle.py": "6e9c5957083ae67a289c65a606e09f74bf153950eac2bc39435532e495689e42",
+    "integer_oracle.py": "438327e46d8554518de040d07a2d5aa2978dfd628a31dd2c8c5369491ae30328",
+    "exact_json.py": "30a4afc0352db50f5798963430115f08f5ebc62e45bcb3c33869b099c1668b1a",
+    "rational_math.py": "e359feb61d7bf017b29b1715deb78ec72f491a696acd3864ff900813dbbf2485"
+  },
+  "executable_sha256": "c84052e6483ff96fd93db82ca87342ee0e11de0f23923811a87ee063f5e5ad83",
+  "version": "mandrel 0.6.2",
+  "counts": {
+    "pass": 30
+  },
+  "stages": {
+    "geometry": {
+      "pass": 30
+    },
+    "fidelity": {
+      "pass": 30
+    },
+    "replay": {
+      "pass": 30
+    },
+    "reload": {
+      "pass": 30
+    },
+    "render": {
+      "pass": 30
+    },
+    "visual": {
+      "not_verified": 30
+    }
+  },
+  "results": [
+    {
+      "case": 1,
+      "status": "pass",
+      "elapsed_ns": 2533205800,
+      "attempt_count": 17,
+      "failure_count": 0,
+      "recoveries": 0,
+      "model": {
+        "path": "model.mgb",
+        "sha256": "2402c419e243cc802166158389e21ec75ce5bc05e8e96c4348db60ecf2152fe9"
+      },
+      "stages": {
+        "geometry": "pass",
+        "fidelity": "pass",
+        "replay": "pass",
+        "reload": "pass",
+        "render": "pass",
+        "visual": "not_verified"
+      },
+      "report": "01/report.json",
+      "requirement": "Cube: one solid, six square sides, twelve triangles, one flat material.",
+      "seed": 620201,
+      "conditions": {
+        "metres_per_grid_unit": 0.001220703125,
+        "yaw_deg": -34,
+        "segments": 16,
+        "side_m": 0.13671875,
+        "parts": 1,
+        "materials": 1
+      },
+      "inputs": [
+        "source.json",
+        "target.json"
+      ],
+      "input_sha256": {
+        "source.json": "4f8e6b61a00830829ad14bb0d4bec301fae913696ad188121ed1c330093e9050",
+        "target.json": "998b5ffe1da59237350fd945f56273ccc58f822cecc846c48adfa21a05a73d86"
+      },
+      "operation_counts": {
+        "configure": 2,
+        "native_open": 1,
+        "native_edit": 1,
+        "session_save": 1,
+        "native_save": 2,
+        "load": 3,
+        "export": 3,
+        "session_load": 1,
+        "open": 2,
+        "query_asset_capabilities": 1,
+        "query": 1,
+        "save": 1,
+        "review": 3
+      },
+      "peak_working_set_bytes": {
+        "design": 11411456,
+        "reopen": 44371968
+      },
+      "cpu_ns": {
+        "design": 62500000,
+        "reopen": 468750000
+      },
+      "artifact_bytes": 97373,
+      "views": [
+        {
+          "path": "view--35.png",
+          "sha256": "2f753c319c82aa9951a13b180b77bb4960b67376e0383c388d905d780f6b81e6",
+          "coverage": 4338,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-46.png",
+          "sha256": "7cdbe6c63456045a6b2dab083633706067b00af3168f62716a30f1212f887e17",
+          "coverage": 4674,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-143.png",
+          "sha256": "e93faf1ff9e23279b2e1497495b7164548eb9b642b696b33a7b26b82f1ad46e0",
+          "coverage": 4734,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        }
+      ]
+    },
+    {
+      "case": 2,
+      "status": "pass",
+      "elapsed_ns": 2352523700,
+      "attempt_count": 14,
+      "failure_count": 0,
+      "recoveries": 0,
+      "model": {
+        "path": "model.mgb",
+        "sha256": "94be1a7e7752877d2b03a2fd2c5e8bed2d71e8c4d33bd00f1861e78510f38a91"
+      },
+      "stages": {
+        "geometry": "pass",
+        "fidelity": "pass",
+        "replay": "pass",
+        "reload": "pass",
+        "render": "pass",
+        "visual": "not_verified"
+      },
+      "report": "02/report.json",
+      "requirement": "Open sheet: bend one corner out of plane; keep four boundary edges and no back cap.",
+      "seed": 620202,
+      "conditions": {
+        "metres_per_grid_unit": 0.0010986328125,
+        "yaw_deg": 30,
+        "segments": 16,
+        "original_vertex_mm": [
+          99.90161,
+          -87.89062,
+          -57.67822
+        ]
+      },
+      "inputs": [
+        "sheet.obj"
+      ],
+      "input_sha256": {
+        "sheet.obj": "a639e32e848c0dc9d71f272ba96776ce20007e96290305d4c19e3842c672e3d8"
+      },
+      "operation_counts": {
+        "configure": 2,
+        "open": 4,
+        "query_asset_capabilities": 2,
+        "save": 4,
+        "query": 3,
+        "region": 1,
+        "move": 1,
+        "session_save": 1,
+        "session_load": 1,
+        "review": 3
+      },
+      "peak_working_set_bytes": {
+        "design": 10010624,
+        "reopen": 43012096
+      },
+      "cpu_ns": {
+        "design": 31250000,
+        "reopen": 406250000
+      },
+      "artifact_bytes": 31808,
+      "views": [
+        {
+          "path": "view--35.png",
+          "sha256": "bc0ee8ffa1a9031993eccefa82fabf9f60789fc5b5176284279f05eea863c844",
+          "coverage": 2146,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-46.png",
+          "sha256": "bb563e7a6967b059e13c336c0c24df5041f522d36069a4a354bd65f0b3f1c431",
+          "coverage": 4361,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-143.png",
+          "sha256": "03755c70bce5be37a11d33d16d23779330aab827e2f164b1b7ea24548801d45d",
+          "coverage": 1583,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        }
+      ]
+    },
+    {
+      "case": 3,
+      "status": "pass",
+      "elapsed_ns": 2604220400,
+      "attempt_count": 17,
+      "failure_count": 0,
+      "recoveries": 0,
+      "model": {
+        "path": "model.mgb",
+        "sha256": "8621bc01778bf8928b88d8e7e3a1bbe22fad3e54899693098081d6da8299a81d"
+      },
+      "stages": {
+        "geometry": "pass",
+        "fidelity": "pass",
+        "replay": "pass",
+        "reload": "pass",
+        "render": "pass",
+        "visual": "not_verified"
+      },
+      "report": "03/report.json",
+      "requirement": "Low-poly pickup: faceted crystal and socket, at most 100 triangles.",
+      "seed": 620203,
+      "conditions": {
+        "metres_per_grid_unit": 0.0010986328125,
+        "yaw_deg": 32,
+        "segments": 20,
+        "parts": 3,
+        "materials": 3
+      },
+      "inputs": [
+        "source.json",
+        "target.json"
+      ],
+      "input_sha256": {
+        "source.json": "864209161beff45b836f63e04fe7e83822d0363e46851105728c3ceaffb8cafe",
+        "target.json": "119fbfe658f4254337ffba002683964950c261d5a294d8f7d038dd5743479bd8"
+      },
+      "operation_counts": {
+        "configure": 2,
+        "native_open": 1,
+        "native_edit": 1,
+        "session_save": 1,
+        "native_save": 2,
+        "load": 3,
+        "export": 3,
+        "session_load": 1,
+        "open": 2,
+        "query_asset_capabilities": 1,
+        "query": 1,
+        "save": 1,
+        "review": 3
+      },
+      "peak_working_set_bytes": {
+        "design": 11898880,
+        "reopen": 44965888
+      },
+      "cpu_ns": {
+        "design": 78125000,
+        "reopen": 468750000
+      },
+      "artifact_bytes": 316930,
+      "views": [
+        {
+          "path": "view--35.png",
+          "sha256": "98801f0ed01246f0326654811c1751f476f6981f05b45e21267a1d47e2c59e09",
+          "coverage": 2797,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-46.png",
+          "sha256": "af34aee29ec2d9667d39a5a40a4c78741b84e9352679063a7e05abbe7e82e671",
+          "coverage": 2761,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-143.png",
+          "sha256": "9bb1bd78f11b5a3224b2422bb921f22c5a6b49165dd0ce86a71b49f62a7e0a18",
+          "coverage": 2886,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        }
+      ]
+    },
+    {
+      "case": 4,
+      "status": "pass",
+      "elapsed_ns": 2899834500,
+      "attempt_count": 17,
+      "failure_count": 0,
+      "recoveries": 0,
+      "model": {
+        "path": "model.mgb",
+        "sha256": "16749cd80517b986bcecd32512fc50c6fed795850f3cea7b55c6acb604e97638"
+      },
+      "stages": {
+        "geometry": "pass",
+        "fidelity": "pass",
+        "replay": "pass",
+        "reload": "pass",
+        "render": "pass",
+        "visual": "not_verified"
+      },
+      "report": "04/report.json",
+      "requirement": "Minimalist bench: one slab on two thin end panels, one finish.",
+      "seed": 620204,
+      "conditions": {
+        "metres_per_grid_unit": 0.0010986328125,
+        "yaw_deg": -62,
+        "segments": 16,
+        "parts": 3,
+        "materials": 1
+      },
+      "inputs": [
+        "source.json",
+        "target.json"
+      ],
+      "input_sha256": {
+        "source.json": "fbe18eaa2da3653d0907af0afde5cc315874c3d2f0129ad353fe88b9ee580b50",
+        "target.json": "1d7358f20bd508e27b3fba8b7fe6751a6b4e805d34628a1eda4f04b8e3bd98d3"
+      },
+      "operation_counts": {
+        "configure": 2,
+        "native_open": 1,
+        "native_edit": 1,
+        "session_save": 1,
+        "native_save": 2,
+        "load": 3,
+        "export": 3,
+        "session_load": 1,
+        "open": 2,
+        "query_asset_capabilities": 1,
+        "query": 1,
+        "save": 1,
+        "review": 3
+      },
+      "peak_working_set_bytes": {
+        "design": 11780096,
+        "reopen": 44527616
+      },
+      "cpu_ns": {
+        "design": 125000000,
+        "reopen": 437500000
+      },
+      "artifact_bytes": 256374,
+      "views": [
+        {
+          "path": "view--35.png",
+          "sha256": "c90b7475126234e87af03549e5150d5c4e0f028d73a30a259effb0d044345ef1",
+          "coverage": 1744,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-46.png",
+          "sha256": "43b5c288c5adaa5178c05190524ac3bee77cf65862f92437d4d5ae234e9f331f",
+          "coverage": 1914,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-143.png",
+          "sha256": "4a48731a20adfcf561c6b9e4db8cebbaaeb09c5d6b604fb4c5e408c2a47226f9",
+          "coverage": 1972,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        }
+      ]
+    },
+    {
+      "case": 5,
+      "status": "pass",
+      "elapsed_ns": 2948023000,
+      "attempt_count": 20,
+      "failure_count": 1,
+      "recoveries": 1,
+      "model": {
+        "path": "model.mgb",
+        "sha256": "4f5ca318f374a7ce84a18e99a882155ef9993945670f7edecad77bd4a6d536ef"
+      },
+      "stages": {
+        "geometry": "pass",
+        "fidelity": "pass",
+        "replay": "pass",
+        "reload": "pass",
+        "render": "pass",
+        "visual": "not_verified"
+      },
+      "report": "05/report.json",
+      "requirement": "Parametric desk: change width, move all four legs, retain fixed inset and depth.",
+      "seed": 620205,
+      "conditions": {
+        "metres_per_grid_unit": 0.0013427734375,
+        "yaw_deg": 180,
+        "segments": 20,
+        "parameter": "p596fb0c78735",
+        "before": 1.611328125,
+        "after": 2.3095703125,
+        "parts": 5,
+        "materials": 2
+      },
+      "inputs": [
+        "source.json",
+        "target.json"
+      ],
+      "input_sha256": {
+        "source.json": "7b33c15f16a01b98b341388e71dd9c6d5c39ccbad5643414c8c44e29208d40d7",
+        "target.json": "f3a7803d6e53dbd7ea09c2054be594f223ba96f15d91dc065a1030668609fe03"
+      },
+      "operation_counts": {
+        "configure": 2,
+        "native_open": 1,
+        "native_query": 2,
+        "native_edit": 2,
+        "session_save": 1,
+        "native_save": 2,
+        "load": 3,
+        "export": 3,
+        "session_load": 1,
+        "open": 2,
+        "query_asset_capabilities": 1,
+        "query": 1,
+        "save": 1,
+        "review": 3
+      },
+      "peak_working_set_bytes": {
+        "design": 12472320,
+        "reopen": 44826624
+      },
+      "cpu_ns": {
+        "design": 93750000,
+        "reopen": 453125000
+      },
+      "artifact_bytes": 357843,
+      "views": [
+        {
+          "path": "view--35.png",
+          "sha256": "d4d27e2fcc4606b5ea5c3476c127c04a1386d41f2f056eb2db3448d8a7fd34dd",
+          "coverage": 1393,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-46.png",
+          "sha256": "3f1a17dc216a0204295d3948a2a0b3a8e9f8f645615e276905f614f50598335c",
+          "coverage": 1287,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-143.png",
+          "sha256": "33ee181250b236d193abdb62d9d6d6bbffeb02510273d977aee8a074febb9147",
+          "coverage": 1745,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        }
+      ]
+    },
+    {
+      "case": 6,
+      "status": "pass",
+      "elapsed_ns": 2833319000,
+      "attempt_count": 17,
+      "failure_count": 0,
+      "recoveries": 0,
+      "model": {
+        "path": "model.mgb",
+        "sha256": "69ae837016fe1cf828d16b5116016b48dff0b85c806e83329bef18f7186d99b8"
+      },
+      "stages": {
+        "geometry": "pass",
+        "fidelity": "pass",
+        "replay": "pass",
+        "reload": "pass",
+        "render": "pass",
+        "visual": "not_verified"
+      },
+      "report": "06/report.json",
+      "requirement": "Adjustable chair: change seat height; back, stem and seat follow, base stays fixed.",
+      "seed": 620206,
+      "conditions": {
+        "metres_per_grid_unit": 0.0013427734375,
+        "yaw_deg": 180,
+        "segments": 12,
+        "parameter": "p12b2b0db9fd3",
+        "before": 0.550537109375,
+        "after": 0.631103515625,
+        "parts": 5,
+        "materials": 3
+      },
+      "inputs": [
+        "source.json",
+        "target.json"
+      ],
+      "input_sha256": {
+        "source.json": "29ef6e54ea1717cdd1f68af29a406a21a64f9c7933dc62ce07bff290405efaf2",
+        "target.json": "4e7e9eb7ebb20e52517ea89c28eef37a7ea453a26cec7c483abde30cf5c079b7"
+      },
+      "operation_counts": {
+        "configure": 2,
+        "native_open": 1,
+        "native_edit": 1,
+        "session_save": 1,
+        "native_save": 2,
+        "load": 3,
+        "export": 3,
+        "session_load": 1,
+        "open": 2,
+        "query_asset_capabilities": 1,
+        "query": 1,
+        "save": 1,
+        "review": 3
+      },
+      "peak_working_set_bytes": {
+        "design": 14159872,
+        "reopen": 46608384
+      },
+      "cpu_ns": {
+        "design": 140625000,
+        "reopen": 500000000
+      },
+      "artifact_bytes": 864397,
+      "views": [
+        {
+          "path": "view--35.png",
+          "sha256": "5ca2632abfb03e3436e026ed32f1571f2c4ca6f52be1139b77175a45dd56e416",
+          "coverage": 1311,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-46.png",
+          "sha256": "76e42d482f83ad7c08cbe17aa5f346ace6acd97cb809e4432374fe9bbb801381",
+          "coverage": 1392,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-143.png",
+          "sha256": "4bec5f81d325c9a6378f310570bafc8180ef34abe75c5f19920ccdee7b5c2262",
+          "coverage": 1698,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        }
+      ]
+    },
+    {
+      "case": 7,
+      "status": "pass",
+      "elapsed_ns": 2532090100,
+      "attempt_count": 10,
+      "failure_count": 0,
+      "recoveries": 0,
+      "model": {
+        "path": "model.mgb",
+        "sha256": "178322a8e3dfd236c1d501dab6c6234144defbe7f3f037e79b19d773e5a701a4"
+      },
+      "stages": {
+        "geometry": "pass",
+        "fidelity": "pass",
+        "replay": "pass",
+        "reload": "pass",
+        "render": "pass",
+        "visual": "not_verified"
+      },
+      "report": "07/report.json",
+      "requirement": "Mounting bracket: extrude a chamfered plate around multiple through holes.",
+      "seed": 620207,
+      "conditions": {
+        "metres_per_grid_unit": 0.0010986328125,
+        "yaw_deg": 22,
+        "segments": 12,
+        "holes": 6
+      },
+      "inputs": [
+        "canvas.png"
+      ],
+      "input_sha256": {
+        "canvas.png": "cb8115fc6593ffbb81552897009adb14c01814cd4b9246a54be1fb18d3d58b41"
+      },
+      "operation_counts": {
+        "configure": 2,
+        "reference_open": 1,
+        "camera_lock": 1,
+        "redline_draw": 7,
+        "redline_lock": 1,
+        "blockout": 1,
+        "session_save": 1,
+        "save": 3,
+        "session_load": 1,
+        "open": 2,
+        "query_asset_capabilities": 1,
+        "query": 1,
+        "review": 3
+      },
+      "peak_working_set_bytes": {
+        "design": 11620352,
+        "reopen": 43814912
+      },
+      "cpu_ns": {
+        "design": 78125000,
+        "reopen": 453125000
+      },
+      "artifact_bytes": 81880,
+      "views": [
+        {
+          "path": "view--35.png",
+          "sha256": "1f409e7a8233699e02a7345eec95253522af997ce9a50422ebf7f5f975364c46",
+          "coverage": 3276,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-46.png",
+          "sha256": "bef9ccb2f197ed17e819b7ece0148571884dd83f5656ba1e55b2a6ac4224934c",
+          "coverage": 4754,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-143.png",
+          "sha256": "b565dc035cc03b1af5ce012bdd14c234c2b8fed6f14bfab0b5a5aeb86abc9b87",
+          "coverage": 2874,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        }
+      ]
+    },
+    {
+      "case": 8,
+      "status": "pass",
+      "elapsed_ns": 4686898800,
+      "attempt_count": 17,
+      "failure_count": 0,
+      "recoveries": 0,
+      "model": {
+        "path": "model.mgb",
+        "sha256": "d10f7a1ecde164ca8f5fcca841ed7b4bb2927ff8de682b8322affa9bb0a36a53"
+      },
+      "stages": {
+        "geometry": "pass",
+        "fidelity": "pass",
+        "replay": "pass",
+        "reload": "pass",
+        "render": "pass",
+        "visual": "not_verified"
+      },
+      "report": "08/report.json",
+      "requirement": "Machine housing: hollow stepped casing, end bell, longitudinal fins and mounting feet.",
+      "seed": 620208,
+      "conditions": {
+        "metres_per_grid_unit": 0.0013427734375,
+        "yaw_deg": 70,
+        "segments": 12,
+        "parts": 16,
+        "materials": 3
+      },
+      "inputs": [
+        "source.json",
+        "target.json"
+      ],
+      "input_sha256": {
+        "source.json": "2157d2b6a6b159c5fb8fefacd3b15371e7d037867d3cd74f047790861bfbd715",
+        "target.json": "e4cc8eb0ab3d1a94f076ff88cf2e0a7f5433f3ec2a13a876c8925aa21cda0db1"
+      },
+      "operation_counts": {
+        "configure": 2,
+        "native_open": 1,
+        "native_edit": 1,
+        "session_save": 1,
+        "native_save": 2,
+        "load": 3,
+        "export": 3,
+        "session_load": 1,
+        "open": 2,
+        "query_asset_capabilities": 1,
+        "query": 1,
+        "save": 1,
+        "review": 3
+      },
+      "peak_working_set_bytes": {
+        "design": 16457728,
+        "reopen": 49360896
+      },
+      "cpu_ns": {
+        "design": 656250000,
+        "reopen": 968750000
+      },
+      "artifact_bytes": 2251213,
+      "views": [
+        {
+          "path": "view--35.png",
+          "sha256": "d5bf5cf7d91f183d3c8e295d653404b85b6f04d35205a70acbd1f8fd6553481a",
+          "coverage": 4150,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-46.png",
+          "sha256": "e08b61fa19821f6b901c24d614bb55ac0380ecfd27e68392e7f7ba6d01603e2c",
+          "coverage": 4325,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-143.png",
+          "sha256": "9f4931ecebd798926923dcaad03b8f3b6334eb10a341e02f38e8fc7ffc15c6ef",
+          "coverage": 4252,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        }
+      ]
+    },
+    {
+      "case": 9,
+      "status": "pass",
+      "elapsed_ns": 3545504700,
+      "attempt_count": 17,
+      "failure_count": 0,
+      "recoveries": 0,
+      "model": {
+        "path": "model.mgb",
+        "sha256": "c8aaf43d43579b55d760af8c08c1917f58b115b5faa6bd46763a430d9a1d69c9"
+      },
+      "stages": {
+        "geometry": "pass",
+        "fidelity": "pass",
+        "replay": "pass",
+        "reload": "pass",
+        "render": "pass",
+        "visual": "not_verified"
+      },
+      "report": "09/report.json",
+      "requirement": "Hinge: interleaved hollow knuckles, central pin, opposed leaves and retaining caps.",
+      "seed": 620209,
+      "conditions": {
+        "metres_per_grid_unit": 0.0009765625,
+        "yaw_deg": -65,
+        "segments": 12,
+        "parts": 11,
+        "materials": 3
+      },
+      "inputs": [
+        "source.json",
+        "target.json"
+      ],
+      "input_sha256": {
+        "source.json": "738e2a6ac52be41fc7ccd2305331e183135812b84b907c43b5d9ad439d86b996",
+        "target.json": "2916a87842e753e40435264cfe52d94904558542e7a95aa9e776f7f1f38fabec"
+      },
+      "operation_counts": {
+        "configure": 2,
+        "native_open": 1,
+        "native_edit": 1,
+        "session_save": 1,
+        "native_save": 2,
+        "load": 3,
+        "export": 3,
+        "session_load": 1,
+        "open": 2,
+        "query_asset_capabilities": 1,
+        "query": 1,
+        "save": 1,
+        "review": 3
+      },
+      "peak_working_set_bytes": {
+        "design": 15101952,
+        "reopen": 47325184
+      },
+      "cpu_ns": {
+        "design": 390625000,
+        "reopen": 812500000
+      },
+      "artifact_bytes": 1516814,
+      "views": [
+        {
+          "path": "view--35.png",
+          "sha256": "b0dfb9decaa0eed2cd2098677f6ed54dc1ce888d5d4d30f170882b4773895ce1",
+          "coverage": 3336,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-46.png",
+          "sha256": "72fc64923ba5f6450d1c2be103bb61984e4d6f15356f85f8673a359a40e0cb15",
+          "coverage": 1874,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-143.png",
+          "sha256": "e4555a55f4b7865daca3ba2ce29a3991449a9dd3fc4978cf0e6804682d678b9f",
+          "coverage": 3152,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        }
+      ]
+    },
+    {
+      "case": 10,
+      "status": "pass",
+      "elapsed_ns": 3882839000,
+      "attempt_count": 17,
+      "failure_count": 0,
+      "recoveries": 0,
+      "model": {
+        "path": "model.mgb",
+        "sha256": "5ed66ccde1ce0a85d15e21010474779dafaf1ac6add492cd5b0c5c771619ec64"
+      },
+      "stages": {
+        "geometry": "pass",
+        "fidelity": "pass",
+        "replay": "pass",
+        "reload": "pass",
+        "render": "pass",
+        "visual": "not_verified"
+      },
+      "report": "10/report.json",
+      "requirement": "Pipe: hollow curved run through several stations, changing section and flanged ports.",
+      "seed": 620210,
+      "conditions": {
+        "metres_per_grid_unit": 0.0013427734375,
+        "yaw_deg": -17,
+        "segments": 12,
+        "parts": 3,
+        "materials": 2
+      },
+      "inputs": [
+        "source.json",
+        "target.json"
+      ],
+      "input_sha256": {
+        "source.json": "51c2b1ea44456ed45903e77a0fc84fc807973301537c11b1ef23d0ba4a39404b",
+        "target.json": "38996f08397ef7547dd3865d523bf3a1e957312a46e0b580dc527ad78d1536f2"
+      },
+      "operation_counts": {
+        "configure": 2,
+        "native_open": 1,
+        "native_edit": 1,
+        "session_save": 1,
+        "native_save": 2,
+        "load": 3,
+        "export": 3,
+        "session_load": 1,
+        "open": 2,
+        "query_asset_capabilities": 1,
+        "query": 1,
+        "save": 1,
+        "review": 3
+      },
+      "peak_working_set_bytes": {
+        "design": 17657856,
+        "reopen": 49901568
+      },
+      "cpu_ns": {
+        "design": 734375000,
+        "reopen": 968750000
+      },
+      "artifact_bytes": 1824128,
+      "views": [
+        {
+          "path": "view--35.png",
+          "sha256": "283a3cd730bd7cd578549785096fddbd1dd07d708956bf78898d73ea66bd9748",
+          "coverage": 280,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-46.png",
+          "sha256": "7a05950a1f73423f1dc535009120e0d3798bf3a627551fde1db03d90995a635e",
+          "coverage": 271,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-143.png",
+          "sha256": "d5a57e98979e9d785ac8f3e612816591d21eb3b13c10293d7a85075b68f20fd1",
+          "coverage": 293,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        }
+      ]
+    },
+    {
+      "case": 11,
+      "status": "pass",
+      "elapsed_ns": 2954969800,
+      "attempt_count": 17,
+      "failure_count": 0,
+      "recoveries": 0,
+      "model": {
+        "path": "model.mgb",
+        "sha256": "44da051b5a7c35c744ab27643d68f703e028869289b41ddb1d048227f7660703"
+      },
+      "stages": {
+        "geometry": "pass",
+        "fidelity": "pass",
+        "replay": "pass",
+        "reload": "pass",
+        "render": "pass",
+        "visual": "not_verified"
+      },
+      "report": "11/report.json",
+      "requirement": "Freeform product: double-curved thin canopy on two supports and a base.",
+      "seed": 620211,
+      "conditions": {
+        "metres_per_grid_unit": 0.0009765625,
+        "yaw_deg": 77,
+        "segments": 16,
+        "parts": 4,
+        "materials": 3
+      },
+      "inputs": [
+        "source.json",
+        "target.json"
+      ],
+      "input_sha256": {
+        "source.json": "3855a91d3d0b288e7c69410a2c5d9c500ee55fe9e616cad29e391b9d9a0ee065",
+        "target.json": "078bf38b1131cba5ab1b29efb3df01b42f96479f14bbc21ab46c324cb0366e65"
+      },
+      "operation_counts": {
+        "configure": 2,
+        "native_open": 1,
+        "native_edit": 1,
+        "session_save": 1,
+        "native_save": 2,
+        "load": 3,
+        "export": 3,
+        "session_load": 1,
+        "open": 2,
+        "query_asset_capabilities": 1,
+        "query": 1,
+        "save": 1,
+        "review": 3
+      },
+      "peak_working_set_bytes": {
+        "design": 15171584,
+        "reopen": 47742976
+      },
+      "cpu_ns": {
+        "design": 218750000,
+        "reopen": 640625000
+      },
+      "artifact_bytes": 1312703,
+      "views": [
+        {
+          "path": "view--35.png",
+          "sha256": "004d0d03ee2f61abb8089b7256dbdd6d3fd66b5e799d360721db4bee2876feb6",
+          "coverage": 2903,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-46.png",
+          "sha256": "4f1d0195c65f57314a812a67d668054f52901b8875034588faff3f19d3bcd282",
+          "coverage": 2925,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-143.png",
+          "sha256": "0509acfbd1fbf3a52b1b702131a2184c3de3ab66fc2ece06999f491cb7c95454",
+          "coverage": 3405,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        }
+      ]
+    },
+    {
+      "case": 12,
+      "status": "pass",
+      "elapsed_ns": 2553178300,
+      "attempt_count": 17,
+      "failure_count": 0,
+      "recoveries": 0,
+      "model": {
+        "path": "model.mgb",
+        "sha256": "e9d5ce2b050d9d5315d37da7f1f89796e5819c4d1f9ff06a0d0a1d501f858f88"
+      },
+      "stages": {
+        "geometry": "pass",
+        "fidelity": "pass",
+        "replay": "pass",
+        "reload": "pass",
+        "render": "pass",
+        "visual": "not_verified"
+      },
+      "report": "12/report.json",
+      "requirement": "Asymmetric vessel: sheared hollow wall, closed bottom and off-axis open mouth.",
+      "seed": 620212,
+      "conditions": {
+        "metres_per_grid_unit": 0.001220703125,
+        "yaw_deg": -62,
+        "segments": 16,
+        "parts": 2,
+        "materials": 2
+      },
+      "inputs": [
+        "source.json",
+        "target.json"
+      ],
+      "input_sha256": {
+        "source.json": "3fce13d4bd4a063e5dfc501dc319598bf45514f9f56bedfcfc61a36f65ee956b",
+        "target.json": "2426231a8aaa596e86413fbf6b8fefd2a31bfa761bf893cd29bc1dee1d25a515"
+      },
+      "operation_counts": {
+        "configure": 2,
+        "native_open": 1,
+        "native_edit": 1,
+        "session_save": 1,
+        "native_save": 2,
+        "load": 3,
+        "export": 3,
+        "session_load": 1,
+        "open": 2,
+        "query_asset_capabilities": 1,
+        "query": 1,
+        "save": 1,
+        "review": 3
+      },
+      "peak_working_set_bytes": {
+        "design": 12935168,
+        "reopen": 45678592
+      },
+      "cpu_ns": {
+        "design": 140625000,
+        "reopen": 484375000
+      },
+      "artifact_bytes": 645091,
+      "views": [
+        {
+          "path": "view--35.png",
+          "sha256": "fc77eb0977b0829f29b7f740b5fa1e7e37b4914185e8640773fb566672ebed87",
+          "coverage": 1950,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-46.png",
+          "sha256": "1bd302523678bc42e024c61b620581d4d54eb5548fc0cd22d73a1d83ab0a5ae6",
+          "coverage": 2106,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-143.png",
+          "sha256": "d707fce59a0ca7e81eb52dab6c2ccb7bf5b859992281198ca42a987a2cced5bf",
+          "coverage": 2152,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        }
+      ]
+    },
+    {
+      "case": 13,
+      "status": "pass",
+      "elapsed_ns": 3343130700,
+      "attempt_count": 17,
+      "failure_count": 0,
+      "recoveries": 0,
+      "model": {
+        "path": "model.mgb",
+        "sha256": "28f7df1458d4a3686c5641d60106a580ffa79fb3b7812881d4a934adb196d6d9"
+      },
+      "stages": {
+        "geometry": "pass",
+        "fidelity": "pass",
+        "replay": "pass",
+        "reload": "pass",
+        "render": "pass",
+        "visual": "not_verified"
+      },
+      "report": "13/report.json",
+      "requirement": "Multiroom plan: perimeter, internal partitions, door openings, lintels and floor.",
+      "seed": 620213,
+      "conditions": {
+        "metres_per_grid_unit": 0.0008544921875,
+        "yaw_deg": -68,
+        "segments": 20,
+        "parts": 17,
+        "materials": 3
+      },
+      "inputs": [
+        "source.json",
+        "target.json"
+      ],
+      "input_sha256": {
+        "source.json": "0cdfd25b9c9d790f12e5f671469133c1370d6d6f706f60c9019bb6b7d8d32bd1",
+        "target.json": "737bb21ab092c0836e74fb3997e36b2e2953fb8ccb93895ea292322fdd8ba068"
+      },
+      "operation_counts": {
+        "configure": 2,
+        "native_open": 1,
+        "native_edit": 1,
+        "session_save": 1,
+        "native_save": 2,
+        "load": 3,
+        "export": 3,
+        "session_load": 1,
+        "open": 2,
+        "query_asset_capabilities": 1,
+        "query": 1,
+        "save": 1,
+        "review": 3
+      },
+      "peak_working_set_bytes": {
+        "design": 14819328,
+        "reopen": 46673920
+      },
+      "cpu_ns": {
+        "design": 531250000,
+        "reopen": 796875000
+      },
+      "artifact_bytes": 1346058,
+      "views": [
+        {
+          "path": "view--35.png",
+          "sha256": "b0b78f2062b244efcb504dd6db7dbacc976f411710e193ea25fdb311c69e9c4d",
+          "coverage": 2889,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-46.png",
+          "sha256": "35fdd855ac84a53a853df5c63897948ffc30bc4c7097f1f8c64282c2094ae36e",
+          "coverage": 2485,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-143.png",
+          "sha256": "a58ad5b2f9b80544e04c6c4c118839caa685c8d329502bd09a1d86f20f0940bc",
+          "coverage": 3353,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        }
+      ]
+    },
+    {
+      "case": 14,
+      "status": "pass",
+      "elapsed_ns": 4471585900,
+      "attempt_count": 17,
+      "failure_count": 0,
+      "recoveries": 0,
+      "model": {
+        "path": "model.mgb",
+        "sha256": "c082f500a5d6c2ce368798ed0cdd30e3b183437301b4f56854c9937115bf354f"
+      },
+      "stages": {
+        "geometry": "pass",
+        "fidelity": "pass",
+        "replay": "pass",
+        "reload": "pass",
+        "render": "pass",
+        "visual": "not_verified"
+      },
+      "report": "14/report.json",
+      "requirement": "Curved stairs: rising radial treads, centre post and outer balusters.",
+      "seed": 620214,
+      "conditions": {
+        "metres_per_grid_unit": 0.001220703125,
+        "yaw_deg": -75,
+        "segments": 20,
+        "treads": 13,
+        "parts": 27,
+        "materials": 2
+      },
+      "inputs": [
+        "source.json",
+        "target.json"
+      ],
+      "input_sha256": {
+        "source.json": "22da49fe90232d3ff5e4db0b7bf105564261145023e53b6eca9b5e44f5b25011",
+        "target.json": "ebb9c9e77ba21d9584a4d92f71a06dd728405e207d1d5cc24bdbfa33c59abcab"
+      },
+      "operation_counts": {
+        "configure": 2,
+        "native_open": 1,
+        "native_edit": 1,
+        "session_save": 1,
+        "native_save": 2,
+        "load": 3,
+        "export": 3,
+        "session_load": 1,
+        "open": 2,
+        "query_asset_capabilities": 1,
+        "query": 1,
+        "save": 1,
+        "review": 3
+      },
+      "peak_working_set_bytes": {
+        "design": 17600512,
+        "reopen": 48017408
+      },
+      "cpu_ns": {
+        "design": 1062500000,
+        "reopen": 1234375000
+      },
+      "artifact_bytes": 2500719,
+      "views": [
+        {
+          "path": "view--35.png",
+          "sha256": "262c613728413dfffe9c5ee1c8d850afd31714b8e77cd6946b6f069ffb352036",
+          "coverage": 719,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-46.png",
+          "sha256": "377231a344e7c3cec8d014dbe6313230f61c78ab60f5a394355c2d5953c5aa95",
+          "coverage": 764,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-143.png",
+          "sha256": "2cec223150cc16509eb527e4fcd3fb6449fb1c234938be3b4e29d6e50b5c0d9a",
+          "coverage": 665,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        }
+      ]
+    },
+    {
+      "case": 15,
+      "status": "pass",
+      "elapsed_ns": 4130055000,
+      "attempt_count": 17,
+      "failure_count": 0,
+      "recoveries": 0,
+      "model": {
+        "path": "model.mgb",
+        "sha256": "feb4588f94c6f949f977b5d243d0b0005e46eaabf9e6a1c4af4e95fd268f78b9"
+      },
+      "stages": {
+        "geometry": "pass",
+        "fidelity": "pass",
+        "replay": "pass",
+        "reload": "pass",
+        "render": "pass",
+        "visual": "not_verified"
+      },
+      "report": "15/report.json",
+      "requirement": "Sculpture: two opposing twisted lofts rising from a plinth.",
+      "seed": 620215,
+      "conditions": {
+        "metres_per_grid_unit": 0.0008544921875,
+        "yaw_deg": 30,
+        "segments": 12,
+        "parts": 3,
+        "materials": 3
+      },
+      "inputs": [
+        "source.json",
+        "target.json"
+      ],
+      "input_sha256": {
+        "source.json": "82efb4d39bc366a7a97d16095a6fb3139c19a37a5cc934bacf7f0a37982aa3df",
+        "target.json": "a42eb4de1bbeeafae727642a3fe518ac10c598c64aca9c955c6ae88eb9b61c63"
+      },
+      "operation_counts": {
+        "configure": 2,
+        "native_open": 1,
+        "native_edit": 1,
+        "session_save": 1,
+        "native_save": 2,
+        "load": 3,
+        "export": 3,
+        "session_load": 1,
+        "open": 2,
+        "query_asset_capabilities": 1,
+        "query": 1,
+        "save": 1,
+        "review": 3
+      },
+      "peak_working_set_bytes": {
+        "design": 23457792,
+        "reopen": 55345152
+      },
+      "cpu_ns": {
+        "design": 640625000,
+        "reopen": 1062500000
+      },
+      "artifact_bytes": 4135093,
+      "views": [
+        {
+          "path": "view--35.png",
+          "sha256": "540c6e0c67ecfa10a6bb28ee2125c5b74a27b25bc1daa442e3ce03b6cc48d8a1",
+          "coverage": 1278,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-46.png",
+          "sha256": "28d956d92e94c030a0ca5728c9f3d085f99bf73de99ee08549b958aa64bdb2ae",
+          "coverage": 1248,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-143.png",
+          "sha256": "8861dcef90b287facd95e7db48cee267c320e431bedcec4cab9b849ee8441ba8",
+          "coverage": 1384,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        }
+      ]
+    },
+    {
+      "case": 16,
+      "status": "pass",
+      "elapsed_ns": 2468378400,
+      "attempt_count": 17,
+      "failure_count": 0,
+      "recoveries": 0,
+      "model": {
+        "path": "model.mgb",
+        "sha256": "7324e3ce9aee0e49487482937bd6ff89895c823bab2f8d08e8930826bca55ea0"
+      },
+      "stages": {
+        "geometry": "pass",
+        "fidelity": "pass",
+        "replay": "pass",
+        "reload": "pass",
+        "render": "pass",
+        "visual": "not_verified"
+      },
+      "report": "16/report.json",
+      "requirement": "Rock: irregular tapered control hull with a sloping crown and subdivision.",
+      "seed": 620216,
+      "conditions": {
+        "metres_per_grid_unit": 0.001220703125,
+        "yaw_deg": -39,
+        "segments": 16,
+        "parts": 1,
+        "materials": 1
+      },
+      "inputs": [
+        "source.json",
+        "target.json"
+      ],
+      "input_sha256": {
+        "source.json": "239c7b0a995c4f09b6d08d7f9ec2cf02fd47fb97c6f361ae6c74ba90eb256460",
+        "target.json": "07c2c15906247035ed4f2d9634978c65657d888450bb292a68e57a5faf640765"
+      },
+      "operation_counts": {
+        "configure": 2,
+        "native_open": 1,
+        "native_edit": 1,
+        "session_save": 1,
+        "native_save": 2,
+        "load": 3,
+        "export": 3,
+        "session_load": 1,
+        "open": 2,
+        "query_asset_capabilities": 1,
+        "query": 1,
+        "save": 1,
+        "review": 3
+      },
+      "peak_working_set_bytes": {
+        "design": 12345344,
+        "reopen": 45559808
+      },
+      "cpu_ns": {
+        "design": 93750000,
+        "reopen": 437500000
+      },
+      "artifact_bytes": 345407,
+      "views": [
+        {
+          "path": "view--35.png",
+          "sha256": "ccbe001553089f56802cbf1b5025cc857f65a90bf188a1d434b12808f5f37e38",
+          "coverage": 5942,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-46.png",
+          "sha256": "2673137d3f23e6df6d992c591baa4b2c5e347bae10b1f72354e700b73e763219",
+          "coverage": 5985,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-143.png",
+          "sha256": "af69af04571155942c0cd5e969851f5b97fb8596122838510f7261bb91fc756c",
+          "coverage": 6801,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        }
+      ]
+    },
+    {
+      "case": 17,
+      "status": "pass",
+      "elapsed_ns": 6509773900,
+      "attempt_count": 17,
+      "failure_count": 0,
+      "recoveries": 0,
+      "model": {
+        "path": "model.mgb",
+        "sha256": "05b82a3acdf2a04c4b3c31998645f2e0bf640df1a61df40528d95dca5ad9f607"
+      },
+      "stages": {
+        "geometry": "pass",
+        "fidelity": "pass",
+        "replay": "pass",
+        "reload": "pass",
+        "render": "pass",
+        "visual": "not_verified"
+      },
+      "report": "17/report.json",
+      "requirement": "Branches and roots: tapering trunk with several spreading limbs above and below.",
+      "seed": 620217,
+      "conditions": {
+        "metres_per_grid_unit": 0.0013427734375,
+        "yaw_deg": -49,
+        "segments": 12,
+        "parts": 13,
+        "materials": 2
+      },
+      "inputs": [
+        "source.json",
+        "target.json"
+      ],
+      "input_sha256": {
+        "source.json": "0e37d75bc8773880a0b92114da0a6ea86cfe9a40cbc77799b6697c96b8521a4b",
+        "target.json": "a2871dc129dca75e58b7b629aca20299f14e8d0d2ffdc6b0e4df5c068812b841"
+      },
+      "operation_counts": {
+        "configure": 2,
+        "native_open": 1,
+        "native_edit": 1,
+        "session_save": 1,
+        "native_save": 2,
+        "load": 3,
+        "export": 3,
+        "session_load": 1,
+        "open": 2,
+        "query_asset_capabilities": 1,
+        "query": 1,
+        "save": 1,
+        "review": 3
+      },
+      "peak_working_set_bytes": {
+        "design": 34914304,
+        "reopen": 65003520
+      },
+      "cpu_ns": {
+        "design": 1453125000,
+        "reopen": 1984375000
+      },
+      "artifact_bytes": 7690738,
+      "views": [
+        {
+          "path": "view--35.png",
+          "sha256": "b56f19735429f965ca6788ad2bcf3759eef93c67dd9fff262e8ff3f2e09d4ec4",
+          "coverage": 802,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-46.png",
+          "sha256": "8d15db6287e3ba1162a3d986533f6edb859956dfb1a2fbb190248b1230aa2d45",
+          "coverage": 795,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-143.png",
+          "sha256": "c5cf0501ab18a003bcd06dcf577d2379c61acfe457e6d5dbc9fe3f9b77e49d89",
+          "coverage": 792,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        }
+      ]
+    },
+    {
+      "case": 18,
+      "status": "pass",
+      "elapsed_ns": 6522488600,
+      "attempt_count": 17,
+      "failure_count": 0,
+      "recoveries": 0,
+      "model": {
+        "path": "model.mgb",
+        "sha256": "7c692a3d112cb1feff112a2fbeeab7e8ede1ff43a2a0e60f5affa2ff77cddcfe"
+      },
+      "stages": {
+        "geometry": "pass",
+        "fidelity": "pass",
+        "replay": "pass",
+        "reload": "pass",
+        "render": "pass",
+        "visual": "not_verified"
+      },
+      "report": "18/report.json",
+      "requirement": "Creature: carapace, paired eyes and at least six arched legs.",
+      "seed": 620218,
+      "conditions": {
+        "metres_per_grid_unit": 0.0008544921875,
+        "yaw_deg": -31,
+        "segments": 16,
+        "parts": 9,
+        "materials": 3
+      },
+      "inputs": [
+        "source.json",
+        "target.json"
+      ],
+      "input_sha256": {
+        "source.json": "0656b3db0119f7d670632d2c29570fcf8a849ae50ccf085419bbc335d4bc0722",
+        "target.json": "1d5dc05ffc9074ebaa78cb1a8f17889618221c0fda2e96d4bd7eef5d9789820c"
+      },
+      "operation_counts": {
+        "configure": 2,
+        "native_open": 1,
+        "native_edit": 1,
+        "session_save": 1,
+        "native_save": 2,
+        "load": 3,
+        "export": 3,
+        "session_load": 1,
+        "open": 2,
+        "query_asset_capabilities": 1,
+        "query": 1,
+        "save": 1,
+        "review": 3
+      },
+      "peak_working_set_bytes": {
+        "design": 38928384,
+        "reopen": 66002944
+      },
+      "cpu_ns": {
+        "design": 1828125000,
+        "reopen": 1765625000
+      },
+      "artifact_bytes": 7823887,
+      "views": [
+        {
+          "path": "view--35.png",
+          "sha256": "59f47de19e208b8b191fa2a3b2d25e78c5445f981fe4773827b295832ec22b25",
+          "coverage": 2366,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-46.png",
+          "sha256": "a00c5fdef4ec0f5660e1c90c221787c5a33b78885d72070b2d833491abaa3a96",
+          "coverage": 2322,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-143.png",
+          "sha256": "17a8fcde5893da911f40d5f50189151f327ee8e0ca875af32f3a274da8d1bced",
+          "coverage": 2918,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        }
+      ]
+    },
+    {
+      "case": 19,
+      "status": "pass",
+      "elapsed_ns": 10238980500,
+      "attempt_count": 17,
+      "failure_count": 0,
+      "recoveries": 0,
+      "model": {
+        "path": "model.mgb",
+        "sha256": "dc0f6b8d10321b3723a0076621941c7d30bd6faf2342558483af71a04565f6ed"
+      },
+      "stages": {
+        "geometry": "pass",
+        "fidelity": "pass",
+        "replay": "pass",
+        "reload": "pass",
+        "render": "pass",
+        "visual": "not_verified"
+      },
+      "report": "19/report.json",
+      "requirement": "Winged creature: droplet body, paired swept wings, eyes and tail.",
+      "seed": 620219,
+      "conditions": {
+        "metres_per_grid_unit": 0.0010986328125,
+        "segments": 12,
+        "roll_deg": -23,
+        "parts": 6,
+        "materials": 3
+      },
+      "inputs": [
+        "source.json",
+        "target.json"
+      ],
+      "input_sha256": {
+        "source.json": "9924e48200d576b4573741c24da35501b9e92680e6c1b75f68f798fc40a68f18",
+        "target.json": "dc5198d97b255a23d25bbd92a2785d85ef86353dcbfa21512c9cc68bbb59d6d0"
+      },
+      "operation_counts": {
+        "configure": 2,
+        "native_open": 1,
+        "native_edit": 1,
+        "session_save": 1,
+        "native_save": 2,
+        "load": 3,
+        "export": 3,
+        "session_load": 1,
+        "open": 2,
+        "query_asset_capabilities": 1,
+        "query": 1,
+        "save": 1,
+        "review": 3
+      },
+      "peak_working_set_bytes": {
+        "design": 54702080,
+        "reopen": 85557248
+      },
+      "cpu_ns": {
+        "design": 2781250000,
+        "reopen": 3296875000
+      },
+      "artifact_bytes": 16529733,
+      "views": [
+        {
+          "path": "view--35.png",
+          "sha256": "8ff9a1b509b7dc5bc191e2177fc3e6f6dcea8396e39e82c913faae978e48032e",
+          "coverage": 1182,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-46.png",
+          "sha256": "e0490d1365b9d88fe8e6d7b0d5e41c74998d1e84eabb317ebba6e7f9c0b2437d",
+          "coverage": 1261,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-143.png",
+          "sha256": "89cd16358de5d45d5a41bab549878f36e7a63ada1e918ccfa010531743f3fb52",
+          "coverage": 2720,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        }
+      ]
+    },
+    {
+      "case": 20,
+      "status": "pass",
+      "elapsed_ns": 3825170900,
+      "attempt_count": 17,
+      "failure_count": 0,
+      "recoveries": 0,
+      "model": {
+        "path": "model.mgb",
+        "sha256": "5026008a0e511d012bf766ef08ff25db4581613b28c0abac1eaf50e96925d84c"
+      },
+      "stages": {
+        "geometry": "pass",
+        "fidelity": "pass",
+        "replay": "pass",
+        "reload": "pass",
+        "render": "pass",
+        "visual": "not_verified"
+      },
+      "report": "20/report.json",
+      "requirement": "Asymmetric organism: offset lobes of changing aspect and unilateral appendages.",
+      "seed": 620220,
+      "conditions": {
+        "metres_per_grid_unit": 0.001220703125,
+        "yaw_deg": 12,
+        "segments": 16,
+        "parts": 3,
+        "materials": 2
+      },
+      "inputs": [
+        "source.json",
+        "target.json"
+      ],
+      "input_sha256": {
+        "source.json": "e54c71892c087b55196784be36bdb1cca25b271c6a450d3095acc1c20f8c56e8",
+        "target.json": "479530cdfd597a4aee00fd6ec9438328afe3e038d957af79c2d11840eb524f18"
+      },
+      "operation_counts": {
+        "configure": 2,
+        "native_open": 1,
+        "native_edit": 1,
+        "session_save": 1,
+        "native_save": 2,
+        "load": 3,
+        "export": 3,
+        "session_load": 1,
+        "open": 2,
+        "query_asset_capabilities": 1,
+        "query": 1,
+        "save": 1,
+        "review": 3
+      },
+      "peak_working_set_bytes": {
+        "design": 17555456,
+        "reopen": 50073600
+      },
+      "cpu_ns": {
+        "design": 421875000,
+        "reopen": 781250000
+      },
+      "artifact_bytes": 1822109,
+      "views": [
+        {
+          "path": "view--35.png",
+          "sha256": "6ffdc5b6e3613f123bfb4fb7d7a1d088e9e1bd823b92953870c0947aded2a627",
+          "coverage": 2162,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-46.png",
+          "sha256": "4c6d50c1fded62488f700222c4a3873a349db160101a9d7f98fca79d0022b754",
+          "coverage": 2130,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-143.png",
+          "sha256": "f13b03c566d89cb7dfed2ab1c9d96c60d636475b842f430c0b850a2770b9f1d6",
+          "coverage": 1941,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        }
+      ]
+    },
+    {
+      "case": 21,
+      "status": "pass",
+      "elapsed_ns": 2739614800,
+      "attempt_count": 17,
+      "failure_count": 0,
+      "recoveries": 0,
+      "model": {
+        "path": "model.mgb",
+        "sha256": "6434f95af30272daa0d3ebc290c3adc7879ab136074dd005534bc9c085714e52"
+      },
+      "stages": {
+        "geometry": "pass",
+        "fidelity": "pass",
+        "replay": "pass",
+        "reload": "pass",
+        "render": "pass",
+        "visual": "not_verified"
+      },
+      "report": "21/report.json",
+      "requirement": "Cloth study: folded, sagging fabric panel with suspension rod; no dynamics required.",
+      "seed": 620221,
+      "conditions": {
+        "metres_per_grid_unit": 0.001220703125,
+        "segments": 20,
+        "roll_deg": -60,
+        "parts": 2,
+        "materials": 2
+      },
+      "inputs": [
+        "source.json",
+        "target.json"
+      ],
+      "input_sha256": {
+        "source.json": "f603bc17b60b95ce8d274e6dad5aab640dcab89e9d062481da8b21aa6ff8969b",
+        "target.json": "623765bf47899064528f49aa90b5f5aab20eab44169b90c8c55cacba04162c23"
+      },
+      "operation_counts": {
+        "configure": 2,
+        "native_open": 1,
+        "native_edit": 1,
+        "session_save": 1,
+        "native_save": 2,
+        "load": 3,
+        "export": 3,
+        "session_load": 1,
+        "open": 2,
+        "query_asset_capabilities": 1,
+        "query": 1,
+        "save": 1,
+        "review": 3
+      },
+      "peak_working_set_bytes": {
+        "design": 14401536,
+        "reopen": 46727168
+      },
+      "cpu_ns": {
+        "design": 171875000,
+        "reopen": 531250000
+      },
+      "artifact_bytes": 1282206,
+      "views": [
+        {
+          "path": "view--35.png",
+          "sha256": "f23928429ed4adef600b88873def09c3eed78fe9cab1ecee7a1ed54dfd461696",
+          "coverage": 1670,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-46.png",
+          "sha256": "f1516d238599796c0351cb28a8c939c303f6327a47839935ae104f69d5b6f20e",
+          "coverage": 1471,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-143.png",
+          "sha256": "bfddab367f7a2192d856c4607a2111908e60298fbcac8a397bd08eb27ec5b2e5",
+          "coverage": 1449,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        }
+      ]
+    },
+    {
+      "case": 22,
+      "status": "pass",
+      "elapsed_ns": 62472307600,
+      "attempt_count": 17,
+      "failure_count": 0,
+      "recoveries": 0,
+      "model": {
+        "path": "model.mgb",
+        "sha256": "3d4daa83b46d71ddd122c336a9fdc1f42db9bbde9ad7b4d15c2e912dc9c0a4bf"
+      },
+      "stages": {
+        "geometry": "pass",
+        "fidelity": "pass",
+        "replay": "pass",
+        "reload": "pass",
+        "render": "pass",
+        "visual": "not_verified"
+      },
+      "report": "22/report.json",
+      "requirement": "Hair study: bundle of individually tapered, curved locks with varied length.",
+      "seed": 620222,
+      "conditions": {
+        "metres_per_grid_unit": 0.0010986328125,
+        "yaw_deg": -31,
+        "segments": 12,
+        "parts": 17,
+        "materials": 3
+      },
+      "inputs": [
+        "source.json",
+        "target.json"
+      ],
+      "input_sha256": {
+        "source.json": "61ef2d2f46c86ec38aafc629fdba6766f4aeda589432eea17d18a1f6dcae0bff",
+        "target.json": "11dcd8a15ded3c0e09953fd1f60dc0cb1de7887e74e4e94ff3a469aea3cc7bee"
+      },
+      "operation_counts": {
+        "configure": 2,
+        "native_open": 1,
+        "native_edit": 1,
+        "session_save": 1,
+        "native_save": 2,
+        "load": 3,
+        "export": 3,
+        "session_load": 1,
+        "open": 2,
+        "query_asset_capabilities": 1,
+        "query": 1,
+        "save": 1,
+        "review": 3
+      },
+      "peak_working_set_bytes": {
+        "design": 233398272,
+        "reopen": 243171328
+      },
+      "cpu_ns": {
+        "design": 24234375000,
+        "reopen": 22531250000
+      },
+      "artifact_bytes": 101688121,
+      "views": [
+        {
+          "path": "view--35.png",
+          "sha256": "78845fbe4ebdbc90c5f1ed18ec13410fc6c50296f4ee6f4ad9911aff757c892f",
+          "coverage": 866,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-46.png",
+          "sha256": "57d7535bd8cade4702323b3ed89cf6b9e05ba64526113d9350cd6fae48184910",
+          "coverage": 276,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-143.png",
+          "sha256": "323a5029daa29eb170f26fe3b2a52c53143bb2d53d46c50e12446a6abee24c85",
+          "coverage": 675,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        }
+      ]
+    },
+    {
+      "case": 23,
+      "status": "pass",
+      "elapsed_ns": 2940254900,
+      "attempt_count": 18,
+      "failure_count": 0,
+      "recoveries": 0,
+      "model": {
+        "path": "model.mgb",
+        "sha256": "eb2506442449c0d60bd15561c36a2c4aeb3493d17973915e4f9ef83744473bf1"
+      },
+      "stages": {
+        "geometry": "pass",
+        "fidelity": "pass",
+        "replay": "pass",
+        "reload": "pass",
+        "render": "pass",
+        "visual": "not_verified"
+      },
+      "report": "23/report.json",
+      "requirement": "Rigged robot: two joints, inverse binds, normalized weights and moving upper body.",
+      "seed": 620223,
+      "conditions": {
+        "metres_per_grid_unit": 0.0008544921875,
+        "yaw_deg": 55,
+        "segments": 20,
+        "parts": 5,
+        "materials": 3,
+        "target_key": {
+          "node": 0,
+          "primitive": 0
+        },
+        "pose_vertex": 38,
+        "original_poses_mm": [
+          [
+            32.470703125,
+            251.220703125,
+            6.40869140625
+          ],
+          [
+            32.470703125,
+            251.220703125,
+            6.40869140625
+          ],
+          [
+            32.470703125,
+            266.845703125,
+            6.40869140625
+          ],
+          [
+            32.470703125,
+            282.470703125,
+            6.40869140625
+          ]
+        ],
+        "original_vertex_mm": [
+          41.412672307131935,
+          0,
+          -43.5009279144034
+        ]
+      },
+      "inputs": [
+        "stock.json",
+        "stock.mgb",
+        "fixture.mgb"
+      ],
+      "input_sha256": {
+        "stock.json": "f7d94bf63c665d9d2b34f290e63c4c86e81590dbe734acc2993ab68551e7a6b7",
+        "stock.mgb": "58de33a10a6215893c6942cd540c5a009da1d92d8172c701fab0f7c04064aeaa",
+        "fixture.mgb": "16574ce23eb3fcbca1e92ea7e16cd789c41ea283ba9482f74f7151a162f22275"
+      },
+      "operation_counts": {
+        "configure": 2,
+        "load": 1,
+        "export": 1,
+        "open": 4,
+        "query_asset_capabilities": 2,
+        "save": 4,
+        "query": 11,
+        "region": 1,
+        "move": 1,
+        "session_save": 1,
+        "session_load": 1,
+        "review": 3
+      },
+      "peak_working_set_bytes": {
+        "design": 18722816,
+        "reopen": 45178880
+      },
+      "cpu_ns": {
+        "design": 203125000,
+        "reopen": 406250000
+      },
+      "artifact_bytes": 3414958,
+      "views": [
+        {
+          "path": "view--35.png",
+          "sha256": "d225c4170cd648a5ffb31c79b2dbaca4a73175cfa4ef5a2cf71da36bc5467aaa",
+          "coverage": 2312,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-46.png",
+          "sha256": "04400b7b4f6fe98c01cbdba7a478569de513c44d60f2ad0e305b57615fd8781c",
+          "coverage": 3478,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-143.png",
+          "sha256": "51f9dd710b99ca9117a33adaff97ea06db1eab78f2fa008015046de13e83e852",
+          "coverage": 2238,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        }
+      ]
+    },
+    {
+      "case": 24,
+      "status": "pass",
+      "elapsed_ns": 3144087100,
+      "attempt_count": 18,
+      "failure_count": 0,
+      "recoveries": 0,
+      "model": {
+        "path": "model.mgb",
+        "sha256": "5db36571541c05521bc8b517119ee3871898776044b91bb03b5974e35df4b5c6"
+      },
+      "stages": {
+        "geometry": "pass",
+        "fidelity": "pass",
+        "replay": "pass",
+        "reload": "pass",
+        "render": "pass",
+        "visual": "not_verified"
+      },
+      "report": "24/report.json",
+      "requirement": "Morph animation: localized expansion with bind, start, midpoint and end samples.",
+      "seed": 620224,
+      "conditions": {
+        "metres_per_grid_unit": 0.0013427734375,
+        "yaw_deg": -20,
+        "segments": 16,
+        "parts": 1,
+        "materials": 1,
+        "target_key": {
+          "node": 0,
+          "primitive": 0
+        },
+        "pose_vertex": 62,
+        "original_poses_mm": [
+          [
+            22.185870356072364,
+            164.48974609375,
+            11.675949537958859
+          ],
+          [
+            22.185870356072364,
+            164.48974609375,
+            11.675949537958859
+          ],
+          [
+            29.527218955962276,
+            164.48974609375,
+            14.347981907690645
+          ],
+          [
+            36.86856755585218,
+            164.48974609375,
+            17.020014277422433
+          ]
+        ],
+        "original_vertex_mm": [
+          22.185870356072364,
+          -164.48974609375,
+          11.675949537958859
+        ]
+      },
+      "inputs": [
+        "stock.json",
+        "stock.mgb",
+        "fixture.mgb"
+      ],
+      "input_sha256": {
+        "stock.json": "7537d2ec3c378926b0e47f4c492273d1546753313e118438aca994ac8b3fc2f5",
+        "stock.mgb": "b89d144a4b3a8861a5e45db0200db2a8b4f982cffdd96bf3916036edeab60ee8",
+        "fixture.mgb": "565f30d8011203899191c5bc454d4d7cc5091fe5c6febd651300c8793dcac6db"
+      },
+      "operation_counts": {
+        "configure": 2,
+        "load": 1,
+        "export": 1,
+        "open": 4,
+        "query_asset_capabilities": 2,
+        "save": 4,
+        "query": 11,
+        "region": 1,
+        "move": 1,
+        "session_save": 1,
+        "session_load": 1,
+        "review": 3
+      },
+      "peak_working_set_bytes": {
+        "design": 18702336,
+        "reopen": 45223936
+      },
+      "cpu_ns": {
+        "design": 218750000,
+        "reopen": 406250000
+      },
+      "artifact_bytes": 4141092,
+      "views": [
+        {
+          "path": "view--35.png",
+          "sha256": "21e3ae681f99893b63b6a19105eff8827c4f2650616146cd120fdc6a3d871fc2",
+          "coverage": 8355,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-46.png",
+          "sha256": "beaaf4ee96085ee9c2b1b8af6be3a02ea483cb9f205ce59009bcb51bb79e8a05",
+          "coverage": 7065,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-143.png",
+          "sha256": "cce96fb62e2c6cb0c4fbc2c1900ef701f051fccd0ee8995ef9d7b0658522dcb7",
+          "coverage": 7745,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        }
+      ]
+    },
+    {
+      "case": 25,
+      "status": "pass",
+      "elapsed_ns": 3567561200,
+      "attempt_count": 17,
+      "failure_count": 0,
+      "recoveries": 0,
+      "model": {
+        "path": "model.mgb",
+        "sha256": "9d813a5d02187e44d3dad975b4019b3005b94234983ce9db02bf8e5688847444"
+      },
+      "stages": {
+        "geometry": "pass",
+        "fidelity": "pass",
+        "replay": "pass",
+        "reload": "pass",
+        "render": "pass",
+        "visual": "not_verified"
+      },
+      "report": "25/report.json",
+      "requirement": "Game beacon: stepped base, four cage posts, luminous-coloured lens and metal cap.",
+      "seed": 620225,
+      "conditions": {
+        "metres_per_grid_unit": 0.0013427734375,
+        "yaw_deg": 77,
+        "segments": 12,
+        "parts": 8,
+        "materials": 3
+      },
+      "inputs": [
+        "source.json",
+        "target.json"
+      ],
+      "input_sha256": {
+        "source.json": "95282b973471f3287d06addea983ef1482f3cfe4c176c29a2119c06e84487ecf",
+        "target.json": "4b7686b087593c40e930fd8c8eef829655b89e81581b31515de2d171521392a6"
+      },
+      "operation_counts": {
+        "configure": 2,
+        "native_open": 1,
+        "native_edit": 1,
+        "session_save": 1,
+        "native_save": 2,
+        "load": 3,
+        "export": 3,
+        "session_load": 1,
+        "open": 2,
+        "query_asset_capabilities": 1,
+        "query": 1,
+        "save": 1,
+        "review": 3
+      },
+      "peak_working_set_bytes": {
+        "design": 19943424,
+        "reopen": 50786304
+      },
+      "cpu_ns": {
+        "design": 593750000,
+        "reopen": 828125000
+      },
+      "artifact_bytes": 2494201,
+      "views": [
+        {
+          "path": "view--35.png",
+          "sha256": "b5ba273734090c071e89f57b6e65d190a7f882f810433a6bf853bba3c1cc29e6",
+          "coverage": 2680,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-46.png",
+          "sha256": "ab5ff3ab3e0a66c306270963610a9d113a605848cdb5a18f1de84544e9484e00",
+          "coverage": 2647,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-143.png",
+          "sha256": "daebc259dcad7d781c498e0bcd112ac9305f81799daea535b4f4c3556d8b2d5a",
+          "coverage": 2825,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        }
+      ]
+    },
+    {
+      "case": 26,
+      "status": "pass",
+      "elapsed_ns": 3147981000,
+      "attempt_count": 16,
+      "failure_count": 0,
+      "recoveries": 0,
+      "model": {
+        "path": "model.mgb",
+        "sha256": "44988963c23130892f0b3753bd867600b48a472f00760f4138a995de9d810ae4"
+      },
+      "stages": {
+        "geometry": "pass",
+        "fidelity": "pass",
+        "replay": "pass",
+        "reload": "pass",
+        "render": "pass",
+        "visual": "not_verified"
+      },
+      "report": "26/report.json",
+      "requirement": "Instance field: at least 100 hierarchical placements sharing one mesh; isolate one edit.",
+      "seed": 620226,
+      "conditions": {
+        "metres_per_grid_unit": 0.0010986328125,
+        "yaw_deg": -71,
+        "segments": 12,
+        "parts": 1,
+        "materials": 1,
+        "target_key": {
+          "node": 0,
+          "primitive": 0
+        },
+        "rows": 12,
+        "columns": 12,
+        "instances": 144,
+        "original_vertex_mm": [
+          -73.00773633380047,
+          -101.07421875,
+          -39.92988027419687
+        ]
+      },
+      "inputs": [
+        "stock.json",
+        "stock.mgb",
+        "fixture.mgb"
+      ],
+      "input_sha256": {
+        "stock.json": "136631f64b96fd397edcb346fd7bcddce3c06294806dd874f681f5fe262c2c67",
+        "stock.mgb": "e22eea9e6044257701b75edfa09ad212ff6ae077048176352f83ab353831d4bc",
+        "fixture.mgb": "18f4dbe47f6b4370c83daf81fa07c0c8d51587a619f2c333541162cb824a2a92"
+      },
+      "operation_counts": {
+        "configure": 2,
+        "load": 1,
+        "export": 1,
+        "open": 4,
+        "query_asset_capabilities": 2,
+        "save": 4,
+        "query": 3,
+        "region": 1,
+        "move": 1,
+        "session_save": 1,
+        "session_load": 1,
+        "review": 3
+      },
+      "peak_working_set_bytes": {
+        "design": 15630336,
+        "reopen": 55894016
+      },
+      "cpu_ns": {
+        "design": 171875000,
+        "reopen": 1125000000
+      },
+      "artifact_bytes": 962724,
+      "views": [
+        {
+          "path": "view--35.png",
+          "sha256": "a4cf26746db83ef98e0252b9a8afe18e1b677447dcd2910f986b865ec4a7be86",
+          "coverage": 844,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-46.png",
+          "sha256": "37bfe84216dad42425142e69d61dd88fbac8af834bdaf451d5db410c4eb948e5",
+          "coverage": 756,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-143.png",
+          "sha256": "9e1b83a888d9e5a4e4a42152a6b38db560ffd0cc7df31affb70f5b47c96a60cc",
+          "coverage": 1129,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        }
+      ]
+    },
+    {
+      "case": 27,
+      "status": "pass",
+      "elapsed_ns": 2267742700,
+      "attempt_count": 17,
+      "failure_count": 0,
+      "recoveries": 0,
+      "model": {
+        "path": "model.mgb",
+        "sha256": "983ad31ce5e064966b6be7d4870840abe7774bb135ec0687441126145c4b668e"
+      },
+      "stages": {
+        "geometry": "pass",
+        "fidelity": "pass",
+        "replay": "pass",
+        "reload": "pass",
+        "render": "pass",
+        "visual": "not_verified"
+      },
+      "report": "27/report.json",
+      "requirement": "Import GLB: move one geometric corner including UV duplicates, protect the other instance.",
+      "seed": 620227,
+      "conditions": {
+        "metres_per_grid_unit": 0.0010986328125,
+        "yaw_deg": 12,
+        "segments": 12,
+        "parts": 1,
+        "materials": 1,
+        "target_key": {
+          "node": 0,
+          "primitive": 0
+        },
+        "rows": 1,
+        "columns": 2,
+        "instances": 2,
+        "original_vertex_mm": [
+          -83.55574456431474,
+          -101.07421875,
+          -49.63029361180003
+        ]
+      },
+      "inputs": [
+        "stock.json",
+        "stock.mgb",
+        "fixture.mgb",
+        "source.glb"
+      ],
+      "input_sha256": {
+        "stock.json": "faf795c3b1ab867a2ef6b86288b085717e3aa50806a8e7e2be0f455cb41fca48",
+        "stock.mgb": "cd78b86f655288632d86e1183ada139dc7f0ce01d330196a7c6776a1175267eb",
+        "fixture.mgb": "bf6fdc4faadb7adb013373c16636cbeaba83dee393d4401e30532f2b1fb5d492",
+        "source.glb": "1bc2a68985d9f9a2b763a532a79b508d5762b6a28e4c9cea4f35c653816563fe"
+      },
+      "operation_counts": {
+        "configure": 2,
+        "load": 1,
+        "export": 1,
+        "exchange": 1,
+        "open": 4,
+        "query_asset_capabilities": 2,
+        "save": 4,
+        "query": 3,
+        "region": 1,
+        "move": 1,
+        "session_save": 1,
+        "session_load": 1,
+        "review": 3
+      },
+      "peak_working_set_bytes": {
+        "design": 11853824,
+        "reopen": 43298816
+      },
+      "cpu_ns": {
+        "design": 62500000,
+        "reopen": 343750000
+      },
+      "artifact_bytes": 117883,
+      "views": [
+        {
+          "path": "view--35.png",
+          "sha256": "3875d81c49daaf45cf63c344d72bce44b6f7823c1340f5f19f7939ae08921a3b",
+          "coverage": 2696,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-46.png",
+          "sha256": "51f4d0a47a862d1dd8427e9219485317ee187076a30d4ddee264f61cc8f92ff8",
+          "coverage": 2611,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-143.png",
+          "sha256": "f1ae830968780e5111f7854f91294bf031db9961b6fbbf8b1433554106c18de8",
+          "coverage": 2680,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        }
+      ]
+    },
+    {
+      "case": 28,
+      "status": "pass",
+      "elapsed_ns": 3097564900,
+      "attempt_count": 17,
+      "failure_count": 0,
+      "recoveries": 0,
+      "model": {
+        "path": "model.mgb",
+        "sha256": "d100b0926f6f8d29a6842d09156e9e9ae9f5eecc616a0fc5709d0d1816c42ad3"
+      },
+      "stages": {
+        "geometry": "pass",
+        "fidelity": "pass",
+        "replay": "pass",
+        "reload": "pass",
+        "render": "pass",
+        "visual": "not_verified"
+      },
+      "report": "28/report.json",
+      "requirement": "Import animated robot GLB: split one face; transfer skin, UV and morph; retain poses.",
+      "seed": 620228,
+      "conditions": {
+        "metres_per_grid_unit": 0.0010986328125,
+        "yaw_deg": -37,
+        "segments": 20,
+        "parts": 5,
+        "materials": 3,
+        "target_key": {
+          "node": 0,
+          "primitive": 0
+        },
+        "pose_vertex": 38,
+        "original_poses_mm": [
+          [
+            41.748046875,
+            322.998046875,
+            8.23974609375
+          ],
+          [
+            41.748046875,
+            322.998046875,
+            8.23974609375
+          ],
+          [
+            49.560546875,
+            338.623046875,
+            8.23974609375
+          ],
+          [
+            57.373046875,
+            354.248046875,
+            8.23974609375
+          ]
+        ],
+        "split_face": 12
+      },
+      "inputs": [
+        "stock.json",
+        "stock.mgb",
+        "fixture.mgb",
+        "source.glb"
+      ],
+      "input_sha256": {
+        "stock.json": "5102b8d78a7e1a3fa8d1e7a7cd6a442a429852ab5add31f776ee882e8e4a7b18",
+        "stock.mgb": "939296d5f99925fafa0625d77f2528e7dbce6349cb9e876cb6c871074b8a8819",
+        "fixture.mgb": "e9156ed1afb09b172b4e5fd43c9d0eca99ffbcc487989522fdf194783c03af54",
+        "source.glb": "7bec88b5e53ec970e8a2abcec6392a5d5fdc5108e5ca213143e7e74030519eca"
+      },
+      "operation_counts": {
+        "configure": 2,
+        "load": 1,
+        "export": 1,
+        "exchange": 1,
+        "open": 4,
+        "query_asset_capabilities": 2,
+        "save": 4,
+        "query": 9,
+        "region": 1,
+        "rebuild": 1,
+        "session_save": 1,
+        "session_load": 1,
+        "review": 3
+      },
+      "peak_working_set_bytes": {
+        "design": 19103744,
+        "reopen": 45977600
+      },
+      "cpu_ns": {
+        "design": 250000000,
+        "reopen": 484375000
+      },
+      "artifact_bytes": 4943022,
+      "views": [
+        {
+          "path": "view--35.png",
+          "sha256": "42ba577b0a930416c14a7e12e32d1a2f836d17311f528c2d14cdd24d3173abbd",
+          "coverage": 3417,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-46.png",
+          "sha256": "157ae18792702f75a4533463b68bd8717eee623575fdb086cbdb42cc22e27b73",
+          "coverage": 2397,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-143.png",
+          "sha256": "616c31e9566e79f9e32b1444b65e64d9453ddf1e70a2116af9723fd234094268",
+          "coverage": 3272,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        }
+      ]
+    },
+    {
+      "case": 29,
+      "status": "pass",
+      "elapsed_ns": 2680191600,
+      "attempt_count": 23,
+      "failure_count": 0,
+      "recoveries": 0,
+      "model": {
+        "path": "model.mgb",
+        "sha256": "67cc47a58abef0cc9d6d62c7cae943ae757b860ee2c38d94586bbe79339becc3"
+      },
+      "stages": {
+        "geometry": "pass",
+        "fidelity": "pass",
+        "replay": "pass",
+        "reload": "pass",
+        "render": "pass",
+        "visual": "not_verified"
+      },
+      "report": "29/report.json",
+      "requirement": "Batch exchange: GLB, glTF, OBJ, PLY and STL; reopen each and retain triangles.",
+      "seed": 620229,
+      "conditions": {
+        "metres_per_grid_unit": 0.0008544921875,
+        "yaw_deg": -30,
+        "segments": 16,
+        "parts": 1,
+        "materials": 1
+      },
+      "inputs": [
+        "source.json",
+        "target.json"
+      ],
+      "input_sha256": {
+        "source.json": "0a3df76fa3819caeb93893e2e64a0df30b5093b9ca64878bc222677835060083",
+        "target.json": "8ac7be684113e16e834330972f1d8f68dcec1e5f0fbbd46a68c59d029790f971"
+      },
+      "operation_counts": {
+        "configure": 2,
+        "native_open": 1,
+        "native_edit": 1,
+        "session_save": 1,
+        "native_save": 2,
+        "load": 3,
+        "export": 3,
+        "session_load": 1,
+        "open": 7,
+        "query_asset_capabilities": 1,
+        "query": 1,
+        "save": 6,
+        "exchange": 1,
+        "review": 3
+      },
+      "peak_working_set_bytes": {
+        "design": 11907072,
+        "reopen": 45395968
+      },
+      "cpu_ns": {
+        "design": 46875000,
+        "reopen": 593750000
+      },
+      "artifact_bytes": 523711,
+      "views": [
+        {
+          "path": "view--35.png",
+          "sha256": "4a196d61bc85d6165c8df4f3ee4ed10533a23a70db5afbafc3d7a2b51037852e",
+          "coverage": 5760,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-46.png",
+          "sha256": "7a92e25b16e046af9af4cc974d16a6a62ce946177a1a01da63d7a7b00d9ff686",
+          "coverage": 3112,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-143.png",
+          "sha256": "9d931fc55def1f0ee91b9aab58f797da264dfa16299e5f6d42c1c17e56aba12c",
+          "coverage": 5724,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        }
+      ]
+    },
+    {
+      "case": 30,
+      "status": "pass",
+      "elapsed_ns": 7314986800,
+      "attempt_count": 17,
+      "failure_count": 0,
+      "recoveries": 0,
+      "model": {
+        "path": "model.mgb",
+        "sha256": "f94a018685ca6ad8da144b518299d4a98bf11ea9df651dffe29dc76718144980"
+      },
+      "stages": {
+        "geometry": "pass",
+        "fidelity": "pass",
+        "replay": "pass",
+        "reload": "pass",
+        "render": "pass",
+        "visual": "not_verified"
+      },
+      "report": "30/report.json",
+      "requirement": "Gallery: multiple rooms, spiral stairs and freestanding sculpture, three finishes.",
+      "seed": 620230,
+      "conditions": {
+        "metres_per_grid_unit": 0.0013427734375,
+        "yaw_deg": -70,
+        "segments": 20,
+        "treads": 13,
+        "parts": 47,
+        "materials": 3
+      },
+      "inputs": [
+        "source.json",
+        "target.json"
+      ],
+      "input_sha256": {
+        "source.json": "2c23108c290e0c5140c22255a86ead5b66c5b40a0169b74eb310723f5f2cf538",
+        "target.json": "2cb3c9ba4ee496c92a8ec68f2b9a58f2ee3faa0a4ea743907035fd6836b14b0f"
+      },
+      "operation_counts": {
+        "configure": 2,
+        "native_open": 1,
+        "native_edit": 1,
+        "session_save": 1,
+        "native_save": 2,
+        "load": 3,
+        "export": 3,
+        "session_load": 1,
+        "open": 2,
+        "query_asset_capabilities": 1,
+        "query": 1,
+        "save": 1,
+        "review": 3
+      },
+      "peak_working_set_bytes": {
+        "design": 31154176,
+        "reopen": 60608512
+      },
+      "cpu_ns": {
+        "design": 2140625000,
+        "reopen": 2281250000
+      },
+      "artifact_bytes": 7989528,
+      "views": [
+        {
+          "path": "view--35.png",
+          "sha256": "564576b102ef32cb73075a0ca702bbad6f2c8fce81d6efa6c317e7cd57d32e59",
+          "coverage": 2903,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-46.png",
+          "sha256": "be0520c13ac506344a825300676cc1e47d60ba9a7c9f69e2cd260e740f08c808",
+          "coverage": 2475,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        },
+        {
+          "path": "view-143.png",
+          "sha256": "0945cf1d7fd7227356cfca514d3928858184bcbb7762359568d76d28ade1ed33",
+          "coverage": 3408,
+          "adapter": "NVIDIA GeForce GTX 1050 Ti",
+          "actual": "hardware"
+        }
+      ]
+    }
+  ],
+  "windows_release": [
+    {
+      "suite": "reverse_lines",
+      "required": 4,
+      "discovered": 4,
+      "ran": 4,
+      "passed": [
+        "edit_empty_stale_and_mcp",
+        "hole_missing_feature_occlusion_and_perspective",
+        "internal_groove_and_swapped_image",
+        "orthographic_independence_and_correction"
+      ],
+      "failed": [],
+      "skipped": [],
+      "filtered_outside_manifest": 0,
+      "unconfirmed": [],
+      "exit_code": 0,
+      "not_run": 0,
+      "timeout": 0
+    },
+    {
+      "suite": "surface_textures",
+      "required": 2,
+      "discovered": 2,
+      "ran": 2,
+      "passed": [
+        "native_examples_and_invalid_segments",
+        "projected_paths_and_geometry_identity"
+      ],
+      "failed": [],
+      "skipped": [],
+      "filtered_outside_manifest": 0,
+      "unconfirmed": [],
+      "exit_code": 0,
+      "not_run": 0,
+      "timeout": 0
+    },
+    {
+      "suite": "alignment",
+      "required": 7,
+      "discovered": 7,
+      "ran": 7,
+      "passed": [
+        "single_view_concave_hole",
+        "single_view_fresh_local",
+        "single_view_perspective",
+        "single_view_seeded_assembly",
+        "single_view_structure_and_extra_part",
+        "single_view_t05",
+        "single_view_trace_pixels"
+      ],
+      "failed": [],
+      "skipped": [],
+      "filtered_outside_manifest": 0,
+      "unconfirmed": [],
+      "exit_code": 0,
+      "not_run": 0,
+      "timeout": 0
+    },
+    {
+      "suite": "artifact_verification",
+      "required": 8,
+      "discovered": 8,
+      "ran": 8,
+      "passed": [
+        "single_view_atomic",
+        "single_view_budget_and_invalidation",
+        "single_view_extra_semantics",
+        "single_view_float_reload",
+        "single_view_native_reload_keeps_submillimetres",
+        "single_view_reject_scope",
+        "single_view_tamper",
+        "single_view_wrong_decisions"
+      ],
+      "failed": [],
+      "skipped": [],
+      "filtered_outside_manifest": 0,
+      "unconfirmed": [],
+      "exit_code": 0,
+      "not_run": 0,
+      "timeout": 0
+    },
+    {
+      "suite": "edit_contract",
+      "required": 6,
+      "discovered": 6,
+      "ran": 6,
+      "passed": [
+        "single_view_adaptive_chord",
+        "single_view_curve_handles_and_svg",
+        "single_view_history_and_selection",
+        "single_view_locked_curve_edits",
+        "single_view_mcp_rollback",
+        "single_view_transforms_and_constraints"
+      ],
+      "failed": [],
+      "skipped": [],
+      "filtered_outside_manifest": 0,
+      "unconfirmed": [],
+      "exit_code": 0,
+      "not_run": 0,
+      "timeout": 0
+    },
+    {
+      "suite": "unit",
+      "required": 7,
+      "discovered": 7,
+      "ran": 7,
+      "passed": [
+        "studio::subpixel::alignment::bvh_matches_scan_under_transform_and_repartition",
+        "studio::subpixel::alignment::diagonal_and_equivalent_partitions",
+        "studio::subpixel::alignment::direction_and_budget",
+        "studio::subpixel::alignment::exact_threshold",
+        "studio::subpixel::alignment_projection::float_storage",
+        "studio::subpixel::alignment_projection::rotated_asymmetric_camera",
+        "studio::subpixel::alignment_projection::separate_error_domains"
+      ],
+      "failed": [],
+      "skipped": [],
+      "filtered_outside_manifest": 247,
+      "unconfirmed": [],
+      "exit_code": 0,
+      "not_run": 0,
+      "timeout": 0
+    },
+    {
+      "suite": "workspace",
+      "required": 49,
+      "discovered": 49,
+      "ran": 49,
+      "passed": [
+        "adjacent_feature_identities",
+        "analytic_arc_refinement_and_reload",
+        "annotation_matrix",
+        "brush_matrix",
+        "clearance_backtracking_global_recheck",
+        "constraints_and_rejections",
+        "curvature_join_and_release",
+        "delete_dissolve_and_repair",
+        "exact_anchor_step_cap",
+        "explicit_shared_and_penetration",
+        "forms_and_occlusion",
+        "frame_slide_and_local_normals",
+        "hidden_front_bias_and_nonuniform_parent",
+        "independent_alignment_and_skills",
+        "interrupted_candidate_and_restart",
+        "lattice::independent_roundtrip",
+        "locked_pair_and_split_limit",
+        "merge_reduce_bridge",
+        "mirrored_pose_before_save",
+        "native_indexed_patch_reload",
+        "native_log_and_parent",
+        "native_profiles_slots_and_cage",
+        "native_select_and_topology",
+        "native_template_material_and_hole",
+        "optional_quality_and_unrestricted_export",
+        "original_image_is_a_distinct_verdict",
+        "original_metric_and_distorted_preview",
+        "parameter_only_native_verification",
+        "permutation_and_orientation",
+        "real_frame_exchange_and_foreground_shell",
+        "redline_to_edit_replay_on_both_carriers",
+        "registered_order_and_quantization",
+        "repair_matrix",
+        "replay_best_after_budget",
+        "restore_triangle_and_rebind_selection",
+        "scene_graph_history",
+        "selection_matrix",
+        "simultaneous_assembly",
+        "solve_modes_and_resource_limits",
+        "spline_ellipse_and_anchor_history",
+        "split_seam_skin_animation",
+        "strict_mcp_and_recheck",
+        "subpixel_hole_and_clipping",
+        "surface_matrix",
+        "tiled_review",
+        "varied_single_view_inputs",
+        "version_branches",
+        "weak_trace_and_repair",
+        "weighted_screen_and_cage"
+      ],
+      "failed": [],
+      "skipped": [],
+      "filtered_outside_manifest": 0,
+      "unconfirmed": [],
+      "exit_code": 0,
+      "not_run": 0,
+      "timeout": 0
+    }
+  ],
+  "meridian": {
+    "counts": {
+      "accessors": 548,
+      "animations": 1,
+      "images": 6,
+      "materials": 17,
+      "meshes": 71,
+      "nodes": 133,
+      "scenes": 1,
+      "skins": 1
+    },
+    "precision": {
+      "components": 5398883,
+      "domain": "Q127.128 -> IEEE binary32 -> Q127.128",
+      "max_absolute": "0.000000079472859700520833333333333333332",
+      "max_animation_output_component": "0.000000059049301775172749229599186692104",
+      "max_animation_time_s": "0.000000079472859700520833333333333333332",
+      "max_error_numerator": "27043212804868893898596335048021",
+      "max_local_position_m": "0.00000005960458475311517852617285703055",
+      "rounded": 4933753,
+      "worst_accessor_component": [
+        498,
+        25
+      ]
+    },
+    "matching_accessors": 548,
+    "matching_images": 6,
+    "sha256": "b1939edb46800c6c3d85041de55f3de81d500c13a7ed145bb9bf1f5078feeaa9",
+    "native_audit": {
+      "sha256": "5696b89ec26025aaf948df74b2614976d6e444421282979620baeb11b1cf78b4",
+      "primitives": 71,
+      "vertices": 449028,
+      "triangles": 784608,
+      "streams": 548,
+      "scope": "dense export layout, extrema, indices and weights",
+      "independent_holdout": "pending"
+    },
+    "adapter": {
+      "actual": "hardware",
+      "debug_layer": false,
+      "device_id": 7298,
+      "feature_level": "11_0",
+      "name": "NVIDIA GeForce GTX 1050 Ti",
+      "requested": "hardware",
+      "vendor_id": 4318
+    },
+    "differences": {
+      "action": {
+        "front": {
+          "native": {
+            "foreground_union": 38437,
+            "max_code_delta": 1,
+            "pixel_exact": false,
+            "pixels": 24,
+            "sum_abs_rgba": [
+              7,
+              12,
+              7,
+              0
+            ]
+          },
+          "reference": {
+            "foreground_union": 38437,
+            "max_code_delta": 0,
+            "pixel_exact": true,
+            "pixels": 0,
+            "sum_abs_rgba": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "materials": {
+          "native": {
+            "foreground_union": 34683,
+            "max_code_delta": 1,
+            "pixel_exact": false,
+            "pixels": 30,
+            "sum_abs_rgba": [
+              12,
+              12,
+              13,
+              1
+            ]
+          },
+          "reference": {
+            "foreground_union": 34683,
+            "max_code_delta": 0,
+            "pixel_exact": true,
+            "pixels": 0,
+            "sum_abs_rgba": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "bind": {
+        "front": {
+          "native": {
+            "foreground_union": 38445,
+            "max_code_delta": 22,
+            "pixel_exact": false,
+            "pixels": 21,
+            "sum_abs_rgba": [
+              30,
+              24,
+              19,
+              0
+            ]
+          },
+          "reference": {
+            "foreground_union": 38445,
+            "max_code_delta": 0,
+            "pixel_exact": true,
+            "pixels": 0,
+            "sum_abs_rgba": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "materials": {
+          "native": {
+            "foreground_union": 34536,
+            "max_code_delta": 2,
+            "pixel_exact": false,
+            "pixels": 29,
+            "sum_abs_rgba": [
+              12,
+              12,
+              11,
+              1
+            ]
+          },
+          "reference": {
+            "foreground_union": 34536,
+            "max_code_delta": 0,
+            "pixel_exact": true,
+            "pixels": 0,
+            "sum_abs_rgba": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    }
+  },
+  "presets": {
+    "blender": {
+      "validatorVersion": "2.0.0-dev.3.10",
+      "errors": 0,
+      "warnings": 0,
+      "sha256": "f00c1955965a26a7f9401ee03efec92d2c6d81f46627bceb6fe499671011887d",
+      "maps": {
+        "ao": "c951c5ae80c4fad4c06078b0efd6d3939253c76e4783452c23b4505153957e89",
+        "base_color": "6bc3c180c44341e497828281619731fba7ea3e688c596ae1388f4bc370d43bc6",
+        "metallic": "ce83da3f9dbd111a5fd20a470b5d865c4131eccf5d118cd13d31ae3b638f32cc",
+        "normal": "27c337a58849808b9411e7abf02da5192380bbc8402e7b7b8bb8a7df438557ff",
+        "roughness": "7813dca15f93cecc66c9a938a5fb50cd459ca933f577a0f32c17602164626c61"
+      },
+      "host": {
+        "version": "5.3.1",
+        "meshes": 1,
+        "sidecars": 5
+      }
+    },
+    "maya": {
+      "validatorVersion": "2.0.0-dev.3.10",
+      "errors": 0,
+      "warnings": 0,
+      "sha256": "f00c1955965a26a7f9401ee03efec92d2c6d81f46627bceb6fe499671011887d",
+      "maps": {
+        "ao": "c951c5ae80c4fad4c06078b0efd6d3939253c76e4783452c23b4505153957e89",
+        "base_color": "6bc3c180c44341e497828281619731fba7ea3e688c596ae1388f4bc370d43bc6",
+        "metallic": "ce83da3f9dbd111a5fd20a470b5d865c4131eccf5d118cd13d31ae3b638f32cc",
+        "normal": "27c337a58849808b9411e7abf02da5192380bbc8402e7b7b8bb8a7df438557ff",
+        "roughness": "7813dca15f93cecc66c9a938a5fb50cd459ca933f577a0f32c17602164626c61"
+      },
+      "host": null
+    },
+    "3ds_max": {
+      "validatorVersion": "2.0.0-dev.3.10",
+      "errors": 0,
+      "warnings": 0,
+      "sha256": "f00c1955965a26a7f9401ee03efec92d2c6d81f46627bceb6fe499671011887d",
+      "maps": {
+        "ao": "c951c5ae80c4fad4c06078b0efd6d3939253c76e4783452c23b4505153957e89",
+        "base_color": "6bc3c180c44341e497828281619731fba7ea3e688c596ae1388f4bc370d43bc6",
+        "metallic": "ce83da3f9dbd111a5fd20a470b5d865c4131eccf5d118cd13d31ae3b638f32cc",
+        "normal": "e25105b915830b4e82a02881cd7e02f1e89a122aa141a65d5b6ff28d6d466f69",
+        "roughness": "7813dca15f93cecc66c9a938a5fb50cd459ca933f577a0f32c17602164626c61"
+      },
+      "host": null
+    },
+    "substance_painter": {
+      "validatorVersion": "2.0.0-dev.3.10",
+      "errors": 0,
+      "warnings": 0,
+      "sha256": "f00c1955965a26a7f9401ee03efec92d2c6d81f46627bceb6fe499671011887d",
+      "maps": {
+        "ao": "c951c5ae80c4fad4c06078b0efd6d3939253c76e4783452c23b4505153957e89",
+        "base_color": "6bc3c180c44341e497828281619731fba7ea3e688c596ae1388f4bc370d43bc6",
+        "metallic": "ce83da3f9dbd111a5fd20a470b5d865c4131eccf5d118cd13d31ae3b638f32cc",
+        "normal": "e25105b915830b4e82a02881cd7e02f1e89a122aa141a65d5b6ff28d6d466f69",
+        "roughness": "7813dca15f93cecc66c9a938a5fb50cd459ca933f577a0f32c17602164626c61"
+      },
+      "host": null
+    },
+    "unity": {
+      "validatorVersion": "2.0.0-dev.3.10",
+      "errors": 0,
+      "warnings": 0,
+      "sha256": "f00c1955965a26a7f9401ee03efec92d2c6d81f46627bceb6fe499671011887d",
+      "maps": {
+        "base_color": "6bc3c180c44341e497828281619731fba7ea3e688c596ae1388f4bc370d43bc6",
+        "mask_2": "9ef696b6a0a9d230a21d05280ac0cb0c3aaf45cc4db7662538a71366fd6c967d",
+        "normal": "27c337a58849808b9411e7abf02da5192380bbc8402e7b7b8bb8a7df438557ff"
+      },
+      "host": null
+    },
+    "unreal_engine": {
+      "validatorVersion": "2.0.0-dev.3.10",
+      "errors": 0,
+      "warnings": 0,
+      "sha256": "f00c1955965a26a7f9401ee03efec92d2c6d81f46627bceb6fe499671011887d",
+      "maps": {
+        "base_color": "6bc3c180c44341e497828281619731fba7ea3e688c596ae1388f4bc370d43bc6",
+        "normal": "e25105b915830b4e82a02881cd7e02f1e89a122aa141a65d5b6ff28d6d466f69",
+        "orm_2": "fa9c25ea634fe2b4cce25c3a342188c736dd9d6d4e1c9be4ce08e0acdd1fb304"
+      },
+      "host": null
+    },
+    "godot": {
+      "validatorVersion": "2.0.0-dev.3.10",
+      "errors": 0,
+      "warnings": 0,
+      "sha256": "f00c1955965a26a7f9401ee03efec92d2c6d81f46627bceb6fe499671011887d",
+      "maps": {
+        "base_color": "6bc3c180c44341e497828281619731fba7ea3e688c596ae1388f4bc370d43bc6",
+        "normal": "27c337a58849808b9411e7abf02da5192380bbc8402e7b7b8bb8a7df438557ff",
+        "orm_2": "fa9c25ea634fe2b4cce25c3a342188c736dd9d6d4e1c9be4ce08e0acdd1fb304"
+      },
+      "host": {
+        "meshes": 1,
+        "sidecars": 3,
+        "version": "4.8-stable (steam)"
+      }
+    },
+    "three_js": {
+      "validatorVersion": "2.0.0-dev.3.10",
+      "errors": 0,
+      "warnings": 0,
+      "sha256": "f00c1955965a26a7f9401ee03efec92d2c6d81f46627bceb6fe499671011887d",
+      "maps": {
+        "ao": "c951c5ae80c4fad4c06078b0efd6d3939253c76e4783452c23b4505153957e89",
+        "base_color": "6bc3c180c44341e497828281619731fba7ea3e688c596ae1388f4bc370d43bc6",
+        "metallic": "ce83da3f9dbd111a5fd20a470b5d865c4131eccf5d118cd13d31ae3b638f32cc",
+        "normal": "27c337a58849808b9411e7abf02da5192380bbc8402e7b7b8bb8a7df438557ff",
+        "roughness": "7813dca15f93cecc66c9a938a5fb50cd459ca933f577a0f32c17602164626c61"
+      },
+      "host": {
+        "version": "188",
+        "meshes": 1,
+        "sidecars": 5
+      }
+    }
+  },
+  "codecs": {
+    "bc1.ktx2": "ktx validate passed",
+    "bc2.ktx2": "ktx validate passed",
+    "bc3.ktx2": "ktx validate passed",
+    "bc4.ktx2": "ktx validate passed",
+    "bc5.ktx2": "ktx validate passed",
+    "bc6h.ktx2": "ktx validate passed",
+    "bc6h_signed.ktx2": "ktx validate passed",
+    "bc7.ktx2": "ktx validate passed",
+    "zlib.ktx2": "ktx validate passed",
+    "zstd.ktx2": "ktx validate passed",
+    "uastc.ktx2": "ktx validate passed",
+    "uastc decode": {
+      "samples": 262144,
+      "changed": 0,
+      "max_delta": 0
+    },
+    "uastc.basis": "basisu -validate passed",
+    "external uastc": {
+      "samples": 262144,
+      "changed": 20304,
+      "max_delta": 1
+    },
+    "uastc_zstd.ktx2": "ktx validate passed",
+    "uastc_zstd decode": {
+      "samples": 262144,
+      "changed": 0,
+      "max_delta": 0
+    },
+    "external uastc_zstd": {
+      "samples": 262144,
+      "changed": 20304,
+      "max_delta": 1
+    },
+    "etc1s.ktx2": "ktx validate passed",
+    "etc1s decode": {
+      "samples": 262144,
+      "changed": 0,
+      "max_delta": 0
+    },
+    "etc1s.basis": "basisu -validate passed",
+    "external etc1s": {
+      "samples": 262144,
+      "changed": 0,
+      "max_delta": 0
+    },
+    "bc6h.dds": "DirectXTex half words exact",
+    "bc6h_signed.dds": "DirectXTex half words exact",
+    "bc7.dds": {
+      "samples": 262144,
+      "changed": 0,
+      "max_delta": 0
+    }
+  },
+  "performance_quick": {
+    "binaries": {
+      "0.6.1": "e6e222108a35fadb28408385c3d7ab936e52ae28690f9c89c8d8f8b807f4b541",
+      "0.6.2": "c84052e6483ff96fd93db82ca87342ee0e11de0f23923811a87ee063f5e5ad83"
+    },
+    "cases": {
+      "triangles-96": [
+        {
+          "version": "0.6.1",
+          "ns": {
+            "create": 11213500,
+            "materialize": 4273700,
+            "load": 1958800,
+            "query": 1301300,
+            "select": 281600,
+            "local_edit": 358200,
+            "undo": 117800,
+            "transaction": 274300,
+            "split_minus_batch": 201700,
+            "redo": 107600,
+            "session_save": 4115200,
+            "export": 3107800,
+            "replay": 3240300
+          },
+          "ram_peak_bytes": 10588160
+        },
+        {
+          "version": "0.6.2",
+          "ns": {
+            "create": 11446100,
+            "materialize": 5067600,
+            "load": 1429300,
+            "query": 599000,
+            "select": 231900,
+            "local_edit": 360500,
+            "undo": 92900,
+            "transaction": 228500,
+            "split_minus_batch": 224900,
+            "redo": 95400,
+            "session_save": 3462300,
+            "export": 3540100,
+            "replay": 3469000
+          },
+          "ram_peak_bytes": 10702848
+        }
+      ],
+      "objects-4": [
+        {
+          "version": "0.6.2",
+          "ns": {
+            "create": 5344000,
+            "materialize": 3927800,
+            "load": 1221900,
+            "query": 340200,
+            "select": 144200,
+            "local_edit": 219200,
+            "undo": 86900,
+            "transaction": 160200,
+            "split_minus_batch": 145900,
+            "redo": 79300,
+            "session_save": 3371900,
+            "export": 3055600,
+            "replay": 3152700
+          },
+          "ram_peak_bytes": 10788864
+        },
+        {
+          "version": "0.6.1",
+          "ns": {
+            "create": 6892900,
+            "materialize": 4999900,
+            "load": 2000500,
+            "query": 403300,
+            "select": 203400,
+            "local_edit": 287800,
+            "undo": 110300,
+            "transaction": 194700,
+            "split_minus_batch": 203400,
+            "redo": 100500,
+            "session_save": 3454300,
+            "export": 2645400,
+            "replay": 3043200
+          },
+          "ram_peak_bytes": 10620928
+        }
+      ],
+      "texture-64": [
+        {
+          "version": "0.6.1",
+          "ns": {
+            "create": 13081500,
+            "materialize": 21888600,
+            "load": 659600,
+            "query": 266900,
+            "select": 146800,
+            "local_edit": 224600,
+            "undo": 93500,
+            "transaction": 180900,
+            "split_minus_batch": 137200,
+            "redo": 90200,
+            "session_save": 4193800,
+            "export": 2749300,
+            "replay": 1996300
+          },
+          "ram_peak_bytes": 9728000
+        },
+        {
+          "version": "0.6.2",
+          "ns": {
+            "create": 12779100,
+            "materialize": 10141800,
+            "load": 744900,
+            "query": 248400,
+            "select": 135500,
+            "local_edit": 245600,
+            "undo": 240900,
+            "transaction": 170900,
+            "split_minus_batch": 315600,
+            "redo": 80600,
+            "session_save": 2672500,
+            "export": 2438600,
+            "replay": 1932500
+          },
+          "ram_peak_bytes": 9842688
+        }
+      ]
+    }
+  },
+  "integer_audit": {
+    "main-pe": {
+      "sha256": "c84052e6483ff96fd93db82ca87342ee0e11de0f23923811a87ee063f5e5ad83",
+      "instructions": 5509523,
+      "arithmetic_hits": 0,
+      "external_dlls": "not_audited"
+    },
+    "integer-pe": {
+      "sha256": "ede81ad75d178958a5f1b3809d89bf2b4c0df0c0e9c79380b109a14eab943a5b",
+      "instructions": 443915,
+      "arithmetic_hits": 0,
+      "external_dlls": "not_audited"
+    },
+    "single-pe": {
+      "sha256": "a0c9926621cebb71bf89dcc61d4458b3cb39ae12034b5764629f34236d3371f6",
+      "instructions": 386364,
+      "arithmetic_hits": 0,
+      "external_dlls": "not_audited"
+    },
+    "integer-ir": {
+      "scope": "integer executable crate and its first-party source dependencies",
+      "files": 28,
+      "affected_files": 0,
+      "affected_lines": 0,
+      "external_libraries": "not_audited",
+      "independent_holdout": "pending"
+    }
+  }
+}

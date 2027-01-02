@@ -1,0 +1,11 @@
+[
+  {"op":"open","path":"acceptance/fillet/strip.mgb"},
+  {"op":"region","key":{"node":0,"primitive":0},"vertices":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21],"lock_boundary":false},
+  {"op":"detect_fillet","scope":"selection"},
+  {"op":"analyze_fillet","fillet_id":{"$step":2,"pointer":"/fillets/0/fillet_id"}},
+  {"op":"repair_fillet_auto","scope":"selection","allowed_strategies":["normals_only","project_to_arc","constrained_refit"],"max_displacement_mm":0.1,"radius_tolerance_mm":0.01,"preview_only":true},
+  {"op":"repair_fillet","fillet_id":{"$step":2,"pointer":"/fillets/0/fillet_id"},"distribution":"preserve_angle","continuity":"g1","preserve_topology":true,"max_displacement_mm":0.1,"radius_tolerance_mm":0.01},
+  {"op":"undo"},
+  {"op":"rebuild_fillet","method":"rolling_ball","chord_tolerance_mm":0.01,"max_segments":64,"budget":{"max_added_vertices":40,"max_removed_vertices":20,"max_added_faces":100,"max_removed_faces":40,"max_displacement_mm":1}},
+  {"op":"asset_fidelity","strict":true}
+]

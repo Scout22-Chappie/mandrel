@@ -1,0 +1,5 @@
+[
+  {"op":"open","path":"acceptance/fillet/strip.mgb"},
+  {"op":"region","key":{"node":0,"primitive":0},"vertices":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21],"lock_boundary":false},
+  {"op":"rebuild_fillet","method":"rolling_ball","radius_mm":5,"chord_tolerance_mm":0.01,"max_segments":8,"budget":{"max_added_vertices":40,"max_removed_vertices":20,"max_added_faces":100,"max_removed_faces":40,"max_displacement_mm":1}}
+]

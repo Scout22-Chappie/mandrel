@@ -1,0 +1,16 @@
+/target/
+/tmp/
+/models/
+/.codex-attachments/
+/V3-baseline.txt
+*.glb
+*.obj
+*.mtl
+*.maps/
+*.tmp
+*.log
+*.pdb
+*.blend[0-9]*
+Thumbs.db
+__pycache__/
+*.pyc

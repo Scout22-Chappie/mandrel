@@ -1,0 +1,995 @@
+{
+  "mandrel_sha256": "6398b9e1267bb28581bd32f3e36c8e263a763fe24edc8abab289465db2f336dd",
+  "passed": {
+    "A": {
+      "name": "mechanism",
+      "edit": {
+        "part": "leftKey",
+        "material": "bronze",
+        "detached_instance": false,
+        "pose_samples": 4,
+        "max_pose_error_mm": 0
+      },
+      "mgb_sha256": "742199a5b6a53794de75f1e9be29522eb191d8fa7230c1c834a5f2c525c85809",
+      "base_sha256": "dff3b13126e130dc92379fc982485758cf57f91f816569d7ab40baa180dfd6c9",
+      "glb_sha256": "ac6e4f0ffc38995b5c719fb45e29fd28b517ca43a13c8cb8e04e60d9fcda4748",
+      "lod_sha256": "0a4dc811029031e7b4d47e6589fdafedb0bfc048534fc07dd2406ec97dd59ef5",
+      "sidecar_sha256": "1dc01cb270dabf8a39d138a8ee0bc6fc2dba4125d09cf7b6bee9c4b5117e9a6b",
+      "precision": {
+        "components": 35457,
+        "rounded": 21414,
+        "worst_q128": 10138080216851644642195138407066,
+        "max_position_nm": 5.602836608886718749999999999999,
+        "max_time_ns": 0
+      },
+      "budget": {
+        "bones": 0,
+        "draw_calls": 23,
+        "gpu_bytes": 184832,
+        "instances": 23,
+        "material_slots": 3,
+        "max_influences_per_vertex": 0,
+        "max_texture_dimension": 0,
+        "max_texture_height": 0,
+        "max_texture_width": 0,
+        "morph_targets": 0,
+        "submeshes": 13,
+        "textures": 0,
+        "triangles": 4792,
+        "unique_triangles": 3512,
+        "unique_vertices": 2942,
+        "vertices": 4322
+      },
+      "packed_budget": {
+        "bones": 0,
+        "draw_calls": 46,
+        "gpu_bytes": 276088,
+        "instances": 46,
+        "material_slots": 3,
+        "max_influences_per_vertex": 0,
+        "max_texture_dimension": 0,
+        "max_texture_height": 0,
+        "max_texture_width": 0,
+        "morph_targets": 0,
+        "submeshes": 26,
+        "textures": 0,
+        "triangles": 7108,
+        "unique_triangles": 5268,
+        "unique_vertices": 4593,
+        "vertices": 6633
+      },
+      "strataweave_budget": {
+        "max_vertices": 4593,
+        "max_triangles": 5268,
+        "max_nodes": 46,
+        "max_instances": 23,
+        "max_drawn_triangles": 4792,
+        "max_texture_bytes": 0,
+        "max_geometry_bytes": 375852
+      },
+      "collision": {
+        "count": 23,
+        "max_error_m": 0.030049757318353981479270654096328177302,
+        "joint_bound": 0,
+        "max_corner_error_m": 0.00000000000000000000000000000000000000105794491574005875717186288350002111003679900109487876935787653565057553350925445556640625
+      },
+      "lod": {
+        "target_triangles": 1756,
+        "triangles": 1756,
+        "target_reached": true,
+        "geometry_bytes": 89784,
+        "geometric_error_m": 0.019144757551697995120600547161352856685,
+        "mean_geometric_error_m": 0.002166474278136610682129356080502507696,
+        "silhouette_deviation_m": 0.00132438888796996468007934935668041827,
+        "pose_error_m": 0.019144757551697995120600547161352856685,
+        "pose_samples": [
+          {
+            "animation": null,
+            "time_s": 0
+          },
+          {
+            "animation": 0,
+            "time_s": 0
+          },
+          {
+            "animation": 0,
+            "time_s": 1
+          },
+          {
+            "animation": 0,
+            "time_s": 2
+          }
+        ],
+        "attribute_changes": {
+          "changed_rows": 1291,
+          "max_morph_delta_m": 0,
+          "max_uv_delta": 0.036426989088846288416858122318439300242,
+          "max_weight_delta": 0
+        },
+        "rejections": {
+          "component_extremum": 808,
+          "degenerate_face": 4,
+          "face_turn": 13,
+          "link_condition": 38,
+          "local_spacing": 2520,
+          "open_or_material_boundary": 679,
+          "seam_corner": 63,
+          "silhouette": 1527,
+          "split_seam": 246
+        },
+        "distance": 10,
+        "scene": 1
+      },
+      "khronos": {
+        "base.glb": {
+          "version": "2.0.0-dev.3.10",
+          "errors": 0,
+          "warnings": 0,
+          "infos": 26
+        },
+        "lod.glb": {
+          "version": "2.0.0-dev.3.10",
+          "errors": 0,
+          "warnings": 0,
+          "infos": 26
+        },
+        "asset.glb": {
+          "version": "2.0.0-dev.3.10",
+          "errors": 0,
+          "warnings": 0,
+          "infos": 52
+        }
+      },
+      "roundtrip": {
+        "base": "byte_identical",
+        "asset": "byte_identical"
+      },
+      "hardware": {
+        "status": "verified",
+        "scope": "Mandrel Studio D3D11 geometry diagnostics on asset.glb",
+        "adapter": {
+          "actual": "hardware",
+          "debug_layer": false,
+          "device_id": 7298,
+          "feature_level": "11_0",
+          "name": "NVIDIA GeForce GTX 1050 Ti",
+          "requested": "hardware",
+          "vendor_id": 4318
+        },
+        "scenes": [
+          {
+            "path": "mandrel-scene-0.png",
+            "png_sha256": "8e35a5e6460321f5c40894c6ae321f6dfa07e8ad26931ad9f4479826b1fe3c82",
+            "rgba_sha256": "877ae7bcb6f8897802f719b86dee8a5871c8d40065ab310721b87324542f0933",
+            "coverage": 6932,
+            "visible_parts": 19,
+            "depth_codes": 179,
+            "draw_fingerprint": "bf13179a0ed30f79",
+            "readback_fingerprint": "27e503a34664d33e"
+          },
+          {
+            "path": "mandrel-scene-1.png",
+            "png_sha256": "da2b5dca60ccde3b535538fc91c0509fcc9d62045c884e132142b88ae80c0697",
+            "rgba_sha256": "75f304b2c7af35487b97d23bc35927a121999ef6ed633d9d0e5f841a377b31da",
+            "coverage": 6908,
+            "visible_parts": 19,
+            "depth_codes": 182,
+            "draw_fingerprint": "728329340f2f32d4",
+            "readback_fingerprint": "e25450433396404a"
+          }
+        ]
+      },
+      "schema": "strataweave.asset.v1",
+      "protocol_status": "released",
+      "producer": {
+        "arch": "x86_64",
+        "debug_assertions": false,
+        "name": "Mandrel",
+        "version": "0.7.1"
+      },
+      "profile": {
+        "engine_version": "0.2.0",
+        "sha256": "61ef363c2908d990bbc8e69fab2e3ad715e15f1237331eaa19f872c0407b3254",
+        "source": "manifest"
+      },
+      "unsupported_features": [],
+      "capability_compatible": "verified",
+      "schema_valid": "not_verified",
+      "engine_import_verified": "not_verified",
+      "runtime_verified": "not_verified",
+      "gpu_render_verified": "not_verified"
+    },
+    "B": {
+      "name": "roadster",
+      "edit": {
+        "part": "handle",
+        "material": "lacquer",
+        "detached_instance": false,
+        "pose_samples": 4,
+        "max_pose_error_mm": 0
+      },
+      "mgb_sha256": "a8d64cd209ef01c769d3f67e4aa23558b159bd214c8d238f69496339e9bef34f",
+      "base_sha256": "14303a21cf9aed2080e50e5f8c6de21f5b2c05c7f529b01cb8c82926278075d6",
+      "glb_sha256": "50807aa0e01ecb2019fc41dc2994da565672cba40756788ead1a9ca54b125f6a",
+      "lod_sha256": "3bbb815df066620c55bf15f04594637559bb6d2b2a0feb83ead49ed39ed12a07",
+      "sidecar_sha256": "376370868e87b59fd2d54c1346e962cc2f7de6ec61827bfd3333ccb9473ee547",
+      "precision": {
+        "components": 42061,
+        "rounded": 27712,
+        "worst_q128": 38155400461387578035337831781465,
+        "max_position_nm": 112.128644239308000754168233557753,
+        "max_time_ns": 0
+      },
+      "budget": {
+        "bones": 0,
+        "draw_calls": 37,
+        "gpu_bytes": 222064,
+        "instances": 37,
+        "material_slots": 5,
+        "max_influences_per_vertex": 0,
+        "max_texture_dimension": 0,
+        "max_texture_height": 0,
+        "max_texture_width": 0,
+        "morph_targets": 0,
+        "submeshes": 16,
+        "textures": 0,
+        "triangles": 8684,
+        "unique_triangles": 4316,
+        "unique_vertices": 3498,
+        "vertices": 7464
+      },
+      "packed_budget": {
+        "bones": 0,
+        "draw_calls": 74,
+        "gpu_bytes": 339488,
+        "instances": 74,
+        "material_slots": 5,
+        "max_influences_per_vertex": 0,
+        "max_texture_dimension": 0,
+        "max_texture_height": 0,
+        "max_texture_width": 0,
+        "morph_targets": 0,
+        "submeshes": 32,
+        "textures": 0,
+        "triangles": 13252,
+        "unique_triangles": 6604,
+        "unique_vertices": 5609,
+        "vertices": 11921
+      },
+      "strataweave_budget": {
+        "max_vertices": 5609,
+        "max_triangles": 6604,
+        "max_nodes": 74,
+        "max_instances": 37,
+        "max_drawn_triangles": 8684,
+        "max_texture_bytes": 0,
+        "max_geometry_bytes": 461044
+      },
+      "collision": {
+        "count": 37,
+        "max_error_m": 0.473209232750541491941200162262257015546,
+        "joint_bound": 0,
+        "max_corner_error_m": 0.00000000000000000000000000000000000000605589332896857169170232190639865401851303424872637048981260932123404927551746368408203125
+      },
+      "lod": {
+        "target_triangles": 2158,
+        "triangles": 2288,
+        "target_reached": false,
+        "geometry_bytes": 115056,
+        "geometric_error_m": 0.710670804191325567034010303783157689022,
+        "mean_geometric_error_m": 0.029083402201797185704619719943167757626,
+        "silhouette_deviation_m": 0.02572935356156303355561471317776967063,
+        "pose_error_m": 0.710670804191325567034010303783157689022,
+        "pose_samples": [
+          {
+            "animation": null,
+            "time_s": 0
+          },
+          {
+            "animation": 0,
+            "time_s": 0
+          },
+          {
+            "animation": 0,
+            "time_s": 1
+          },
+          {
+            "animation": 0,
+            "time_s": 2
+          }
+        ],
+        "attribute_changes": {
+          "changed_rows": 1387,
+          "max_morph_delta_m": 0,
+          "max_uv_delta": 0.101248483800976884734909429678745015808,
+          "max_weight_delta": 0
+        },
+        "rejections": {
+          "component_extremum": 1133,
+          "degenerate_face": 3,
+          "face_turn": 8,
+          "link_condition": 146,
+          "local_spacing": 2895,
+          "open_or_material_boundary": 925,
+          "seam_corner": 216,
+          "silhouette": 1343,
+          "split_seam": 194,
+          "uv_flip": 1
+        },
+        "stop_reason": "no admissible collapse: component_extremum, degenerate_face, face_turn, link_condition, local_spacing, open_or_material_boundary, seam_corner, silhouette, split_seam, uv_flip",
+        "distance": 10,
+        "scene": 1
+      },
+      "khronos": {
+        "base.glb": {
+          "version": "2.0.0-dev.3.10",
+          "errors": 0,
+          "warnings": 0,
+          "infos": 32
+        },
+        "lod.glb": {
+          "version": "2.0.0-dev.3.10",
+          "errors": 0,
+          "warnings": 0,
+          "infos": 32
+        },
+        "asset.glb": {
+          "version": "2.0.0-dev.3.10",
+          "errors": 0,
+          "warnings": 0,
+          "infos": 64
+        }
+      },
+      "roundtrip": {
+        "base": "byte_identical",
+        "asset": "byte_identical"
+      },
+      "hardware": {
+        "status": "verified",
+        "scope": "Mandrel Studio D3D11 geometry diagnostics on asset.glb",
+        "adapter": {
+          "actual": "hardware",
+          "debug_layer": false,
+          "device_id": 7298,
+          "feature_level": "11_0",
+          "name": "NVIDIA GeForce GTX 1050 Ti",
+          "requested": "hardware",
+          "vendor_id": 4318
+        },
+        "scenes": [
+          {
+            "path": "mandrel-scene-0.png",
+            "png_sha256": "f066a8d2b309e49fa8d33c26c91db558014b20010c611b754caf6f3b635f4e52",
+            "rgba_sha256": "4acc6e3e0bd6351cb2382b206180c752b9eee3309e2d7c931e9956568563df3b",
+            "coverage": 5382,
+            "visible_parts": 24,
+            "depth_codes": 201,
+            "draw_fingerprint": "f2de23dfafa23e76",
+            "readback_fingerprint": "ad4592d5cea5b438"
+          },
+          {
+            "path": "mandrel-scene-1.png",
+            "png_sha256": "feb2f3055ac3c76cdb0d6a075a1f46855f38c70b8a8f62eaf571c8d3a0a44b8e",
+            "rgba_sha256": "1368bcd8aaab6f5c7025a83d3c5f3bdbca93fbb5fc609369a1eed982d527770c",
+            "coverage": 5340,
+            "visible_parts": 24,
+            "depth_codes": 202,
+            "draw_fingerprint": "e358bbc6ff77446d",
+            "readback_fingerprint": "b070db33f0b7c864"
+          }
+        ]
+      },
+      "schema": "strataweave.asset.v1",
+      "protocol_status": "released",
+      "producer": {
+        "arch": "x86_64",
+        "debug_assertions": false,
+        "name": "Mandrel",
+        "version": "0.7.1"
+      },
+      "profile": {
+        "engine_version": "0.2.0",
+        "sha256": "61ef363c2908d990bbc8e69fab2e3ad715e15f1237331eaa19f872c0407b3254",
+        "source": "manifest"
+      },
+      "unsupported_features": [],
+      "capability_compatible": "verified",
+      "schema_valid": "not_verified",
+      "engine_import_verified": "not_verified",
+      "runtime_verified": "not_verified",
+      "gpu_render_verified": "not_verified"
+    },
+    "C": {
+      "name": "courier",
+      "edit": {
+        "part": "bootL",
+        "material": "felt",
+        "detached_instance": false,
+        "pose_samples": 4,
+        "max_pose_error_mm": 0
+      },
+      "mgb_sha256": "784fbf69b5b5a52127812127a91dff80df42022f22cf8f8fd30753102f8f8e93",
+      "base_sha256": "529fcc4919d4b17ed6bd5281e324693f5fbf36cdeedad3cb6f99fdd1525a7d91",
+      "glb_sha256": "c22502cdbb2604142b3b5529ca807a43f5481bab67bb77ab851cf011fc60a91e",
+      "lod_sha256": "4df878cd0171c52aea1c0985407c777e1fe1e78e88c9395e930a035603beff36",
+      "sidecar_sha256": "a13ac3abbd1317a8543ee804406977ed9278b0e4d07ab7c38ad7e9298853456c",
+      "precision": {
+        "components": 130443,
+        "rounded": 97842,
+        "worst_q128": 20120150326822457060555673275728,
+        "max_position_nm": 59.1278076171875,
+        "max_time_ns": 0
+      },
+      "budget": {
+        "bones": 17,
+        "draw_calls": 15,
+        "gpu_bytes": 727596,
+        "instances": 15,
+        "material_slots": 6,
+        "max_influences_per_vertex": 3,
+        "max_texture_dimension": 0,
+        "max_texture_height": 0,
+        "max_texture_width": 0,
+        "morph_targets": 1,
+        "submeshes": 15,
+        "textures": 0,
+        "triangles": 13692,
+        "unique_triangles": 13692,
+        "unique_vertices": 10324,
+        "vertices": 10324
+      },
+      "packed_budget": {
+        "bones": 17,
+        "draw_calls": 30,
+        "gpu_bytes": 1159516,
+        "instances": 30,
+        "material_slots": 6,
+        "max_influences_per_vertex": 3,
+        "max_texture_dimension": 0,
+        "max_texture_height": 0,
+        "max_texture_width": 0,
+        "morph_targets": 2,
+        "submeshes": 30,
+        "textures": 0,
+        "triangles": 20538,
+        "unique_triangles": 20538,
+        "unique_vertices": 16542,
+        "vertices": 16542
+      },
+      "strataweave_budget": {
+        "max_vertices": 16542,
+        "max_triangles": 20538,
+        "max_nodes": 47,
+        "max_instances": 15,
+        "max_drawn_triangles": 13692,
+        "max_texture_bytes": 0,
+        "max_geometry_bytes": 1941768
+      },
+      "collision": {
+        "count": 15,
+        "max_error_m": 0.240751921714970767268751965781387283045,
+        "joint_bound": 10,
+        "max_corner_error_m": 0.00000000000000000000000000000000000000383211158368065727597808111134452090968884971507700532011853056246764026582241058349609375
+      },
+      "lod": {
+        "target_triangles": 6846,
+        "triangles": 6846,
+        "target_reached": true,
+        "geometry_bytes": 430956,
+        "geometric_error_m": 0.065892856159465480651200036258777573222,
+        "mean_geometric_error_m": 0.004916712886209681556363800694553152445,
+        "silhouette_deviation_m": 0.006532173918436302456918468294431781867,
+        "pose_error_m": 0.067641104576353218596906829094162617538,
+        "pose_samples": [
+          {
+            "animation": null,
+            "time_s": 0
+          },
+          {
+            "animation": 0,
+            "time_s": 0
+          },
+          {
+            "animation": 0,
+            "time_s": 1
+          },
+          {
+            "animation": 0,
+            "time_s": 2
+          }
+        ],
+        "attribute_changes": {
+          "changed_rows": 4106,
+          "max_morph_delta_m": 0.00180961137401044193389276088902445727,
+          "max_uv_delta": 0.023645795679321843163971823857339989504,
+          "max_weight_delta": 0.23358510719462882429236285954070344091
+        },
+        "rejections": {
+          "component_extremum": 1257,
+          "face_turn": 9,
+          "feature_edge": 59,
+          "joint_support": 126,
+          "link_condition": 128,
+          "local_spacing": 11340,
+          "morph_change": 57,
+          "morph_support": 19,
+          "open_or_material_boundary": 1846,
+          "pose_spacing": 8,
+          "seam_corner": 21,
+          "silhouette": 5500,
+          "split_seam": 795,
+          "weight_change": 82
+        },
+        "distance": 10,
+        "scene": 1
+      },
+      "khronos": {
+        "base.glb": {
+          "version": "2.0.0-dev.3.10",
+          "errors": 0,
+          "warnings": 0,
+          "infos": 30
+        },
+        "lod.glb": {
+          "version": "2.0.0-dev.3.10",
+          "errors": 0,
+          "warnings": 0,
+          "infos": 30
+        },
+        "asset.glb": {
+          "version": "2.0.0-dev.3.10",
+          "errors": 0,
+          "warnings": 0,
+          "infos": 60
+        }
+      },
+      "roundtrip": {
+        "base": "byte_identical",
+        "asset": "byte_identical"
+      },
+      "hardware": {
+        "status": "verified",
+        "scope": "Mandrel Studio D3D11 geometry diagnostics on asset.glb",
+        "adapter": {
+          "actual": "hardware",
+          "debug_layer": false,
+          "device_id": 7298,
+          "feature_level": "11_0",
+          "name": "NVIDIA GeForce GTX 1050 Ti",
+          "requested": "hardware",
+          "vendor_id": 4318
+        },
+        "scenes": [
+          {
+            "path": "mandrel-scene-0.png",
+            "png_sha256": "509ecd3784a03c45bc70a10aa6bb51741f4929305402664de93ae1d0df905ecb",
+            "rgba_sha256": "9743a7b051bdd2483902bcdb1302619eaf01798509ffd9804e4aedbe24c704f5",
+            "coverage": 4223,
+            "visible_parts": 15,
+            "depth_codes": 218,
+            "draw_fingerprint": "a90a02845bd61f9f",
+            "readback_fingerprint": "239bac55909440f8"
+          },
+          {
+            "path": "mandrel-scene-1.png",
+            "png_sha256": "c35073ea3117555ede4b7cbc7814c4d77e8c4a0f5d338d3d2fac35bc45ba0ce1",
+            "rgba_sha256": "90eb747dba4e1cab7abfb8aced27879fe0a738777212ea5d5fb8ffd2c13b7575",
+            "coverage": 4201,
+            "visible_parts": 15,
+            "depth_codes": 218,
+            "draw_fingerprint": "78a2f5e3b7c4e8e1",
+            "readback_fingerprint": "3eab74cbf218a8c9"
+          }
+        ]
+      },
+      "schema": "strataweave.asset.v1",
+      "protocol_status": "released",
+      "producer": {
+        "arch": "x86_64",
+        "debug_assertions": false,
+        "name": "Mandrel",
+        "version": "0.7.1"
+      },
+      "profile": {
+        "engine_version": "0.2.0",
+        "sha256": "61ef363c2908d990bbc8e69fab2e3ad715e15f1237331eaa19f872c0407b3254",
+        "source": "manifest"
+      },
+      "unsupported_features": [],
+      "capability_compatible": "verified",
+      "schema_valid": "not_verified",
+      "engine_import_verified": "not_verified",
+      "runtime_verified": "not_verified",
+      "gpu_render_verified": "not_verified"
+    },
+    "D": {
+      "name": "reading_rooms",
+      "edit": {
+        "part": "room0_-1_0.bench",
+        "material": "walnut",
+        "detached_instance": true,
+        "pose_samples": 1,
+        "max_pose_error_mm": 0
+      },
+      "mgb_sha256": "751b13bc46d8f6a0fb2b467f952fc0c8ab2f0b1d34b3d478bc85936f1152f577",
+      "base_sha256": "b8c3bce18aa48ec10d6523e58dec87a4c7c6c1e8dd0a32b74523fb4d98a60c3c",
+      "glb_sha256": "cfe23bbec90947cfc811b472c13fa2c75016da8ba48ca3ec918df9720b2f5cc2",
+      "lod_sha256": "414b3c0a32942d5968a0c9160bf69b63cd91454da8663729cc90e4c82a636a92",
+      "sidecar_sha256": "0b69d91110cfd9b1956df5049894383aab8089bbac01b37c4ac6458152dbb242",
+      "precision": {
+        "components": 32520,
+        "rounded": 21273,
+        "worst_q128": 129807421463370690713262408230502,
+        "max_position_nm": 381.4697265625,
+        "max_time_ns": 0
+      },
+      "budget": {
+        "bones": 0,
+        "draw_calls": 122,
+        "gpu_bytes": 265440,
+        "instances": 122,
+        "material_slots": 4,
+        "max_influences_per_vertex": 0,
+        "max_texture_dimension": 64,
+        "max_texture_height": 64,
+        "max_texture_width": 64,
+        "morph_targets": 0,
+        "submeshes": 21,
+        "textures": 2,
+        "triangles": 11100,
+        "unique_triangles": 3552,
+        "unique_vertices": 2710,
+        "vertices": 9510
+      },
+      "packed_budget": {
+        "bones": 0,
+        "draw_calls": 234,
+        "gpu_bytes": 347464,
+        "instances": 234,
+        "material_slots": 4,
+        "max_influences_per_vertex": 0,
+        "max_texture_dimension": 64,
+        "max_texture_height": 64,
+        "max_texture_width": 64,
+        "morph_targets": 0,
+        "submeshes": 27,
+        "textures": 2,
+        "triangles": 17998,
+        "unique_triangles": 5148,
+        "unique_vertices": 4070,
+        "vertices": 16498
+      },
+      "strataweave_budget": {
+        "max_vertices": 4332,
+        "max_triangles": 5148,
+        "max_nodes": 234,
+        "max_instances": 122,
+        "max_drawn_triangles": 11100,
+        "max_texture_bytes": 131072,
+        "max_geometry_bytes": 356676
+      },
+      "collision": {
+        "count": 122,
+        "max_error_m": 0.250205714489013914819056485571478824665,
+        "joint_bound": 0,
+        "max_corner_error_m": 0.00000000000000000000000000000000000000143410310800319075972185857541113972693877197926194677624067708165966905653476715087890625
+      },
+      "lod": {
+        "target_triangles": 1776,
+        "triangles": 1776,
+        "target_reached": true,
+        "geometry_bytes": 93216,
+        "geometric_error_m": 0.132499992847442626953125,
+        "mean_geometric_error_m": 0.02198817741508292213008159620680094787,
+        "silhouette_deviation_m": 0.005435201043682450880050633791822322106,
+        "pose_error_m": 0.132499992847442626953125,
+        "pose_samples": [
+          {
+            "animation": null,
+            "time_s": 0
+          }
+        ],
+        "attribute_changes": {
+          "changed_rows": 1032,
+          "max_morph_delta_m": 0,
+          "max_uv_delta": 0.004052579402923583984375,
+          "max_weight_delta": 0
+        },
+        "rejections": {
+          "component_extremum": 599,
+          "degenerate_face": 9,
+          "face_turn": 11,
+          "feature_edge": 204,
+          "link_condition": 18,
+          "local_spacing": 2326,
+          "open_or_material_boundary": 1021,
+          "seam_corner": 63,
+          "silhouette": 1358,
+          "split_seam": 195
+        },
+        "distance": 10,
+        "scene": 1
+      },
+      "khronos": {
+        "base.glb": {
+          "version": "2.0.0-dev.3.10",
+          "errors": 0,
+          "warnings": 0,
+          "infos": 35
+        },
+        "lod.glb": {
+          "version": "2.0.0-dev.3.10",
+          "errors": 0,
+          "warnings": 0,
+          "infos": 35
+        },
+        "asset.glb": {
+          "version": "2.0.0-dev.3.10",
+          "errors": 0,
+          "warnings": 0,
+          "infos": 41
+        }
+      },
+      "roundtrip": {
+        "base": "byte_identical",
+        "asset": "byte_identical"
+      },
+      "hardware": {
+        "status": "verified",
+        "scope": "Mandrel Studio D3D11 geometry diagnostics on asset.glb",
+        "adapter": {
+          "actual": "hardware",
+          "debug_layer": false,
+          "device_id": 7298,
+          "feature_level": "11_0",
+          "name": "NVIDIA GeForce GTX 1050 Ti",
+          "requested": "hardware",
+          "vendor_id": 4318
+        },
+        "scenes": [
+          {
+            "path": "mandrel-scene-0.png",
+            "png_sha256": "ab36835975d9b21b7089544fddd3cfab4517b93499d7831148f47cdae06260f8",
+            "rgba_sha256": "2926227b32e246eb261e7c483d98b649e2c7fd2eab2124407243d762093a860d",
+            "coverage": 6584,
+            "visible_parts": 43,
+            "depth_codes": 241,
+            "draw_fingerprint": "52d27e7e376f9b33",
+            "readback_fingerprint": "7577839c8d63e2cd"
+          },
+          {
+            "path": "mandrel-scene-1.png",
+            "png_sha256": "d1507314f50f39e63f8954f6f74a927e0be40028b1e9babab68fe4471a2bd3c0",
+            "rgba_sha256": "cff4f59d931c28cb5e6c9cec943bb18d60912a3b21a8fd222ae160f20c6fde3d",
+            "coverage": 6584,
+            "visible_parts": 43,
+            "depth_codes": 241,
+            "draw_fingerprint": "6ac4262a2b218422",
+            "readback_fingerprint": "95f0a9f8de02979a"
+          }
+        ]
+      },
+      "schema": "strataweave.asset.v1",
+      "protocol_status": "released",
+      "producer": {
+        "arch": "x86_64",
+        "debug_assertions": false,
+        "name": "Mandrel",
+        "version": "0.7.1"
+      },
+      "profile": {
+        "engine_version": "0.2.0",
+        "sha256": "61ef363c2908d990bbc8e69fab2e3ad715e15f1237331eaa19f872c0407b3254",
+        "source": "manifest"
+      },
+      "unsupported_features": [],
+      "capability_compatible": "verified",
+      "schema_valid": "not_verified",
+      "engine_import_verified": "not_verified",
+      "runtime_verified": "not_verified",
+      "gpu_render_verified": "not_verified"
+    },
+    "E": {
+      "name": "quadruped",
+      "edit": {
+        "part": "earL",
+        "material": "mane",
+        "detached_instance": false,
+        "pose_samples": 4,
+        "max_pose_error_mm": 0
+      },
+      "mgb_sha256": "f48e9cfd42dadf1093dac444aa8ae64556137498e517c6429a0ca46361c110bf",
+      "base_sha256": "04c354cda63757c82a2b3dfdafceae96007805e04141dd4774d8a8403ad1fa1b",
+      "glb_sha256": "6af08fff500e104502c2c0f6f5c1e138c79e8a184e20bb8a006959aa0e3877d4",
+      "lod_sha256": "d37beb1872c6d16d33248847099914edf536a36fe616d185a20fb00b2e469c8b",
+      "sidecar_sha256": "5ca2b4628820dc7ff50a6d21010040dd86d9470d741bb56f2bef2538bb1c5794",
+      "precision": {
+        "components": 188889,
+        "rounded": 139892,
+        "worst_q128": 17653809319018413937003687519348,
+        "max_position_nm": 51.8798828125,
+        "max_time_ns": 0
+      },
+      "budget": {
+        "bones": 17,
+        "draw_calls": 18,
+        "gpu_bytes": 1067312,
+        "instances": 18,
+        "material_slots": 4,
+        "max_influences_per_vertex": 3,
+        "max_texture_dimension": 0,
+        "max_texture_height": 0,
+        "max_texture_width": 0,
+        "morph_targets": 0,
+        "submeshes": 18,
+        "textures": 0,
+        "triangles": 20912,
+        "unique_triangles": 20912,
+        "unique_vertices": 15660,
+        "vertices": 15660
+      },
+      "packed_budget": {
+        "bones": 17,
+        "draw_calls": 36,
+        "gpu_bytes": 1693760,
+        "instances": 36,
+        "material_slots": 4,
+        "max_influences_per_vertex": 3,
+        "max_texture_dimension": 0,
+        "max_texture_height": 0,
+        "max_texture_width": 0,
+        "morph_targets": 0,
+        "submeshes": 36,
+        "textures": 0,
+        "triangles": 31368,
+        "unique_triangles": 31368,
+        "unique_vertices": 25036,
+        "vertices": 25036
+      },
+      "strataweave_budget": {
+        "max_vertices": 25036,
+        "max_triangles": 31368,
+        "max_nodes": 53,
+        "max_instances": 18,
+        "max_drawn_triangles": 20912,
+        "max_texture_bytes": 0,
+        "max_geometry_bytes": 2880448
+      },
+      "collision": {
+        "count": 18,
+        "max_error_m": 0.253985984188029637053672645457294639748,
+        "joint_bound": 11,
+        "max_corner_error_m": 0.00000000000000000000000000000000000000370036166706685628320756173163793349315420994961357836761095541078248061239719390869140625
+      },
+      "lod": {
+        "target_triangles": 10456,
+        "triangles": 10456,
+        "target_reached": true,
+        "geometry_bytes": 625296,
+        "geometric_error_m": 0.099558062970821543498901362023345986032,
+        "mean_geometric_error_m": 0.004372477272788623540682370121031002167,
+        "silhouette_deviation_m": 0.011835480637046335716569249343514928395,
+        "pose_error_m": 0.099558062970812101984178718899420336776,
+        "pose_samples": [
+          {
+            "animation": null,
+            "time_s": 0
+          },
+          {
+            "animation": 0,
+            "time_s": 0
+          },
+          {
+            "animation": 0,
+            "time_s": 1
+          },
+          {
+            "animation": 0,
+            "time_s": 2
+          }
+        ],
+        "attribute_changes": {
+          "changed_rows": 6284,
+          "max_morph_delta_m": 0,
+          "max_uv_delta": 0.033265202801884246034019845763023733723,
+          "max_weight_delta": 0.12208743419546807049668116273746852827
+        },
+        "rejections": {
+          "component_extremum": 1395,
+          "degenerate_face": 2,
+          "face_turn": 22,
+          "joint_support": 87,
+          "link_condition": 150,
+          "local_spacing": 18063,
+          "open_or_material_boundary": 2639,
+          "pose_spacing": 2,
+          "silhouette": 8471,
+          "split_seam": 1165,
+          "uv_flip": 10,
+          "weight_change": 10
+        },
+        "distance": 10,
+        "scene": 1
+      },
+      "khronos": {
+        "base.glb": {
+          "version": "2.0.0-dev.3.10",
+          "errors": 0,
+          "warnings": 0,
+          "infos": 36
+        },
+        "lod.glb": {
+          "version": "2.0.0-dev.3.10",
+          "errors": 0,
+          "warnings": 0,
+          "infos": 36
+        },
+        "asset.glb": {
+          "version": "2.0.0-dev.3.10",
+          "errors": 0,
+          "warnings": 0,
+          "infos": 72
+        }
+      },
+      "roundtrip": {
+        "base": "byte_identical",
+        "asset": "byte_identical"
+      },
+      "hardware": {
+        "status": "verified",
+        "scope": "Mandrel Studio D3D11 geometry diagnostics on asset.glb",
+        "adapter": {
+          "actual": "hardware",
+          "debug_layer": false,
+          "device_id": 7298,
+          "feature_level": "11_0",
+          "name": "NVIDIA GeForce GTX 1050 Ti",
+          "requested": "hardware",
+          "vendor_id": 4318
+        },
+        "scenes": [
+          {
+            "path": "mandrel-scene-0.png",
+            "png_sha256": "8f8faf7ea2bb8cfdd3b358514ca7e12e68d06ed9f97ea453b8220cc9f5883aaa",
+            "rgba_sha256": "b841b12e0612c1d22caaa99fd144c70f76f5bdd215318312fef1c108d83226f0",
+            "coverage": 2968,
+            "visible_parts": 16,
+            "depth_codes": 234,
+            "draw_fingerprint": "d108a178c0f52764",
+            "readback_fingerprint": "8414aa0c45dcaca7"
+          },
+          {
+            "path": "mandrel-scene-1.png",
+            "png_sha256": "1c0692e620c709c98a070bf20d5533367e4c06d9e47ae8a25e7af7085173e854",
+            "rgba_sha256": "2fb9e1f9ffa4f703ed9a8f02013686dc4229dcbd3df074db7a05674a1ab47180",
+            "coverage": 2956,
+            "visible_parts": 16,
+            "depth_codes": 232,
+            "draw_fingerprint": "68bd495664b1b593",
+            "readback_fingerprint": "76b5c91d93f19f13"
+          }
+        ]
+      },
+      "schema": "strataweave.asset.v1",
+      "protocol_status": "released",
+      "producer": {
+        "arch": "x86_64",
+        "debug_assertions": false,
+        "name": "Mandrel",
+        "version": "0.7.1"
+      },
+      "profile": {
+        "engine_version": "0.2.0",
+        "sha256": "61ef363c2908d990bbc8e69fab2e3ad715e15f1237331eaa19f872c0407b3254",
+        "source": "manifest"
+      },
+      "unsupported_features": [],
+      "capability_compatible": "verified",
+      "schema_valid": "not_verified",
+      "engine_import_verified": "not_verified",
+      "runtime_verified": "not_verified",
+      "gpu_render_verified": "not_verified"
+    }
+  },
+  "failed": {}
+}

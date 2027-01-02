@@ -1,0 +1,6 @@
+[
+  {"op":"native_open","path":"groove.json"},
+  {"op":"reference_open","id":"front","image":"fixture.png"},
+  {"op":"camera_lock","reference":"front","camera":{"calibrated":true,"principal_px":[160,120],"target_mm":[0,0,0],"yaw_deg":0,"pitch_deg":0,"roll_deg":0,"lens":{"kind":"ortho","px_per_mm":2}}},
+  {"op":"texture_review","reference":"front","adapter":"hardware","directory":"channels","crop_px":[124,102,72,36]}
+]

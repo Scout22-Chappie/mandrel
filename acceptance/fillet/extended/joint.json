@@ -1,0 +1,7 @@
+[
+  {"op":"open","path":"acceptance/fillet/extended/joint/source.mgb"},
+  {"op":"region","key":{"node":0,"primitive":0},"vertices":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17],"lock_boundary":false},
+  {"op":"analyze_fillet","scope":"selection","primitives":[{"key":{"node":0,"primitive":1},"vertices":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17]}]},
+  {"op":"rebuild_fillet","scope":"selection","fillet_id":{"$step":2,"pointer":"/fillets/0/fillet_id"},"primitives":[{"key":{"node":0,"primitive":1},"vertices":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17]}],"segments":16,"chord_tolerance_mm":0.01,"max_displacement_mm":1,"allow_deforming_topology":true,"budget":{"max_added_vertices":32,"max_added_faces":100,"max_removed_faces":100}},
+  {"op":"asset_fidelity","strict":true}
+]

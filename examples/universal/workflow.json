@@ -1,0 +1,17 @@
+[
+  {"op":"native_open","path":"examples/universal/scene.json"},
+  {"op":"scene_query","fields":["name","geometry"],"limit":1},
+  {"op":"scene_query","cursor":{"$step":1,"pointer":"/cursor"},"revision":{"$step":1,"pointer":"/revision"}},
+  {"op":"spatial_relation","a":{"node":0,"primitive":0},"b":{"node":1,"primitive":0}},
+  {"op":"selector_apply","key":{"node":0,"primitive":0},"expr":{"kind":"all"},"save_as":"panel.vertices"},
+  {"op":"checkpoint","name":"before"},
+  {"op":"estimate_effect","command":{"op":"move","motion":{"kind":"deform","spec":{"axis":[1,0,0],"center_mm":[0,0,0],"action":{"kind":"stretch","factor":1.5}}}}},
+  {"op":"preview_operation","command":{"op":"move","motion":{"kind":"deform","spec":{"axis":[1,0,0],"center_mm":[0,0,0],"action":{"kind":"stretch","factor":1.5}}}}},
+  {"op":"move","motion":{"kind":"deform","spec":{"axis":[1,0,0],"center_mm":[0,0,0],"action":{"kind":"stretch","factor":1.5}}}},
+  {"op":"compare_revision","name":"before"},
+  {"op":"undo"},
+  {"op":"redo"},
+  {"op":"spatial_relation","a":{"node":0,"primitive":0},"b":{"node":1,"primitive":0}},
+  {"op":"validate","profile":"basic"},
+  {"op":"finish_asset","path":"target/universal-example.mgb","profile":"basic","without_maps":true}
+]

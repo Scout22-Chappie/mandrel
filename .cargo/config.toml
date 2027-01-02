@@ -1,0 +1,8 @@
+# Opt-in workstation builds. Keep normal builds portable and avoid
+# invalidating dependencies when only Mandrel needs host instructions.
+[alias]
+native = [
+    "rustc", "--locked", "-p", "mandrel", "--bin", "mandrel",
+    "--config", "profile.dev.opt-level=1",
+    "--", "-Ctarget-cpu=native", "-Cdebuginfo=line-tables-only",
+]

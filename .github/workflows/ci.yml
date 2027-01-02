@@ -1,0 +1,331 @@
+name: CI
+
+on:
+  push:
+    branches: [master, main]
+    tags: ['v*']
+  pull_request:
+
+permissions:
+  contents: read
+
+env:
+  CARGO_TERM_COLOR: always
+  # Normal branch pushes and PRs use incremental builds with cache;
+  # tag pushes (v*) bypass cache and force a clean full build before publishing Releases.
+  CARGO_INCREMENTAL: ${{ github.ref_type == 'tag' && '0' || '1' }}
+  # Inherited by every test binary and CLI/MCP subprocess. Device creation
+  # is forbidden outside the protected runner, even for an implicit adapter.
+  MANDREL_CI_DEVICE: none
+  EXCHANGE_UNITS: 'studio::glb::exchange::'
+  COMPILER_UNIT: 'd3d::compiler_group_preserves_order_and_rejects_invalid_source'
+
+jobs:
+  device-policy:
+    name: CI device policy
+    runs-on: windows-latest
+    steps:
+      - &checkout
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Enforce device policy for workflows and their inputs
+        run: python -B acceptance/ci_device.py
+
+  format:
+    name: Rustfmt
+    runs-on: windows-latest
+    steps:
+      - *checkout
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt
+      - run: cargo fmt --all -- --check
+
+  static:
+    name: Strict Clippy
+    runs-on: windows-latest
+    steps:
+      - *checkout
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: clippy
+      - &cache
+        if: github.ref_type != 'tag'
+        uses: ./.github/actions/rust-build-cache
+        with:
+          job: ${{ github.job }}
+      - run: cargo clippy --all-targets --locked -- -D warnings
+
+  binaries:
+    name: Windows binaries and integer audits
+    needs: device-policy
+    runs-on: windows-latest
+    steps:
+      - *checkout
+      - &rust
+        uses: dtolnay/rust-toolchain@stable
+      - *cache
+      - name: Build and audit Debug and Release binaries
+        run: |
+          $PSNativeCommandUseErrorActionPreference = $true
+          Remove-Item -Path tmp/audit, tmp/integer-solids, tmp/integer-cli, tmp/integer-rejections -Recurse -Force -ErrorAction SilentlyContinue
+          New-Item -ItemType Directory -Path tmp/audit -Force | Out-Null
+          cargo build --locked
+          python -B acceptance/integer_binary.py target/debug/mandrel.exe tmp/audit/debug-main-binary.json
+          python -B acceptance/integer_binary.py target/debug/mandrel-integer.exe tmp/audit/debug-integer-binary.json
+          cargo build --release --locked
+          python -B acceptance/integer_binary.py target/release/mandrel.exe tmp/audit/release-main-binary.json
+          python -B acceptance/integer_binary.py target/release/mandrel-integer.exe tmp/audit/release-default-integer-binary.json
+
+      - name: Check standalone integer IR, solids and CLI/MCP replay
+        run: |
+          $PSNativeCommandUseErrorActionPreference = $true
+          $prevIncremental = $env:CARGO_INCREMENTAL
+          $env:CARGO_INCREMENTAL = '0'
+          try {
+            cargo rustc --locked --release -p mandrel-integer --bin mandrel-integer -- --emit=llvm-ir=tmp/audit/integer-audit.ll -Ccodegen-units=1
+          } finally {
+            $env:CARGO_INCREMENTAL = $prevIncremental
+          }
+          python -B acceptance/integer_audit.py --integer-ir tmp/audit/integer-audit.ll --output tmp/audit/integer-audit.json
+          python -B acceptance/integer_binary.py target/release/mandrel-integer.exe tmp/audit/release-integer-binary.json
+          python -B acceptance/fixed_solids.py target/release/mandrel-integer.exe tmp/integer-solids
+          python -B acceptance/integer_replay.py target/release/mandrel-integer.exe target/release/mandrel.exe tmp/integer-cli 334597
+          python -B acceptance/integer_rejections.py target/release/mandrel-integer.exe tmp/integer-rejections --device cpu
+      - name: Standalone integer units and device-free shader compiler
+        run: cargo test --release --locked -p mandrel-integer --bin mandrel-integer -- --test-threads=1
+      - name: Upload clean Release binaries for tag publish
+        if: github.ref_type == 'tag' && startsWith(github.ref_name, 'v')
+        uses: actions/upload-artifact@v4
+        with:
+          name: release-binaries-windows-x64
+          if-no-files-found: error
+          path: |
+            target/release/mandrel.exe
+            target/release/mandrel-integer.exe
+      - &clean-target-scratch
+        name: Remove non-Cargo test scratch from target before cache save
+        if: always() && github.ref_type != 'tag'
+        run: |
+          if (Test-Path target) {
+            $keep = @('debug', 'release', 'reference', 'perf', 'optimized', 'CACHEDIR.TAG', '.rustc_info.json')
+            Get-ChildItem -LiteralPath target -Force | Where-Object { $_.Name -notin $keep } | Remove-Item -Recurse -Force
+          }
+
+  cpu:
+    name: CPU kernel and modeling
+    needs: device-policy
+    runs-on: windows-latest
+    steps:
+      - *checkout
+      - *rust
+      - *cache
+      - name: Shader compiler order, integer disassembly and invalid source (no device)
+        run: cargo test --release --locked -p mandrel --bin mandrel $env:COMPILER_UNIT -- --exact
+      - name: Run self-contained CPU kernel tests
+        run: |
+          $localAssetTests = @(
+            "--skip", "geometry_tests::lamp_joins_and_hollow_clearances_are_measured_in_local_space",
+            "--skip", "hair::tests::seed_reproduces_ribbon_frames_and_rejects_invalid_ranges",
+            "--skip", "hair::tests::reject_buried_root_and_bald_crown",
+            "--skip", "hair::tests::opaque_sheet_is_not_a_groom",
+            "--skip", "hair::tests::coverage_is_depth_tested_and_reproducible_on_both_devices",
+            "--skip", "panel::padded_and_perforated_bands_are_independent_closed_laminates",
+            "--skip", "quality_gate::reject_infraorbital_spike",
+            "--skip", "quality_gate::sewn_outfit_rejects_crossed_shell_and_nonmetric_paper",
+            "--skip", "species::tests::vein_map_must_vary_within_owned_texels",
+            "--skip", "travel_tests::coilover_geometry_series"
+          )
+          $cargoArgs = @(
+            "test", "--release", "--locked", "-p", "mandrel", "--bin", "mandrel",
+            "--", "--test-threads=2"
+          ) + $localAssetTests + @("--skip", $env:COMPILER_UNIT, "--skip", $env:EXCHANGE_UNITS)
+          & cargo @cargoArgs
+      - name: CPU cases in mixed CLI, Studio, MCP and single-view suites
+        run: |
+          $PSNativeCommandUseErrorActionPreference = $true
+          cargo test --release --locked -p mandrel --test quality_gate reject_puppet_and_eighty_thousand_triangle_sphere -- --exact
+          ./acceptance/check.ps1 -Release -Device cpu -IncludeIntegration
+      - name: Universal Studio and operation contracts
+        run: >-
+          cargo test --release --locked --no-fail-fast -p mandrel
+          --test universal_workflow --test universal_quality --test universal_selector
+          --test universal_stack --test universal_solver --test universal_heal --test universal_sculpt
+          --test operation_support --test modeling_tools
+      - *clean-target-scratch
+
+  exchange:
+    name: Asset exchange and game delivery
+    needs: device-policy
+    runs-on: windows-latest
+    steps:
+      - *checkout
+      - *rust
+      - *cache
+      - name: Scene, codec and transaction units
+        run: cargo test --release --locked --bin mandrel $env:EXCHANGE_UNITS -- --test-threads=2
+      - name: Public asset and game workflows
+        run: >-
+          cargo test --release --locked --no-fail-fast -p mandrel
+          --test universal_asset --test universal_exchange
+          --test game_budget --test game_collision --test game_lod
+      - name: Independent public client
+        run: |
+          $PSNativeCommandUseErrorActionPreference = $true
+          Remove-Item -Path tmp/universal-ci -Recurse -Force -ErrorAction SilentlyContinue
+          python -B acceptance/universal/client.py --exe target/release/mandrel.exe --out tmp/universal-ci --seed 6202
+      - *clean-target-scratch
+
+  strataweave:
+    name: StrataWeave compatibility
+    needs: device-policy
+    runs-on: windows-latest
+    steps:
+      - *checkout
+      - *rust
+      - *cache
+      - run: cargo test --release --locked -p mandrel --test game_target --test game_scenes
+      - *clean-target-scratch
+
+  release:
+    name: Publish GitHub Release
+    needs: [device-policy, format, static, binaries, cpu, exchange, strataweave, gpu]
+    if: >-
+      always() &&
+      github.event_name == 'push' &&
+      github.ref_type == 'tag' &&
+      startsWith(github.ref_name, 'v') &&
+      needs.device-policy.result == 'success' &&
+      needs.format.result == 'success' &&
+      needs.static.result == 'success' &&
+      needs.binaries.result == 'success' &&
+      needs.cpu.result == 'success' &&
+      needs.exchange.result == 'success' &&
+      needs.strataweave.result == 'success' &&
+      (needs.gpu.result == 'success' || needs.gpu.result == 'skipped')
+    permissions:
+      contents: write
+    runs-on: windows-latest
+    steps:
+      - *checkout
+      - name: Download audited Release binaries
+        uses: actions/download-artifact@v4
+        with:
+          name: release-binaries-windows-x64
+          path: dist/bin
+      - name: Verify tag matches Cargo version and package Windows archive
+        run: |
+          $PSNativeCommandUseErrorActionPreference = $true
+          $tag = $env:GITHUB_REF_NAME
+          if ($tag -notmatch '^v(\d+\.\d+\.\d+(?:-[0-9A-Za-z.-]+)?)$') {
+            throw "Release tag '$tag' must follow vMAJOR.MINOR.PATCH"
+          }
+          $expectedVersion = $Matches[1]
+          $cargoToml = Get-Content -Path Cargo.toml -Raw -Encoding UTF8
+          if ($cargoToml -notmatch '(?ms)\[workspace\.package\]\s+version\s*=\s*"([^"]+)"') {
+            throw "Could not read [workspace.package].version from Cargo.toml"
+          }
+          $cargoVersion = $Matches[1]
+          if ($cargoVersion -ne $expectedVersion) {
+            throw "Tag '$tag' does not match Cargo.toml version '$cargoVersion'"
+          }
+
+          $mainVer = (& dist/bin/mandrel.exe --version).Trim()
+          if ($mainVer -ne "mandrel $expectedVersion") {
+            throw "mandrel.exe --version returned '$mainVer', expected 'mandrel $expectedVersion'"
+          }
+          $intVer = (& dist/bin/mandrel-integer.exe --version | ConvertFrom-Json).version
+          if ($intVer -ne $expectedVersion) {
+            throw "mandrel-integer.exe --version returned '$intVer', expected '$expectedVersion'"
+          }
+
+          $stage = "dist/stage"
+          New-Item -ItemType Directory -Path $stage -Force | Out-Null
+          Copy-Item dist/bin/mandrel.exe, dist/bin/mandrel-integer.exe, README.md, CHANGELOG.md -Destination $stage
+          if (Test-Path LICENSE) { Copy-Item LICENSE -Destination $stage }
+
+          $archiveName = "mandrel-$tag-windows-x64.zip"
+          $archivePath = "dist/$archiveName"
+          Compress-Archive -Path "$stage/*" -DestinationPath $archivePath -Force
+
+          $hash = (Get-FileHash -Path $archivePath -Algorithm SHA256).Hash.ToLowerInvariant()
+          Set-Content -Path dist/SHA256SUMS.txt -Value "$hash  $archiveName" -Encoding Ascii
+          Get-Content dist/SHA256SUMS.txt
+
+          $changelog = Get-Content -Path CHANGELOG.md -Raw -Encoding UTF8
+          $escapedVer = [regex]::Escape($expectedVersion)
+          $notesMatch = [regex]::Match($changelog, "(?ms)^## \[$escapedVer\][^\r\n]*\r?\n(.*?)(?=^## \[|\z)")
+          if ($notesMatch.Success -and $notesMatch.Groups[1].Value.Trim().Length -gt 0) {
+            Set-Content -Path dist/release-notes.md -Value $notesMatch.Groups[1].Value.Trim() -Encoding UTF8
+          }
+      - name: Create GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $PSNativeCommandUseErrorActionPreference = $true
+          $tag = $env:GITHUB_REF_NAME
+          $archivePath = "dist/mandrel-$tag-windows-x64.zip"
+          $ghArgs = @('release', 'create', $tag, $archivePath, 'dist/SHA256SUMS.txt', '--title', "Mandrel $tag", '--verify-tag')
+          if ($tag -like '*-*') { $ghArgs += '--prerelease' }
+          if (Test-Path dist/release-notes.md) {
+            $ghArgs += @('--notes-file', 'dist/release-notes.md')
+          } else {
+            $ghArgs += '--generate-notes'
+          }
+          gh @ghArgs
+
+  gpu:
+    name: Physical Windows GPU
+    needs: device-policy
+    # Set the repository variable to a GitHub-hosted Windows GPU runner label.
+    # Never execute PR code or restore PR build artifacts on that runner.
+    if: github.event_name == 'push' && (github.ref_name == github.event.repository.default_branch || github.ref_type == 'tag') && vars.MANDREL_WINDOWS_GPU_RUNNER != ''
+    runs-on: ${{ vars.MANDREL_WINDOWS_GPU_RUNNER }}
+    env:
+      MANDREL_CI_DEVICE: hardware
+      MANDREL_CI_DEVICE_LOG: ${{ github.workspace }}/target/ci-adapters.jsonl
+    steps:
+      - *checkout
+      - *rust
+      - name: Prepare fresh evidence directories
+        run: |
+          Remove-Item -Path target/ci-adapters.jsonl, target/universal-gpu, target/acceptance-*.json, target/review-hardware-*, tmp/studio-integer, tmp/integer-hardware, tmp/pinhole-hardware, tmp/grid-hardware, tmp/integer-rejections -Recurse -Force -ErrorAction SilentlyContinue
+      - run: cargo build --release --locked
+      - name: Physical D3D12 and D3D11 units, bakes and reviews
+        run: |
+          $PSNativeCommandUseErrorActionPreference = $true
+          cargo test --release --locked -p mandrel --features hardware-tests --bin mandrel -- --test-threads=1 --nocapture compute::perf_hardware_scope d3d::perf_parallel_compilers d3d::hardware_ bake::hardware_ ibl::hardware_ optics_test::hardware_ render::integer_tests::hardware_ uv_address::hardware_ visibility::tests::hardware_
+          cargo test --release --locked -p mandrel-integer --features hardware-tests --bin mandrel-integer -- --test-threads=1 --nocapture d3d::hardware_ d3d::perf_parallel_compilers
+          cargo test --release --locked -p mandrel --features hardware-tests --no-fail-fast --test reverse_lines --test surface_textures hardware_ -- --test-threads=1 --nocapture
+      - name: Integer Studio, raster, camera, grid and depth readback
+        run: |
+          $PSNativeCommandUseErrorActionPreference = $true
+          python -B acceptance/studio_integer.py target/release/mandrel.exe target/release/mandrel-integer.exe tmp/studio-integer hardware
+          python -B acceptance/integer_oracle.py target/release/mandrel-integer.exe tmp/integer-hardware hardware 457612
+          python -B acceptance/pinhole_oracle.py target/release/mandrel-integer.exe tmp/pinhole-hardware hardware 803527
+          python -B acceptance/grid_oracle.py target/release/mandrel-integer.exe tmp/grid-hardware hardware 803527
+          python -B acceptance/integer_rejections.py target/release/mandrel-integer.exe tmp/integer-rejections --device hardware
+      - name: Hardware cases in mixed CLI, Studio, MCP and single-view suites
+        run: ./acceptance/check.ps1 -Release -Device hardware -IncludeIntegration
+      - name: Replay verified CLI and MCP scenes
+        run: ./acceptance/replay.ps1 -Adapter hardware
+      - name: Require physical adapter and matching pixel coverage
+        run: python -B acceptance/universal/client.py --exe target/release/mandrel.exe --out target/universal-gpu --seed 6202 --hardware
+      - name: Validate and record actual DXGI adapters
+        run: python -B acceptance/ci_device.py --evidence target/ci-adapters.jsonl
+      - name: Retain adapter and coverage evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hardware-review
+          path: |
+            target/ci-adapters.jsonl
+            target/acceptance-*.json
+            target/review-hardware-*/summary.json
+            target/review-hardware-*/audit.json
+            tmp/studio-integer/evidence.json
+            target/universal-gpu/run.json
+            target/universal-gpu/summary.json
+            target/universal-gpu/*/report.json
+            target/universal-gpu/*/view-*.png

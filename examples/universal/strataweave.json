@@ -1,0 +1,10 @@
+{
+  "asset_id": "demo/fixture-01",
+  "asset_type": "assembly",
+  "sockets": [{"name":"align","node":0,"translation":[0,0.5,0],"rotation":[0,0,0,1]}],
+  "node_bindings": [{"node":1,"id":"rail-B","material_overrides":[{"primitive":0,"material":0}]}],
+  "lod": {"levels":[{"distance":10,"ratio":0.75},{"distance":30,"ratio":0.5}],"max_error_m":0.02},
+  "collision": {"kind":"box","usage":"static","max_colliders":2},
+  "budgets": {"max_drawn_triangles":24,"max_instances":2,"max_geometry_bytes":1048576},
+  "custom_properties": {"family":"fixture"}
+}

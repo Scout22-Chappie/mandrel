@@ -1,0 +1,14 @@
+.gitattributes text eol=lf
+*.json text eol=lf
+*.hlsl text eol=lf
+*.rs text eol=lf
+*.toml text eol=lf
+Cargo.lock text eol=lf
+*.cjs text eol=lf
+*.ps1 text eol=lf
+*.md text eol=lf
+*.obj text eol=lf
+*.mtl text eol=lf
+*.png binary
+*.hdr binary
+*.glb binary

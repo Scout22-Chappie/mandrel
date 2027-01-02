@@ -1,0 +1,8 @@
+{
+  "studio_yaw_deg": 25,
+  "materials": [{"id":"paint","color":[47,117,137]}, {"id":"brass","color":[187,143,67],"metallic":0.82}],
+  "parts": [
+    {"part_id":"panel","material":"paint","shape":{"type":"box","size":[1,1,1]}},
+    {"part_id":"rail","material":"brass","translate":[2,0,0],"shape":{"type":"box","size":[1,1,1]}}
+  ]
+}

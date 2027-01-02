@@ -1,0 +1,30 @@
+{
+  "bake":{"resolution":2048,"bit_depth":8,"seed":779,"ao_samples":1,"ao_radius":0.004,"edge_width":0.0004,
+    "split_uv":{"plate":[{"faces":[9],"mirror_u":true}]},
+    "observation":{"distance_mm":350,"fov_y_deg":42,"height_px":1080}},
+  "materials":[{"id":"enamel","color":[53,82,91],"roughness":0.43,"metallic":0.12,"self_ao_only":true,
+    "graph":{"nodes":{
+      "line":{"op":"surface_stroke","part":"plate","radius_mm":1,"hardness":0.5,"segments":[
+        {"vertices":[2,6,7],"barycentric":[[0.5,0.4,0.1],[0.5,0,0.5]]},
+        {"vertices":[2,7,3],"barycentric":[[0.5,0.5,0],[0.1,0.5,0.4]]}]},
+      "p":{"op":"local_mm"},
+      "stripe":{"op":"component","input":"p","axis":"y"},
+      "grain":{"op":"wave","input":"stripe","period":0.32},
+      "noise":{"op":"noise","coord":"p","period":0.75,"seed":703},
+      "scratches":{"op":"multiply","a":"noise","b":"grain"},
+      "micro":{"op":"scalar","value":0.07},
+      "variation":{"op":"multiply","a":"micro","b":"scratches"},
+      "coat":{"op":"scalar","value":0.4},
+      "finish":{"op":"add","a":"coat","b":"variation"},
+      "color":{"op":"color","srgb":[170,139,95]},
+      "rough":{"op":"scalar","value":0.31},
+      "metal":{"op":"scalar","value":0.87},
+      "height":{"op":"scalar","value":0.36},
+      "x":{"op":"component","input":"p","axis":"x"},
+      "ripples":{"op":"wave","input":"x","period":1.6},
+      "bead":{"op":"multiply","a":"line","b":"ripples"}
+    },"outputs":{"roughness":"finish"},
+    "layers":[{"id":"process","mask":"bead","blend":"mix","channels":{
+      "base_color":"color","roughness":"rough","metallic":"metal","height_mm":"height"}}]}}],
+  "parts":[{"part_id":"plate","material":"enamel","shape":{"type":"box","size":[0.1,0.06,0.0006]}}]
+}

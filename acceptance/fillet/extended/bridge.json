@@ -1,0 +1,7 @@
+[
+  {"op":"open","path":"acceptance/fillet/extended/bridge/source.mgb"},
+  {"op":"region","key":{"node":0,"primitive":0},"vertices":[0,1,2,3,4,5,6,7,8],"lock_boundary":false},
+  {"op":"detect_fillet","scope":"local","local_margin_mm":3,"recovery":{"support_faces":[0,3]},"radius_mm":5},
+  {"op":"rebuild_fillet","scope":"local","local_margin_mm":3,"fillet_id":{"$step":2,"pointer":"/fillets/0/fillet_id"},"recovery":{"support_faces":[0,3]},"radius_mm":5,"chord_tolerance_mm":0.01,"budget":{"max_added_vertices":64,"max_added_faces":80,"max_removed_vertices":16,"max_removed_faces":16,"max_displacement_mm":3}},
+  {"op":"asset_fidelity","strict":true}
+]

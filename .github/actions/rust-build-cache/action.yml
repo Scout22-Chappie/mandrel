@@ -1,0 +1,38 @@
+name: Rust incremental build cache
+description: Restore and save Cargo dependencies and incremental compilation artifacts for non-tag CI runs.
+
+inputs:
+  job:
+    description: Stable cache namespace per CI job
+    required: true
+
+runs:
+  using: composite
+  steps:
+    - uses: Swatinem/rust-cache@v2
+      with:
+        shared-key: ${{ inputs.job }}
+
+    # Placed after Swatinem/rust-cache so its post-step saves target/*/incremental
+    # before rust-cache cleans incremental directories during its own post-step.
+    - uses: actions/cache@v4
+      with:
+        path: |
+          target/debug/incremental
+          target/release/incremental
+        key: rust-inc-${{ runner.os }}-${{ inputs.job }}-${{ hashFiles('Cargo.lock') }}-${{ github.sha }}
+        restore-keys: |
+          rust-inc-${{ runner.os }}-${{ inputs.job }}-${{ hashFiles('Cargo.lock') }}-
+          rust-inc-${{ runner.os }}-${{ inputs.job }}-
+
+    # Swatinem/rust-cache defaults CARGO_INCREMENTAL=0; re-enable incremental builds
+    # for normal branch pushes and PRs, and purge any non-Cargo scratch outputs
+    # restored from older caches so tests requiring fresh directories never collide.
+    - name: Enable incremental compilation and prune non-Cargo cache entries
+      shell: pwsh
+      run: |
+        Add-Content -Path $env:GITHUB_ENV -Value "CARGO_INCREMENTAL=1"
+        if (Test-Path target) {
+          $keep = @('debug', 'release', 'reference', 'perf', 'optimized', 'CACHEDIR.TAG', '.rustc_info.json')
+          Get-ChildItem -LiteralPath target -Force | Where-Object { $_.Name -notin $keep } | Remove-Item -Recurse -Force
+        }

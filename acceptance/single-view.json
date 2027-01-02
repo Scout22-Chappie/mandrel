@@ -1,0 +1,29 @@
+[
+  {"op":"reference_open","image":"fixture.png","id":"front"},
+  {"op":"camera_lock","reference":"front","camera":{
+    "calibrated":true,"target_mm":[0,0,0],"principal_px":[160,120],
+    "yaw_deg":0,"pitch_deg":0,"roll_deg":0,
+    "lens":{"kind":"ortho","px_per_mm":2}
+  }},
+  {"op":"redline_draw","reference":"front","id":"body.outer",
+   "part":"body","role":"outer","closed":true,"required":true,
+   "points_px":[[48.25,46.5],[258.75,46.5],[280.25,154.25],[64.25,188.5]]},
+  {"op":"redline_lock","ids":["body.outer"]},
+  {"op":"blockout","part":"body","method":"extrude",
+   "outer":"body.outer","thickness_mm":12,"bind":true},
+  {"op":"region","key":{"node":0,"primitive":0},
+   "vertices":[0,1,2,3,4,5,6,7],"lock_boundary":false},
+  {"op":"move","motion":{"kind":"translate","delta_mm":[2,-1,0]}},
+  {"op":"freeze_contract","reference":"front","limit_px":0.5,"scope":"full_scene","path":"expected.json","adapter":"hardware"},
+  {"op":"compare","reference":"front","overlay":"before.png"},
+  {"op":"align_until","spec":{
+    "reference":"front","mode":"single_view","depth_mode":"preserve_depth",
+    "max_error_px":0.5,"target_rms_px":0.2,"max_iterations":100,
+    "adaptive_refine":true,"preserve_thickness":true,
+    "visible_silhouette":true,"bidirectional":true,"adapter":"hardware"
+  }},
+  {"op":"review_overlay","reference":"front","adapter":"hardware",
+   "overlay":"after.png","heatmap":"errors.png","sheet":"clay.png"},
+  {"op":"verify_alignment","reference":"front","max_error_px":0.5},
+  {"op":"save_verified","contract":"expected.json","path":"verified.mgb","report":"verification.json"}
+]

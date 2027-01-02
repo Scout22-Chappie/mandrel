@@ -1,0 +1,25 @@
+[package]
+name = "mandrel-integer"
+version.workspace = true
+edition = "2024"
+publish = false
+
+[[bin]]
+name = "mandrel-integer"
+path = "mandrel-integer.rs"
+
+[features]
+hardware-tests = []
+
+# This entry point parses the integer wire grammar in integer/input.rs.
+# It needs neither the main app's decimal visitors nor its scripting engine.
+[dependencies]
+bnum.workspace = true
+num-bigint.workspace = true
+num-integer.workspace = true
+num-traits.workspace = true
+png.workspace = true
+flate2 = "1.1.11"
+serde = { version = "=1.0.230", features = ["derive"] }
+serde_json = { version = "=1.0.157", features = ["arbitrary_precision"] }
+windows.workspace = true

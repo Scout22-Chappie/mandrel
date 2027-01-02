@@ -1,0 +1,11 @@
+[
+  {"op":"open","path":"acceptance/fillet/assembly/source.mgb"},
+  {"op":"region","key":{"node":0,"primitive":0},"vertices":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27],"lock_boundary":false},
+  {"op":"rebuild_fillet","method":"hermite","boundary_width":4,"continuity":"g0",
+   "chord_tolerance_mm":0.01,"max_segments":128,"scope":"local","local_margin_mm":1,
+   "primitives":[{"key":{"node":0,"primitive":1},"vertices":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27]}],
+   "boundary":[9,10,11,35,36,40,46,45,44,20,19,15],
+   "allow_deforming_topology":true,"preserve_skin":true,"preserve_uv":true,"preserve_morph":true,
+   "budget":{"max_added_vertices":2000,"max_added_faces":4000,"max_removed_faces":100}},
+  {"op":"asset_fidelity","strict":true}
+]

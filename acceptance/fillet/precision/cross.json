@@ -1,0 +1,11 @@
+[
+  {"op":"open","path":"acceptance/fillet/precision/cross/source.mgb"},
+  {"op":"region","key":{"node":0,"primitive":0},"vertices":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18],"lock_boundary":false},
+  {"op":"blend_corner","scope":"local","method":"sphere","radius_mm":5,"chord_tolerance_mm":0.01,"max_segments":64,
+   "primitives":[
+     {"key":{"node":1,"primitive":0},"vertices":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]},
+     {"key":{"node":2,"primitive":0},"vertices":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]}
+   ],
+   "budget":{"max_added_faces":12000,"max_removed_faces":300,"max_added_vertices":6000,"max_removed_vertices":0}},
+  {"op":"asset_fidelity","strict":true}
+]

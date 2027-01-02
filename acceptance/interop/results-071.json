@@ -1,0 +1,1527 @@
+{
+  "mandrel": {
+    "sha": "f640c390a97612fe21227734ce0d80db28e651d1",
+    "dirty": true,
+    "version": "mandrel 0.7.1",
+    "sha256": "6398b9e1267bb28581bd32f3e36c8e263a763fe24edc8abab289465db2f336dd"
+  },
+  "strataweave": {
+    "sha": "1577a884ef21bcb0c7c6bd713245291b7a7dbb8a",
+    "dirty": true,
+    "sha256": "552ed3b0af0cefcde624e1fd0df080983bce085b4b3ee4b9124dabc707fa53d1",
+    "probe_sha256": "f67b1af5c26a93c41ff407746ef7e11d86b2b838be41a89e15006a5199333d3f",
+    "capabilities_sha256": "61ef363c2908d990bbc8e69fab2e3ad715e15f1237331eaa19f872c0407b3254",
+    "schema_sha256": "9fff48c7cbeb30640ba9620a4de31311ee6005c2b040900bfeed69cafff252f7",
+    "version": "0.2.0",
+    "live_capabilities_sha256": "de325efcb9ab3b0162a4de29c482e790be6c61262332cb2fcfdb1b03e2d6285d",
+    "sdk_revision": "1577a884ef21bcb0c7c6bd713245291b7a7dbb8a",
+    "sdk_version": "0.2.0"
+  },
+  "python": "3.15.3 (tags/v3.15.3:3c3c05e, Dec  8 2026, 12:38:11) [MSC v.1952 64 bit (AMD64)]",
+  "jsonschema": "4.26.0",
+  "tolerances": {
+    "unit_roundoff": 5.960464477539063E-8,
+    "scale": "max(1, abs(reference component))",
+    "units": "metres for positions/translations; unitless for basis, weights and PBR",
+    "basis": "binary32 TRS interpolation/decomposition + six 4-term hierarchy products; bounds include morph and four-influence skinning",
+    "multiples": {
+      "world": 96,
+      "prefab_matrix": 96,
+      "roots": 96,
+      "minimum": 128,
+      "maximum": 128,
+      "world_vertices": 128,
+      "studio_m": 128,
+      "half_extents": 2,
+      "weights": 8,
+      "base_color": 2,
+      "emission": 2,
+      "metallic": 2,
+      "roughness": 2
+    },
+    "otherwise": "exact"
+  },
+  "engine_gpu": "not_verified: sw-asset renders on the CPU",
+  "passed": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "failed": {},
+  "negative": {
+    "missing_source": {
+      "exit": 1,
+      "schema_valid": true,
+      "code": "asset_error"
+    },
+    "node": {
+      "exit": 1,
+      "schema_valid": true,
+      "code": "asset_error"
+    },
+    "units": {
+      "exit": 1,
+      "schema_valid": false,
+      "code": "asset_error"
+    },
+    "coordinates": {
+      "exit": 1,
+      "schema_valid": false,
+      "code": "asset_error"
+    },
+    "feature": {
+      "exit": 1,
+      "schema_valid": true,
+      "code": "asset_error"
+    },
+    "lod": {
+      "exit": 1,
+      "schema_valid": true,
+      "code": "asset_error"
+    },
+    "socket": {
+      "exit": 1,
+      "schema_valid": true,
+      "code": "asset_error"
+    },
+    "budget": {
+      "exit": 1,
+      "schema_valid": true,
+      "code": "asset_error"
+    },
+    "collider": {
+      "exit": 1,
+      "schema_valid": false,
+      "code": "asset_error"
+    },
+    "field": {
+      "exit": 1,
+      "schema_valid": false,
+      "code": "asset_error"
+    },
+    "draft": {
+      "exit": 1,
+      "schema_valid": false,
+      "code": "asset_error"
+    }
+  },
+  "cases": {
+    "A": {
+      "name": "mechanism",
+      "schema_valid": "verified",
+      "capability_compatible": "verified",
+      "engine_import_verified": "verified",
+      "runtime_verified": "verified",
+      "cpu_preview_verified": "verified",
+      "gpu_render_verified": "not_verified",
+      "khronos": {
+        "version": "2.0.0-dev.3.10",
+        "errors": 0,
+        "warnings": 0,
+        "infos": 52
+      },
+      "counts": {
+        "scenes": 2,
+        "nodes": 46,
+        "meshes": 26,
+        "primitives": 26,
+        "materials": 3,
+        "skins": 0,
+        "animations": 1,
+        "cameras": 0,
+        "lights": 0,
+        "morph_targets": 0,
+        "vertices": 4593,
+        "triangles": 5268,
+        "textures": 0,
+        "instances": 23,
+        "drawn_triangles": 4792,
+        "lods": 1,
+        "sockets": 1,
+        "anchors": 0,
+        "colliders": 23,
+        "prefab_roots": 1
+      },
+      "payload": {
+        "geometry_bytes": 375852,
+        "texture_bytes": 0
+      },
+      "budget": {
+        "metrics": {
+          "max_nodes": 46,
+          "max_vertices": 4593,
+          "max_triangles": 5268,
+          "max_instances": 23,
+          "max_drawn_triangles": 4792,
+          "max_geometry_bytes": 375852,
+          "max_texture_bytes": 0
+        },
+        "scenes": [
+          {
+            "scene": 0,
+            "instances": 23,
+            "drawn_triangles": 4792
+          },
+          {
+            "scene": 1,
+            "instances": 23,
+            "drawn_triangles": 2316
+          }
+        ]
+      },
+      "lod_switches": [
+        {
+          "distance": 0,
+          "scene": 0,
+          "instances": 23,
+          "drawn_triangles": 4792,
+          "bounds": {
+            "minimum": [
+              -0.1300625056028366,
+              -0.00800000037997961,
+              -0.07199999690055847
+            ],
+            "maximum": [
+              0.1300625056028366,
+              0.10699999332427979,
+              0.07199999690055847
+            ]
+          }
+        },
+        {
+          "distance": 9.999999046325684,
+          "scene": 0,
+          "instances": 23,
+          "drawn_triangles": 4792,
+          "bounds": {
+            "minimum": [
+              -0.1300625056028366,
+              -0.00800000037997961,
+              -0.07199999690055847
+            ],
+            "maximum": [
+              0.1300625056028366,
+              0.10699999332427979,
+              0.07199999690055847
+            ]
+          }
+        },
+        {
+          "distance": 10.0,
+          "scene": 1,
+          "instances": 23,
+          "drawn_triangles": 2316,
+          "bounds": {
+            "minimum": [
+              -0.1300625056028366,
+              -0.00800000037997961,
+              -0.07199999690055847
+            ],
+            "maximum": [
+              0.1300625056028366,
+              0.10699999332427979,
+              0.07199999690055847
+            ]
+          }
+        },
+        {
+          "distance": 10.000000953674316,
+          "scene": 1,
+          "instances": 23,
+          "drawn_triangles": 2316,
+          "bounds": {
+            "minimum": [
+              -0.1300625056028366,
+              -0.00800000037997961,
+              -0.07199999690055847
+            ],
+            "maximum": [
+              0.1300625056028366,
+              0.10699999332427979,
+              0.07199999690055847
+            ]
+          }
+        },
+        {
+          "distance": 20,
+          "scene": 1,
+          "instances": 23,
+          "drawn_triangles": 2316,
+          "bounds": {
+            "minimum": [
+              -0.1300625056028366,
+              -0.00800000037997961,
+              -0.07199999690055847
+            ],
+            "maximum": [
+              0.1300625056028366,
+              0.10699999332427979,
+              0.07199999690055847
+            ]
+          }
+        }
+      ],
+      "animation_times_s": [
+        0,
+        0.0625,
+        0.5,
+        1,
+        2
+      ],
+      "samples": 6,
+      "errors": {
+        "minimum": {
+          "components": 1194,
+          "max_abs": 5.304813380235807E-9,
+          "path": "box[5].minimum[1]",
+          "reference": 0.10099999997392296,
+          "measured": 0.10099999466910958,
+          "limit": 0.00000762939453125
+        },
+        "maximum": {
+          "components": 1194,
+          "max_abs": 6.701797256036812E-9,
+          "path": "GLB.bounds.maximum[1]",
+          "reference": 0.10700000002607704,
+          "measured": 0.10699999332427979,
+          "limit": 0.00000762939453125
+        },
+        "prefab_matrix": {
+          "components": 1920,
+          "max_abs": 5.3048133941135944E-9,
+          "path": "inspect.colliders[5].prefab_matrix[13]",
+          "reference": 0.10400000000000001,
+          "measured": 0.10399999469518661,
+          "limit": 0.0000057220458984375
+        },
+        "half_extents": {
+          "components": 345,
+          "max_abs": 0
+        },
+        "roots": {
+          "components": 16,
+          "max_abs": 0
+        },
+        "base_color": {
+          "components": 12,
+          "max_abs": 5.534715935562318E-9,
+          "path": "runtime.materials[1].base_color[1]",
+          "reference": 0.22322795731680842,
+          "measured": 0.22322796285152435,
+          "limit": 1.1920928955078125E-7
+        },
+        "emission": {
+          "components": 9,
+          "max_abs": 0
+        },
+        "metallic": {
+          "components": 3,
+          "max_abs": 2.384185793236071E-8,
+          "path": "runtime.materials[1].metallic",
+          "reference": 0.9,
+          "measured": 0.8999999761581421,
+          "limit": 1.1920928955078125E-7
+        },
+        "roughness": {
+          "components": 3,
+          "max_abs": 1.6689300497141346E-8,
+          "path": "runtime.materials[0].roughness",
+          "reference": 0.58,
+          "measured": 0.5799999833106995,
+          "limit": 1.1920928955078125E-7
+        },
+        "world": {
+          "components": 11136,
+          "max_abs": 8.014823094093515E-8,
+          "path": "runtime.samples[4].nodes[3].world[2]",
+          "reference": -0.9659258332648386,
+          "measured": -0.9659257531166077,
+          "limit": 0.0000057220458984375
+        },
+        "world_vertices": {
+          "components": 2484,
+          "max_abs": 8.797273048921639E-9,
+          "path": "runtime.samples[0].levels[0].draws[19].world_vertices[0][2][1]",
+          "reference": 0.10600000009499491,
+          "measured": 0.10599999129772186,
+          "limit": 0.00000762939453125
+        },
+        "studio_m": {
+          "components": 36,
+          "max_abs": 3.933906561615075E-9,
+          "path": "input.mgb.node[5].t[None][1]",
+          "reference": 0.101,
+          "measured": 0.10099999606609344,
+          "limit": 0.00000762939453125
+        }
+      },
+      "preview": {
+        "preview": {
+          "pixels": 16409,
+          "distinct_nonzero": 1064,
+          "scene": 0
+        },
+        "object-id": {
+          "pixels": 16409,
+          "distinct_nonzero": 21,
+          "scene": 0
+        },
+        "lod-id": {
+          "pixels": 16332,
+          "distinct_nonzero": 21,
+          "scene": 1
+        }
+      },
+      "benchmark": {
+        "iterations": 5,
+        "mean_load_ms": 4.16058,
+        "mean_instantiate_ms": 0.008060000000000001
+      },
+      "sha256": {
+        "asset.glb": "ac6e4f0ffc38995b5c719fb45e29fd28b517ca43a13c8cb8e04e60d9fcda4748",
+        "asset.mandrel.report.json": "d11ca2938df82b85832069cd2067d0b377267c2f58e4f9c635296e66bf8dfba7",
+        "asset.strataweave.report.json": "299d19b17178d45109ea26f696e6534447d4c8b1cff7ddb5dadfbb1c098e97d6",
+        "asset.swasset.json": "1dc01cb270dabf8a39d138a8ee0bc6fc2dba4125d09cf7b6bee9c4b5117e9a6b",
+        "logs/sdk-samples.stdout": "6b04c51a98c6a03a3729c8ca50d3ae672177d3966a92f576d53089cc73c0b74c",
+        "preview.png": "82bb5e34fbc8da2792def71d59ae7ba8b05934dde60b13be3371493d390cd7bf",
+        "production-samples.json": "21e96081e81e3535c722e91da6e4524db1bb575e08ab20847afb93bf923ae7de"
+      }
+    },
+    "B": {
+      "name": "roadster",
+      "schema_valid": "verified",
+      "capability_compatible": "verified",
+      "engine_import_verified": "verified",
+      "runtime_verified": "verified",
+      "cpu_preview_verified": "verified",
+      "gpu_render_verified": "not_verified",
+      "khronos": {
+        "version": "2.0.0-dev.3.10",
+        "errors": 0,
+        "warnings": 0,
+        "infos": 64
+      },
+      "counts": {
+        "scenes": 2,
+        "nodes": 74,
+        "meshes": 32,
+        "primitives": 32,
+        "materials": 5,
+        "skins": 0,
+        "animations": 1,
+        "cameras": 0,
+        "lights": 0,
+        "morph_targets": 0,
+        "vertices": 5609,
+        "triangles": 6604,
+        "textures": 0,
+        "instances": 37,
+        "drawn_triangles": 8684,
+        "lods": 1,
+        "sockets": 1,
+        "anchors": 0,
+        "colliders": 37,
+        "prefab_roots": 1
+      },
+      "payload": {
+        "geometry_bytes": 461044,
+        "texture_bytes": 0
+      },
+      "budget": {
+        "metrics": {
+          "max_nodes": 74,
+          "max_vertices": 5609,
+          "max_triangles": 6604,
+          "max_instances": 37,
+          "max_drawn_triangles": 8684,
+          "max_geometry_bytes": 461044,
+          "max_texture_bytes": 0
+        },
+        "scenes": [
+          {
+            "scene": 0,
+            "instances": 37,
+            "drawn_triangles": 8684
+          },
+          {
+            "scene": 1,
+            "instances": 37,
+            "drawn_triangles": 4568
+          }
+        ]
+      },
+      "lod_switches": [
+        {
+          "distance": 0,
+          "scene": 0,
+          "instances": 37,
+          "drawn_triangles": 8684,
+          "bounds": {
+            "minimum": [
+              -1.0399999618530273,
+              0.0,
+              -2.069999933242798
+            ],
+            "maximum": [
+              1.0399999618530273,
+              1.4499999284744263,
+              2.074000120162964
+            ]
+          }
+        },
+        {
+          "distance": 9.999999046325684,
+          "scene": 0,
+          "instances": 37,
+          "drawn_triangles": 8684,
+          "bounds": {
+            "minimum": [
+              -1.0399999618530273,
+              0.0,
+              -2.069999933242798
+            ],
+            "maximum": [
+              1.0399999618530273,
+              1.4499999284744263,
+              2.074000120162964
+            ]
+          }
+        },
+        {
+          "distance": 10.0,
+          "scene": 1,
+          "instances": 37,
+          "drawn_triangles": 4568,
+          "bounds": {
+            "minimum": [
+              -1.0399999618530273,
+              0.0,
+              -2.069999933242798
+            ],
+            "maximum": [
+              1.0399999618530273,
+              1.4499999284744263,
+              2.074000120162964
+            ]
+          }
+        },
+        {
+          "distance": 10.000000953674316,
+          "scene": 1,
+          "instances": 37,
+          "drawn_triangles": 4568,
+          "bounds": {
+            "minimum": [
+              -1.0399999618530273,
+              0.0,
+              -2.069999933242798
+            ],
+            "maximum": [
+              1.0399999618530273,
+              1.4499999284744263,
+              2.074000120162964
+            ]
+          }
+        },
+        {
+          "distance": 20,
+          "scene": 1,
+          "instances": 37,
+          "drawn_triangles": 4568,
+          "bounds": {
+            "minimum": [
+              -1.0399999618530273,
+              0.0,
+              -2.069999933242798
+            ],
+            "maximum": [
+              1.0399999618530273,
+              1.4499999284744263,
+              2.074000120162964
+            ]
+          }
+        }
+      ],
+      "animation_times_s": [
+        0,
+        0.0625,
+        0.5,
+        1,
+        2
+      ],
+      "samples": 6,
+      "errors": {
+        "minimum": {
+          "components": 1908,
+          "max_abs": 1.5579644485619326E-7,
+          "path": "runtime.samples[4].levels[0].draws[34].minimum[0]",
+          "reference": 1.6396914354663725,
+          "measured": 1.6396915912628174,
+          "limit": 0.000012509852870684605
+        },
+        "maximum": {
+          "components": 1908,
+          "max_abs": 1.470448254270451E-7,
+          "path": "runtime.samples[4].levels[0].draws[34].maximum[0]",
+          "reference": 1.8123262842295886,
+          "measured": 1.812326431274414,
+          "limit": 0.000013826952241741857
+        },
+        "prefab_matrix": {
+          "components": 3040,
+          "max_abs": 1.1920928955078125E-7,
+          "path": "inspect.colliders[9].prefab_matrix[0]",
+          "reference": 1.0,
+          "measured": 1.0000001192092896,
+          "limit": 0.0000057220458984375
+        },
+        "half_extents": {
+          "components": 555,
+          "max_abs": 2.9802322387695312E-8,
+          "path": "inspect.colliders[1].half_extents[2]",
+          "reference": 1.1199999749660492,
+          "measured": 1.1200000047683716,
+          "limit": 1.335144013125955E-7
+        },
+        "roots": {
+          "components": 16,
+          "max_abs": 0
+        },
+        "base_color": {
+          "components": 20,
+          "max_abs": 2.608940441461982E-8,
+          "path": "runtime.materials[4].base_color[0]",
+          "reference": 0.955973353249286,
+          "measured": 0.9559733271598816,
+          "limit": 1.1920928955078125E-7
+        },
+        "emission": {
+          "components": 15,
+          "max_abs": 9.73297686890362E-9,
+          "path": "runtime.materials[4].emission[2]",
+          "reference": 0.4851499400560704,
+          "measured": 0.48514994978904724,
+          "limit": 1.1920928955078125E-7
+        },
+        "metallic": {
+          "components": 5,
+          "max_abs": 1.6689300497141346E-8,
+          "path": "runtime.materials[2].metallic",
+          "reference": 0.92,
+          "measured": 0.9200000166893005,
+          "limit": 1.1920928955078125E-7
+        },
+        "roughness": {
+          "components": 5,
+          "max_abs": 1.1920928966180355E-8,
+          "path": "runtime.materials[2].roughness",
+          "reference": 0.3,
+          "measured": 0.30000001192092896,
+          "limit": 1.1920928955078125E-7
+        },
+        "world": {
+          "components": 17856,
+          "max_abs": 2.384185791015625E-7,
+          "path": "runtime.samples[1].nodes[14].world[9]",
+          "reference": 1.0,
+          "measured": 1.000000238418579,
+          "limit": 0.0000057220458984375
+        },
+        "world_vertices": {
+          "components": 3996,
+          "max_abs": 1.9107013926600303E-7,
+          "path": "runtime.samples[0].levels[0].draws[31].world_vertices[0][0][2]",
+          "reference": 2.049999999664724,
+          "measured": 2.0500001907348633,
+          "limit": 0.000015640258786504547
+        },
+        "studio_m": {
+          "components": 36,
+          "max_abs": 4.670158160191562E-8,
+          "path": "asset.glb.node[5].t[1][0]",
+          "reference": 0.9744522104547905,
+          "measured": 0.9744522571563721,
+          "limit": 0.00000762939453125
+        }
+      },
+      "preview": {
+        "preview": {
+          "pixels": 18920,
+          "distinct_nonzero": 951,
+          "scene": 0
+        },
+        "object-id": {
+          "pixels": 18920,
+          "distinct_nonzero": 26,
+          "scene": 0
+        },
+        "lod-id": {
+          "pixels": 18782,
+          "distinct_nonzero": 27,
+          "scene": 1
+        }
+      },
+      "benchmark": {
+        "iterations": 5,
+        "mean_load_ms": 6.154380000000001,
+        "mean_instantiate_ms": 0.01394
+      },
+      "sha256": {
+        "asset.glb": "50807aa0e01ecb2019fc41dc2994da565672cba40756788ead1a9ca54b125f6a",
+        "asset.mandrel.report.json": "c62e28b6eda3fa30e1ef3944ae4c993828bf4670c2c25709517320a9245bbd72",
+        "asset.strataweave.report.json": "254f540a235c9c3a164f62b5f046e1896277f19697ad5ba0ee6aca31521989d9",
+        "asset.swasset.json": "376370868e87b59fd2d54c1346e962cc2f7de6ec61827bfd3333ccb9473ee547",
+        "logs/sdk-samples.stdout": "cc84e596436e027518ed99c3c56c0a43e1cb52dafbc6d99e9272046b453bf1ec",
+        "preview.png": "1223438017ada358ec992563cec9a321e5bda337f7bf6832c21d139a4f2d3294",
+        "production-samples.json": "b46525dac31913175b6d9ce9f98a2c69cd58afeada3db0933438592a36b74e4e"
+      }
+    },
+    "C": {
+      "name": "courier",
+      "schema_valid": "verified",
+      "capability_compatible": "verified",
+      "engine_import_verified": "verified",
+      "runtime_verified": "verified",
+      "cpu_preview_verified": "verified",
+      "gpu_render_verified": "not_verified",
+      "khronos": {
+        "version": "2.0.0-dev.3.10",
+        "errors": 0,
+        "warnings": 0,
+        "infos": 60
+      },
+      "counts": {
+        "scenes": 2,
+        "nodes": 47,
+        "meshes": 30,
+        "primitives": 30,
+        "materials": 6,
+        "skins": 1,
+        "animations": 1,
+        "cameras": 0,
+        "lights": 0,
+        "morph_targets": 2,
+        "vertices": 16542,
+        "triangles": 20538,
+        "textures": 0,
+        "instances": 15,
+        "drawn_triangles": 13692,
+        "lods": 1,
+        "sockets": 1,
+        "anchors": 0,
+        "colliders": 15,
+        "prefab_roots": 1
+      },
+      "payload": {
+        "geometry_bytes": 1941768,
+        "texture_bytes": 0
+      },
+      "budget": {
+        "metrics": {
+          "max_nodes": 47,
+          "max_vertices": 16542,
+          "max_triangles": 20538,
+          "max_instances": 15,
+          "max_drawn_triangles": 13692,
+          "max_geometry_bytes": 1941768,
+          "max_texture_bytes": 0
+        },
+        "scenes": [
+          {
+            "scene": 0,
+            "instances": 15,
+            "drawn_triangles": 13692
+          },
+          {
+            "scene": 1,
+            "instances": 15,
+            "drawn_triangles": 6846
+          }
+        ]
+      },
+      "lod_switches": [
+        {
+          "distance": 0,
+          "scene": 0,
+          "instances": 15,
+          "drawn_triangles": 13692,
+          "bounds": {
+            "minimum": [
+              -0.4845000207424164,
+              5.960464477539063E-8,
+              -0.1509999930858612
+            ],
+            "maximum": [
+              0.4845000207424164,
+              1.781999945640564,
+              0.1850000023841858
+            ]
+          }
+        },
+        {
+          "distance": 9.999999046325684,
+          "scene": 0,
+          "instances": 15,
+          "drawn_triangles": 13692,
+          "bounds": {
+            "minimum": [
+              -0.4845000207424164,
+              5.960464477539063E-8,
+              -0.1509999930858612
+            ],
+            "maximum": [
+              0.4845000207424164,
+              1.781999945640564,
+              0.1850000023841858
+            ]
+          }
+        },
+        {
+          "distance": 10.0,
+          "scene": 1,
+          "instances": 15,
+          "drawn_triangles": 6846,
+          "bounds": {
+            "minimum": [
+              -0.4845000207424164,
+              5.960464477539063E-8,
+              -0.1509999930858612
+            ],
+            "maximum": [
+              0.4845000207424164,
+              1.781999945640564,
+              0.1850000023841858
+            ]
+          }
+        },
+        {
+          "distance": 10.000000953674316,
+          "scene": 1,
+          "instances": 15,
+          "drawn_triangles": 6846,
+          "bounds": {
+            "minimum": [
+              -0.4845000207424164,
+              5.960464477539063E-8,
+              -0.1509999930858612
+            ],
+            "maximum": [
+              0.4845000207424164,
+              1.781999945640564,
+              0.1850000023841858
+            ]
+          }
+        },
+        {
+          "distance": 20,
+          "scene": 1,
+          "instances": 15,
+          "drawn_triangles": 6846,
+          "bounds": {
+            "minimum": [
+              -0.4845000207424164,
+              5.960464477539063E-8,
+              -0.1509999930858612
+            ],
+            "maximum": [
+              0.4845000207424164,
+              1.781999945640564,
+              0.1850000023841858
+            ]
+          }
+        }
+      ],
+      "animation_times_s": [
+        0,
+        0.0625,
+        0.5,
+        1,
+        2
+      ],
+      "samples": 6,
+      "errors": {
+        "minimum": {
+          "components": 786,
+          "max_abs": 1.6490061960361402E-7,
+          "path": "runtime.samples[3].levels[0].draws[5].minimum[1]",
+          "reference": 1.5947807570354156,
+          "measured": 1.5947809219360352,
+          "limit": 0.000012167211586268734
+        },
+        "maximum": {
+          "components": 786,
+          "max_abs": 1.250446595157939E-7,
+          "path": "runtime.samples[4].levels[0].draws[5].maximum[1]",
+          "reference": 1.6185054720699035,
+          "measured": 1.618505597114563,
+          "limit": 0.000012348216797408321
+        },
+        "prefab_matrix": {
+          "components": 1280,
+          "max_abs": 1.1205673211556189E-7,
+          "path": "inspect.colliders[3].prefab_matrix[13]",
+          "reference": 1.7099999260902405,
+          "measured": 1.7100000381469727,
+          "limit": 0.000009784698063413089
+        },
+        "half_extents": {
+          "components": 225,
+          "max_abs": 1.2621286960001754E-8,
+          "path": "inspect.colliders[0].half_extents[1]",
+          "reference": 0.3320000343471731,
+          "measured": 0.3320000469684601,
+          "limit": 1.1920928955078125E-7
+        },
+        "roots": {
+          "components": 16,
+          "max_abs": 0
+        },
+        "base_color": {
+          "components": 24,
+          "max_abs": 2.378017549542477E-8,
+          "path": "runtime.materials[4].base_color[0]",
+          "reference": 0.5972017883637631,
+          "measured": 0.5972017645835876,
+          "limit": 1.1920928955078125E-7
+        },
+        "emission": {
+          "components": 18,
+          "max_abs": 0
+        },
+        "metallic": {
+          "components": 6,
+          "max_abs": 4.768371586472142E-9,
+          "path": "runtime.materials[4].metallic",
+          "reference": 0.88,
+          "measured": 0.8799999952316284,
+          "limit": 1.1920928955078125E-7
+        },
+        "roughness": {
+          "components": 6,
+          "max_abs": 2.8610229518832853E-8,
+          "path": "runtime.materials[5].roughness",
+          "reference": 0.72,
+          "measured": 0.7200000286102295,
+          "limit": 1.1920928955078125E-7
+        },
+        "world": {
+          "components": 8928,
+          "max_abs": 1.1205673211556189E-7,
+          "path": "runtime.samples[0].colliders[3].world[0][13]",
+          "reference": 1.7099999260902405,
+          "measured": 1.7100000381469727,
+          "limit": 0.000009784698063413089
+        },
+        "weights": {
+          "components": 12,
+          "max_abs": 0
+        },
+        "world_vertices": {
+          "components": 1620,
+          "max_abs": 1.7919926142972997E-7,
+          "path": "runtime.samples[3].levels[1].draws[3].world_vertices[0][2][1]",
+          "reference": 1.7815363999328186,
+          "measured": 1.78153657913208,
+          "limit": 0.00001359204406687026
+        },
+        "studio_m": {
+          "components": 36,
+          "max_abs": 2.622604367008563E-8,
+          "path": "asset.glb.node[0].t[0][1]",
+          "reference": 0.7959999775886536,
+          "measured": 0.7960000038146973,
+          "limit": 0.00000762939453125
+        }
+      },
+      "preview": {
+        "preview": {
+          "pixels": 12208,
+          "distinct_nonzero": 1520,
+          "scene": 0
+        },
+        "object-id": {
+          "pixels": 12208,
+          "distinct_nonzero": 15,
+          "scene": 0
+        },
+        "lod-id": {
+          "pixels": 12010,
+          "distinct_nonzero": 15,
+          "scene": 1
+        }
+      },
+      "benchmark": {
+        "iterations": 5,
+        "mean_load_ms": 8.28388,
+        "mean_instantiate_ms": 1.2686199999999999
+      },
+      "sha256": {
+        "asset.glb": "c22502cdbb2604142b3b5529ca807a43f5481bab67bb77ab851cf011fc60a91e",
+        "asset.mandrel.report.json": "e40ecca418194d5878202568a480d3b2476c4b54411794c8a556f9dd4cadea70",
+        "asset.strataweave.report.json": "4ee9f47e31cdb70c950a151d1dccdf1c0fd99ef810e6aca6300cbb79dcea8ed4",
+        "asset.swasset.json": "a13ac3abbd1317a8543ee804406977ed9278b0e4d07ab7c38ad7e9298853456c",
+        "logs/sdk-samples.stdout": "015ad132a07c3ab478aaaf73f08398a53fd6572d03a6ba06142b9af3ab8c3c0d",
+        "preview.png": "70ce774722977f47d85cf5d5516edb4f7e139b5758c5beb0350fbd739c829724",
+        "production-samples.json": "c540d1105daaf468d80fef0c0e063bc1c07194c1e376c078e38bfb0edc71a222"
+      }
+    },
+    "D": {
+      "name": "reading_rooms",
+      "schema_valid": "verified",
+      "capability_compatible": "verified",
+      "engine_import_verified": "verified",
+      "runtime_verified": "verified",
+      "cpu_preview_verified": "verified",
+      "gpu_render_verified": "not_verified",
+      "khronos": {
+        "version": "2.0.0-dev.3.10",
+        "errors": 0,
+        "warnings": 0,
+        "infos": 41
+      },
+      "counts": {
+        "scenes": 2,
+        "nodes": 234,
+        "meshes": 27,
+        "primitives": 27,
+        "materials": 4,
+        "skins": 0,
+        "animations": 0,
+        "cameras": 0,
+        "lights": 0,
+        "morph_targets": 0,
+        "vertices": 4332,
+        "triangles": 5148,
+        "textures": 2,
+        "instances": 122,
+        "drawn_triangles": 11100,
+        "lods": 1,
+        "sockets": 1,
+        "anchors": 0,
+        "colliders": 122,
+        "prefab_roots": 1
+      },
+      "payload": {
+        "geometry_bytes": 356676,
+        "texture_bytes": 131072
+      },
+      "budget": {
+        "metrics": {
+          "max_nodes": 234,
+          "max_vertices": 4332,
+          "max_triangles": 5148,
+          "max_instances": 122,
+          "max_drawn_triangles": 11100,
+          "max_geometry_bytes": 356676,
+          "max_texture_bytes": 131072
+        },
+        "scenes": [
+          {
+            "scene": 0,
+            "instances": 122,
+            "drawn_triangles": 11100
+          },
+          {
+            "scene": 1,
+            "instances": 122,
+            "drawn_triangles": 7018
+          }
+        ]
+      },
+      "lod_switches": [
+        {
+          "distance": 0,
+          "scene": 0,
+          "instances": 122,
+          "drawn_triangles": 11100,
+          "bounds": {
+            "minimum": [
+              -9.600000381469727,
+              -0.18000000715255737,
+              -3.5999999046325684
+            ],
+            "maximum": [
+              9.600000381469727,
+              3.0,
+              3.5999999046325684
+            ]
+          }
+        },
+        {
+          "distance": 9.999999046325684,
+          "scene": 0,
+          "instances": 122,
+          "drawn_triangles": 11100,
+          "bounds": {
+            "minimum": [
+              -9.600000381469727,
+              -0.18000000715255737,
+              -3.5999999046325684
+            ],
+            "maximum": [
+              9.600000381469727,
+              3.0,
+              3.5999999046325684
+            ]
+          }
+        },
+        {
+          "distance": 10.0,
+          "scene": 1,
+          "instances": 122,
+          "drawn_triangles": 7018,
+          "bounds": {
+            "minimum": [
+              -9.600000381469727,
+              -0.18000000715255737,
+              -3.5999999046325684
+            ],
+            "maximum": [
+              9.600000381469727,
+              3.0,
+              3.5999999046325684
+            ]
+          }
+        },
+        {
+          "distance": 10.000000953674316,
+          "scene": 1,
+          "instances": 122,
+          "drawn_triangles": 7018,
+          "bounds": {
+            "minimum": [
+              -9.600000381469727,
+              -0.18000000715255737,
+              -3.5999999046325684
+            ],
+            "maximum": [
+              9.600000381469727,
+              3.0,
+              3.5999999046325684
+            ]
+          }
+        },
+        {
+          "distance": 20,
+          "scene": 1,
+          "instances": 122,
+          "drawn_triangles": 7018,
+          "bounds": {
+            "minimum": [
+              -9.600000381469727,
+              -0.18000000715255737,
+              -3.5999999046325684
+            ],
+            "maximum": [
+              9.600000381469727,
+              3.0,
+              3.5999999046325684
+            ]
+          }
+        }
+      ],
+      "animation_times_s": [],
+      "samples": 1,
+      "errors": {
+        "minimum": {
+          "components": 2583,
+          "max_abs": 8.022785191741377E-7,
+          "path": "runtime.samples[0].levels[0].draws[3].minimum[0]",
+          "reference": -8.222499998807907,
+          "measured": -8.222500801086426,
+          "limit": 0.00006273269652410817
+        },
+        "maximum": {
+          "components": 2583,
+          "max_abs": 8.022785191741377E-7,
+          "path": "runtime.samples[0].levels[0].draws[94].maximum[0]",
+          "reference": 8.222499998807907,
+          "measured": 8.222500801086426,
+          "limit": 0.00006273269652410817
+        },
+        "prefab_matrix": {
+          "components": 9840,
+          "max_abs": 5.340576176848799E-7,
+          "path": "inspect.colliders[17].prefab_matrix[12]",
+          "reference": -8.19,
+          "measured": -8.190000534057617,
+          "limit": 0.000046863555908203126
+        },
+        "half_extents": {
+          "components": 1830,
+          "max_abs": 0
+        },
+        "roots": {
+          "components": 16,
+          "max_abs": 0
+        },
+        "base_color": {
+          "components": 16,
+          "max_abs": 2.5675793713375583E-8,
+          "path": "runtime.materials[0].base_color[1]",
+          "reference": 0.7454042095403872,
+          "measured": 0.7454041838645935,
+          "limit": 1.1920928955078125E-7
+        },
+        "emission": {
+          "components": 12,
+          "max_abs": 0
+        },
+        "metallic": {
+          "components": 4,
+          "max_abs": 1.4305114759416426E-8,
+          "path": "runtime.materials[2].metallic",
+          "reference": 0.86,
+          "measured": 0.8600000143051147,
+          "limit": 1.1920928955078125E-7
+        },
+        "roughness": {
+          "components": 4,
+          "max_abs": 2.622604367008563E-8,
+          "path": "runtime.materials[0].roughness",
+          "reference": 0.91,
+          "measured": 0.9100000262260437,
+          "limit": 1.1920928955078125E-7
+        },
+        "world": {
+          "components": 9616,
+          "max_abs": 5.340576176848799E-7,
+          "path": "runtime.samples[0].nodes[17].world[12]",
+          "reference": -8.19,
+          "measured": -8.190000534057617,
+          "limit": 0.000046863555908203126
+        },
+        "world_vertices": {
+          "components": 2196,
+          "max_abs": 8.022785191741377E-7,
+          "path": "runtime.samples[0].levels[0].draws[3].world_vertices[0][0][0]",
+          "reference": -8.222499998807907,
+          "measured": -8.222500801086426,
+          "limit": 0.00006273269652410817
+        },
+        "studio_m": {
+          "components": 9,
+          "max_abs": 1.5258789076710855E-7,
+          "path": "input.mgb.node[15].t[None][0]",
+          "reference": -8.285,
+          "measured": -8.28499984741211,
+          "limit": 0.00006320953369140625
+        }
+      },
+      "preview": {
+        "preview": {
+          "pixels": 13990,
+          "distinct_nonzero": 98,
+          "scene": 0
+        },
+        "object-id": {
+          "pixels": 13990,
+          "distinct_nonzero": 11,
+          "scene": 0
+        },
+        "lod-id": {
+          "pixels": 13990,
+          "distinct_nonzero": 11,
+          "scene": 1
+        }
+      },
+      "benchmark": {
+        "iterations": 5,
+        "mean_load_ms": 9.39382,
+        "mean_instantiate_ms": 0.04531999999999999
+      },
+      "sha256": {
+        "asset.glb": "cfe23bbec90947cfc811b472c13fa2c75016da8ba48ca3ec918df9720b2f5cc2",
+        "asset.mandrel.report.json": "e52820a21d0de6460cf19fbee9f7423afccd00688c7ff3e16ec1e4b8feea33f5",
+        "asset.strataweave.report.json": "397318f87286d7fe876295f85b26e9ae4c29bd0291c4f5e4d7d43d61b3d0220e",
+        "asset.swasset.json": "0b69d91110cfd9b1956df5049894383aab8089bbac01b37c4ac6458152dbb242",
+        "logs/sdk-samples.stdout": "e140da98a192a9201179835ebf6ea8c7e9183d4bcac5b9a999db7365fd0c1764",
+        "preview.png": "a543b718fe53750e125932fc0bacfe92c1dfef5a56e54016a0df4dbcfe9519d6",
+        "production-samples.json": "807a40678269a1b6cb25755f6473e92d3b14ae7ecb1d277920a25d4244689e77"
+      }
+    },
+    "E": {
+      "name": "quadruped",
+      "schema_valid": "verified",
+      "capability_compatible": "verified",
+      "engine_import_verified": "verified",
+      "runtime_verified": "verified",
+      "cpu_preview_verified": "verified",
+      "gpu_render_verified": "not_verified",
+      "khronos": {
+        "version": "2.0.0-dev.3.10",
+        "errors": 0,
+        "warnings": 0,
+        "infos": 72
+      },
+      "counts": {
+        "scenes": 2,
+        "nodes": 53,
+        "meshes": 36,
+        "primitives": 36,
+        "materials": 4,
+        "skins": 1,
+        "animations": 1,
+        "cameras": 0,
+        "lights": 0,
+        "morph_targets": 0,
+        "vertices": 25036,
+        "triangles": 31368,
+        "textures": 0,
+        "instances": 18,
+        "drawn_triangles": 20912,
+        "lods": 1,
+        "sockets": 1,
+        "anchors": 0,
+        "colliders": 18,
+        "prefab_roots": 1
+      },
+      "payload": {
+        "geometry_bytes": 2880448,
+        "texture_bytes": 0
+      },
+      "budget": {
+        "metrics": {
+          "max_nodes": 53,
+          "max_vertices": 25036,
+          "max_triangles": 31368,
+          "max_instances": 18,
+          "max_drawn_triangles": 20912,
+          "max_geometry_bytes": 2880448,
+          "max_texture_bytes": 0
+        },
+        "scenes": [
+          {
+            "scene": 0,
+            "instances": 18,
+            "drawn_triangles": 20912
+          },
+          {
+            "scene": 1,
+            "instances": 18,
+            "drawn_triangles": 10456
+          }
+        ]
+      },
+      "lod_switches": [
+        {
+          "distance": 0,
+          "scene": 0,
+          "instances": 18,
+          "drawn_triangles": 20912,
+          "bounds": {
+            "minimum": [
+              -0.20350000262260437,
+              -5.960464477539063E-8,
+              -0.9714999794960022
+            ],
+            "maximum": [
+              0.20350000262260437,
+              1.0679999589920044,
+              0.8385000824928284
+            ]
+          }
+        },
+        {
+          "distance": 9.999999046325684,
+          "scene": 0,
+          "instances": 18,
+          "drawn_triangles": 20912,
+          "bounds": {
+            "minimum": [
+              -0.20350000262260437,
+              -5.960464477539063E-8,
+              -0.9714999794960022
+            ],
+            "maximum": [
+              0.20350000262260437,
+              1.0679999589920044,
+              0.8385000824928284
+            ]
+          }
+        },
+        {
+          "distance": 10.0,
+          "scene": 1,
+          "instances": 18,
+          "drawn_triangles": 10456,
+          "bounds": {
+            "minimum": [
+              -0.20350000262260437,
+              -5.960464477539063E-8,
+              -0.9714999794960022
+            ],
+            "maximum": [
+              0.20350000262260437,
+              1.0679999589920044,
+              0.8385000824928284
+            ]
+          }
+        },
+        {
+          "distance": 10.000000953674316,
+          "scene": 1,
+          "instances": 18,
+          "drawn_triangles": 10456,
+          "bounds": {
+            "minimum": [
+              -0.20350000262260437,
+              -5.960464477539063E-8,
+              -0.9714999794960022
+            ],
+            "maximum": [
+              0.20350000262260437,
+              1.0679999589920044,
+              0.8385000824928284
+            ]
+          }
+        },
+        {
+          "distance": 20,
+          "scene": 1,
+          "instances": 18,
+          "drawn_triangles": 10456,
+          "bounds": {
+            "minimum": [
+              -0.20350000262260437,
+              -5.960464477539063E-8,
+              -0.9714999794960022
+            ],
+            "maximum": [
+              0.20350000262260437,
+              1.0679999589920044,
+              0.8385000824928284
+            ]
+          }
+        }
+      ],
+      "animation_times_s": [
+        0,
+        0.0625,
+        0.5,
+        1,
+        2
+      ],
+      "samples": 6,
+      "errors": {
+        "minimum": {
+          "components": 939,
+          "max_abs": 9.301016223872693E-8,
+          "path": "runtime.samples[2].levels[0].draws[6].minimum[1]",
+          "reference": 0.8284668660433043,
+          "measured": 0.8284667730331421,
+          "limit": 0.00000762939453125
+        },
+        "maximum": {
+          "components": 939,
+          "max_abs": 9.809373913149955E-8,
+          "path": "runtime.samples[2].levels[0].draws[7].maximum[1]",
+          "reference": 1.068109252794972,
+          "measured": 1.068109154701233,
+          "limit": 0.000008149026892051483
+        },
+        "prefab_matrix": {
+          "components": 1520,
+          "max_abs": 6.270408642317093E-8,
+          "path": "inspect.colliders[11].prefab_matrix[13]",
+          "reference": 0.04700000149011624,
+          "measured": 0.046999938786029816,
+          "limit": 0.0000057220458984375
+        },
+        "half_extents": {
+          "components": 270,
+          "max_abs": 1.2282942940533559E-8,
+          "path": "inspect.colliders[8].half_extents[1]",
+          "reference": 0.2584999974922188,
+          "measured": 0.25850000977516174,
+          "limit": 1.1920928955078125E-7
+        },
+        "roots": {
+          "components": 16,
+          "max_abs": 0
+        },
+        "base_color": {
+          "components": 16,
+          "max_abs": 1.4605648412935324E-8,
+          "path": "runtime.materials[0].base_color[0]",
+          "reference": 0.47932018310082664,
+          "measured": 0.4793201684951782,
+          "limit": 1.1920928955078125E-7
+        },
+        "emission": {
+          "components": 12,
+          "max_abs": 0
+        },
+        "metallic": {
+          "components": 4,
+          "max_abs": 0
+        },
+        "roughness": {
+          "components": 4,
+          "max_abs": 1.4305114759416426E-8,
+          "path": "runtime.materials[2].roughness",
+          "reference": 0.64,
+          "measured": 0.6399999856948853,
+          "limit": 1.1920928955078125E-7
+        },
+        "world": {
+          "components": 10368,
+          "max_abs": 7.255989048493561E-8,
+          "path": "runtime.samples[2].nodes[34].world[13]",
+          "reference": 0.07224184080081913,
+          "measured": 0.07224176824092865,
+          "limit": 0.0000057220458984375
+        },
+        "world_vertices": {
+          "components": 1944,
+          "max_abs": 1.510000930959876E-7,
+          "path": "runtime.samples[2].levels[1].draws[13].world_vertices[0][2][1]",
+          "reference": 1.068062098822664,
+          "measured": 1.0680619478225708,
+          "limit": 0.000008148667135793029
+        },
+        "studio_m": {
+          "components": 36,
+          "max_abs": 1.2388405457031126E-7,
+          "path": "input.mgb.node[6].t[1][2]",
+          "reference": 0.6917016459447418,
+          "measured": 0.6917017698287964,
+          "limit": 0.00000762939453125
+        }
+      },
+      "preview": {
+        "preview": {
+          "pixels": 11572,
+          "distinct_nonzero": 1292,
+          "scene": 0
+        },
+        "object-id": {
+          "pixels": 11572,
+          "distinct_nonzero": 15,
+          "scene": 0
+        },
+        "lod-id": {
+          "pixels": 11479,
+          "distinct_nonzero": 15,
+          "scene": 1
+        }
+      },
+      "benchmark": {
+        "iterations": 5,
+        "mean_load_ms": 15.62406,
+        "mean_instantiate_ms": 2.80042
+      },
+      "sha256": {
+        "asset.glb": "6af08fff500e104502c2c0f6f5c1e138c79e8a184e20bb8a006959aa0e3877d4",
+        "asset.mandrel.report.json": "22676a1830c47f36159484303278dfe79cd9d334c5245738bad40b6f3e019b0b",
+        "asset.strataweave.report.json": "a7eea4d2fe98f48fb2a2a4a48748cd6250c3350941639793c60684b1e50e020b",
+        "asset.swasset.json": "5ca2b4628820dc7ff50a6d21010040dd86d9470d741bb56f2bef2538bb1c5794",
+        "logs/sdk-samples.stdout": "c80dc8eb9fa16086bbae5b9740fa138854a2a4c47a67841578aaf22998cb784f",
+        "preview.png": "2d45fc57cf6788b372717a80c16258c595b7fa3db8a5f28e8978d923c6ea7475",
+        "production-samples.json": "2c3e829a02e46bcf8b180c3e6475ca298230e6261518043a6d030563bf221d59"
+      }
+    }
+  }
+}

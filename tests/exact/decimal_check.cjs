@@ -1,0 +1,11 @@
+const {parseDocument,exactDocument,positive,scale}=require("./legacy.cjs");
+const assert=require("node:assert/strict");
+const doc=parseDocument('{"n":[1.000,1e3,0.100,1e-1,9007199254740993],"tag":"3.1e5"}');
+assert.deepEqual(doc.n.slice(0,2),[1,1000]);
+assert.deepEqual(doc.n[2],doc.n[3]);
+assert.equal(doc.n[4],9007199254740993n);
+assert.equal(doc.tag,"3.1e5");
+assert.ok(positive(doc.n[2])&&!positive(parseDocument("-1e-300")));
+assert.notDeepEqual(parseDocument("0.100000000000000000001"),doc.n[2]);
+assert.deepEqual(exactDocument('[0.5, -2, 1.25e1]'),[scale/2n,-2n*scale,25n*scale/2n]);
+for(const s of ["[1,]","00","1e","1.2x",'{"x":1,"x":2}',"NaN","-Infinity"])assert.throws(()=>parseDocument(s));

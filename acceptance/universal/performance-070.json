@@ -1,0 +1,1358 @@
+{
+  "scale": true,
+  "quick": false,
+  "gpu": true,
+  "n": 1,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 79 Stepping 1, GenuineIntel",
+  "python": "3.15.3",
+  "binaries": {
+    "0.6.2": {
+      "path": "mandrel-baseline-062.exe",
+      "version": "mandrel 0.6.2",
+      "sha256": "c84052e6483ff96fd93db82ca87342ee0e11de0f23923811a87ee063f5e5ad83"
+    },
+    "0.7.0": {
+      "path": "mandrel.exe",
+      "version": "mandrel 0.7.0",
+      "sha256": "a99de20dd80628c0ff0916e44710f861c9829de3dc7ea6c412a0d0fa9405365a"
+    }
+  },
+  "cases": {
+    "triangles-10000": {
+      "spec": {
+        "objects": 1,
+        "triangles": 10000,
+        "grid": [
+          100,
+          50
+        ]
+      },
+      "samples": [
+        {
+          "version": "0.6.2",
+          "folder": "triangles-10000/1/0.6.2",
+          "ns": {
+            "load": 1554000,
+            "scan": 2164800,
+            "save": 2847100,
+            "cpu_total": 6565900
+          },
+          "process_peak_bytes": {
+            "read": 10878976
+          },
+          "files": {
+            "source.mgb": "a1f9c45c4dd71e6eabefe0a58c4fc23407d5c77ecfe7e695bbcb1b0137bf0a9b",
+            "copy.mgb": "a1f9c45c4dd71e6eabefe0a58c4fc23407d5c77ecfe7e695bbcb1b0137bf0a9b"
+          },
+          "adapter": null,
+          "board_peak_mib": null,
+          "vram_status": "CPU only",
+          "render_status": "not requested",
+          "source_bytes": 615104,
+          "query": {
+            "checked_vertices": 3,
+            "checked_faces": 2,
+            "max_component_error_mm": 0
+          },
+          "geometry": {
+            "scope": "source_to_saved_mgb",
+            "byte_identical": true,
+            "max_error_mm": 0
+          },
+          "status": "pass",
+          "ram_peak_bytes": 10878976
+        },
+        {
+          "version": "0.7.0",
+          "folder": "triangles-10000/1/0.7.0",
+          "ns": {
+            "load": 1528000,
+            "scan": 2107600,
+            "save": 2471600,
+            "cpu_total": 6107200
+          },
+          "process_peak_bytes": {
+            "read": 10301440
+          },
+          "files": {
+            "source.mgb": "a1f9c45c4dd71e6eabefe0a58c4fc23407d5c77ecfe7e695bbcb1b0137bf0a9b",
+            "copy.mgb": "a1f9c45c4dd71e6eabefe0a58c4fc23407d5c77ecfe7e695bbcb1b0137bf0a9b"
+          },
+          "adapter": null,
+          "board_peak_mib": null,
+          "vram_status": "CPU only",
+          "render_status": "not requested",
+          "source_bytes": 615104,
+          "query": {
+            "checked_vertices": 3,
+            "checked_faces": 2,
+            "max_component_error_mm": 0
+          },
+          "geometry": {
+            "scope": "source_to_saved_mgb",
+            "byte_identical": true,
+            "max_error_mm": 0
+          },
+          "status": "pass",
+          "ram_peak_bytes": 10301440
+        }
+      ],
+      "comparison": {
+        "status": "pass",
+        "equal": {
+          "adapter": true,
+          "files": true,
+          "query": true,
+          "geometry": true
+        },
+        "versions": {
+          "0.6.2": {
+            "ns": {
+              "load": {
+                "n": 1,
+                "p50": 1554000,
+                "p95": 1554000,
+                "total": 1554000
+              },
+              "scan": {
+                "n": 1,
+                "p50": 2164800,
+                "p95": 2164800,
+                "total": 2164800
+              },
+              "save": {
+                "n": 1,
+                "p50": 2847100,
+                "p95": 2847100,
+                "total": 2847100
+              },
+              "cpu_total": {
+                "n": 1,
+                "p50": 6565900,
+                "p95": 6565900,
+                "total": 6565900
+              }
+            },
+            "ram_peak_bytes": 10878976
+          },
+          "0.7.0": {
+            "ns": {
+              "load": {
+                "n": 1,
+                "p50": 1528000,
+                "p95": 1528000,
+                "total": 1528000
+              },
+              "scan": {
+                "n": 1,
+                "p50": 2107600,
+                "p95": 2107600,
+                "total": 2107600
+              },
+              "save": {
+                "n": 1,
+                "p50": 2471600,
+                "p95": 2471600,
+                "total": 2471600
+              },
+              "cpu_total": {
+                "n": 1,
+                "p50": 6107200,
+                "p95": 6107200,
+                "total": 6107200
+              }
+            },
+            "ram_peak_bytes": 10301440
+          }
+        },
+        "p50_delta_ns": {
+          "load": -26000,
+          "scan": -57200,
+          "save": -375500,
+          "cpu_total": -458700
+        }
+      }
+    },
+    "triangles-100000": {
+      "spec": {
+        "objects": 1,
+        "triangles": 100000,
+        "grid": [
+          250,
+          200
+        ]
+      },
+      "samples": [
+        {
+          "version": "0.7.0",
+          "folder": "triangles-100000/1/0.7.0",
+          "ns": {
+            "load": 10323300,
+            "scan": 18186000,
+            "save": 7097400,
+            "cpu_total": 35606700
+          },
+          "process_peak_bytes": {
+            "read": 22212608
+          },
+          "files": {
+            "source.mgb": "e077ac47bc529f8cdbdc6341f1b3b39e5ca94e9ee0ec6faa5bde49ee9bde02f5",
+            "copy.mgb": "e077ac47bc529f8cdbdc6341f1b3b39e5ca94e9ee0ec6faa5bde49ee9bde02f5"
+          },
+          "adapter": null,
+          "board_peak_mib": null,
+          "vram_status": "CPU only",
+          "render_status": "not requested",
+          "source_bytes": 6043912,
+          "query": {
+            "checked_vertices": 3,
+            "checked_faces": 2,
+            "max_component_error_mm": 0
+          },
+          "geometry": {
+            "scope": "source_to_saved_mgb",
+            "byte_identical": true,
+            "max_error_mm": 0
+          },
+          "status": "pass",
+          "ram_peak_bytes": 22212608
+        },
+        {
+          "version": "0.6.2",
+          "folder": "triangles-100000/1/0.6.2",
+          "ns": {
+            "load": 10506400,
+            "scan": 18060900,
+            "save": 9321000,
+            "cpu_total": 37888300
+          },
+          "process_peak_bytes": {
+            "read": 27045888
+          },
+          "files": {
+            "source.mgb": "e077ac47bc529f8cdbdc6341f1b3b39e5ca94e9ee0ec6faa5bde49ee9bde02f5",
+            "copy.mgb": "e077ac47bc529f8cdbdc6341f1b3b39e5ca94e9ee0ec6faa5bde49ee9bde02f5"
+          },
+          "adapter": null,
+          "board_peak_mib": null,
+          "vram_status": "CPU only",
+          "render_status": "not requested",
+          "source_bytes": 6043912,
+          "query": {
+            "checked_vertices": 3,
+            "checked_faces": 2,
+            "max_component_error_mm": 0
+          },
+          "geometry": {
+            "scope": "source_to_saved_mgb",
+            "byte_identical": true,
+            "max_error_mm": 0
+          },
+          "status": "pass",
+          "ram_peak_bytes": 27045888
+        }
+      ],
+      "comparison": {
+        "status": "pass",
+        "equal": {
+          "adapter": true,
+          "files": true,
+          "query": true,
+          "geometry": true
+        },
+        "versions": {
+          "0.6.2": {
+            "ns": {
+              "load": {
+                "n": 1,
+                "p50": 10506400,
+                "p95": 10506400,
+                "total": 10506400
+              },
+              "scan": {
+                "n": 1,
+                "p50": 18060900,
+                "p95": 18060900,
+                "total": 18060900
+              },
+              "save": {
+                "n": 1,
+                "p50": 9321000,
+                "p95": 9321000,
+                "total": 9321000
+              },
+              "cpu_total": {
+                "n": 1,
+                "p50": 37888300,
+                "p95": 37888300,
+                "total": 37888300
+              }
+            },
+            "ram_peak_bytes": 27045888
+          },
+          "0.7.0": {
+            "ns": {
+              "load": {
+                "n": 1,
+                "p50": 10323300,
+                "p95": 10323300,
+                "total": 10323300
+              },
+              "scan": {
+                "n": 1,
+                "p50": 18186000,
+                "p95": 18186000,
+                "total": 18186000
+              },
+              "save": {
+                "n": 1,
+                "p50": 7097400,
+                "p95": 7097400,
+                "total": 7097400
+              },
+              "cpu_total": {
+                "n": 1,
+                "p50": 35606700,
+                "p95": 35606700,
+                "total": 35606700
+              }
+            },
+            "ram_peak_bytes": 22212608
+          }
+        },
+        "p50_delta_ns": {
+          "load": -183100,
+          "scan": 125100,
+          "save": -2223600,
+          "cpu_total": -2281600
+        }
+      }
+    },
+    "triangles-1000000": {
+      "spec": {
+        "objects": 1,
+        "triangles": 1000000,
+        "grid": [
+          1000,
+          500
+        ]
+      },
+      "samples": [
+        {
+          "version": "0.6.2",
+          "folder": "triangles-1000000/1/0.6.2",
+          "ns": {
+            "load": 99897500,
+            "scan": 176487500,
+            "save": 101235600,
+            "cpu_total": 377620600
+          },
+          "process_peak_bytes": {
+            "read": 189349888
+          },
+          "files": {
+            "source.mgb": "406da16209faecff187364dc7c055373c01f8eef0975fe2eb5815641427f3b9e",
+            "copy.mgb": "406da16209faecff187364dc7c055373c01f8eef0975fe2eb5815641427f3b9e"
+          },
+          "adapter": null,
+          "board_peak_mib": null,
+          "vram_status": "CPU only",
+          "render_status": "not requested",
+          "source_bytes": 60144720,
+          "query": {
+            "checked_vertices": 3,
+            "checked_faces": 2,
+            "max_component_error_mm": 0
+          },
+          "geometry": {
+            "scope": "source_to_saved_mgb",
+            "byte_identical": true,
+            "max_error_mm": 0
+          },
+          "status": "pass",
+          "ram_peak_bytes": 189349888
+        },
+        {
+          "version": "0.7.0",
+          "folder": "triangles-1000000/1/0.7.0",
+          "ns": {
+            "load": 98945500,
+            "scan": 169070100,
+            "save": 81743800,
+            "cpu_total": 349759400
+          },
+          "process_peak_bytes": {
+            "read": 141209600
+          },
+          "files": {
+            "source.mgb": "406da16209faecff187364dc7c055373c01f8eef0975fe2eb5815641427f3b9e",
+            "copy.mgb": "406da16209faecff187364dc7c055373c01f8eef0975fe2eb5815641427f3b9e"
+          },
+          "adapter": null,
+          "board_peak_mib": null,
+          "vram_status": "CPU only",
+          "render_status": "not requested",
+          "source_bytes": 60144720,
+          "query": {
+            "checked_vertices": 3,
+            "checked_faces": 2,
+            "max_component_error_mm": 0
+          },
+          "geometry": {
+            "scope": "source_to_saved_mgb",
+            "byte_identical": true,
+            "max_error_mm": 0
+          },
+          "status": "pass",
+          "ram_peak_bytes": 141209600
+        }
+      ],
+      "comparison": {
+        "status": "pass",
+        "equal": {
+          "adapter": true,
+          "files": true,
+          "query": true,
+          "geometry": true
+        },
+        "versions": {
+          "0.6.2": {
+            "ns": {
+              "load": {
+                "n": 1,
+                "p50": 99897500,
+                "p95": 99897500,
+                "total": 99897500
+              },
+              "scan": {
+                "n": 1,
+                "p50": 176487500,
+                "p95": 176487500,
+                "total": 176487500
+              },
+              "save": {
+                "n": 1,
+                "p50": 101235600,
+                "p95": 101235600,
+                "total": 101235600
+              },
+              "cpu_total": {
+                "n": 1,
+                "p50": 377620600,
+                "p95": 377620600,
+                "total": 377620600
+              }
+            },
+            "ram_peak_bytes": 189349888
+          },
+          "0.7.0": {
+            "ns": {
+              "load": {
+                "n": 1,
+                "p50": 98945500,
+                "p95": 98945500,
+                "total": 98945500
+              },
+              "scan": {
+                "n": 1,
+                "p50": 169070100,
+                "p95": 169070100,
+                "total": 169070100
+              },
+              "save": {
+                "n": 1,
+                "p50": 81743800,
+                "p95": 81743800,
+                "total": 81743800
+              },
+              "cpu_total": {
+                "n": 1,
+                "p50": 349759400,
+                "p95": 349759400,
+                "total": 349759400
+              }
+            },
+            "ram_peak_bytes": 141209600
+          }
+        },
+        "p50_delta_ns": {
+          "load": -952000,
+          "scan": -7417400,
+          "save": -19491800,
+          "cpu_total": -27861200
+        }
+      }
+    },
+    "objects-100": {
+      "spec": {
+        "objects": 100,
+        "triangles": 3200,
+        "grid": [
+          4,
+          4
+        ]
+      },
+      "samples": [
+        {
+          "version": "0.7.0",
+          "folder": "objects-100/1/0.7.0",
+          "ns": {
+            "load": 3665200,
+            "scan": 29168700,
+            "save": 3077200,
+            "cpu_total": 35911100
+          },
+          "process_peak_bytes": {
+            "read": 11448320
+          },
+          "files": {
+            "source.mgb": "0b3cf37405f7f4b9f4006e0497d532fb69a262d9db348087c9456ec4d6849073",
+            "copy.mgb": "0b3cf37405f7f4b9f4006e0497d532fb69a262d9db348087c9456ec4d6849073"
+          },
+          "adapter": null,
+          "board_peak_mib": null,
+          "vram_status": "CPU only",
+          "render_status": "not requested",
+          "source_bytes": 319488,
+          "query": {
+            "checked_objects": 100,
+            "max_component_error_mm": 0
+          },
+          "geometry": {
+            "scope": "source_to_saved_mgb",
+            "byte_identical": true,
+            "max_error_mm": 0
+          },
+          "status": "pass",
+          "ram_peak_bytes": 11448320
+        },
+        {
+          "version": "0.6.2",
+          "folder": "objects-100/1/0.6.2",
+          "ns": {
+            "load": 4108700,
+            "scan": 31089300,
+            "save": 3924600,
+            "cpu_total": 39122600
+          },
+          "process_peak_bytes": {
+            "read": 11620352
+          },
+          "files": {
+            "source.mgb": "0b3cf37405f7f4b9f4006e0497d532fb69a262d9db348087c9456ec4d6849073",
+            "copy.mgb": "0b3cf37405f7f4b9f4006e0497d532fb69a262d9db348087c9456ec4d6849073"
+          },
+          "adapter": null,
+          "board_peak_mib": null,
+          "vram_status": "CPU only",
+          "render_status": "not requested",
+          "source_bytes": 319488,
+          "query": {
+            "checked_objects": 100,
+            "max_component_error_mm": 0
+          },
+          "geometry": {
+            "scope": "source_to_saved_mgb",
+            "byte_identical": true,
+            "max_error_mm": 0
+          },
+          "status": "pass",
+          "ram_peak_bytes": 11620352
+        }
+      ],
+      "comparison": {
+        "status": "pass",
+        "equal": {
+          "adapter": true,
+          "files": true,
+          "query": true,
+          "geometry": true
+        },
+        "versions": {
+          "0.6.2": {
+            "ns": {
+              "load": {
+                "n": 1,
+                "p50": 4108700,
+                "p95": 4108700,
+                "total": 4108700
+              },
+              "scan": {
+                "n": 1,
+                "p50": 31089300,
+                "p95": 31089300,
+                "total": 31089300
+              },
+              "save": {
+                "n": 1,
+                "p50": 3924600,
+                "p95": 3924600,
+                "total": 3924600
+              },
+              "cpu_total": {
+                "n": 1,
+                "p50": 39122600,
+                "p95": 39122600,
+                "total": 39122600
+              }
+            },
+            "ram_peak_bytes": 11620352
+          },
+          "0.7.0": {
+            "ns": {
+              "load": {
+                "n": 1,
+                "p50": 3665200,
+                "p95": 3665200,
+                "total": 3665200
+              },
+              "scan": {
+                "n": 1,
+                "p50": 29168700,
+                "p95": 29168700,
+                "total": 29168700
+              },
+              "save": {
+                "n": 1,
+                "p50": 3077200,
+                "p95": 3077200,
+                "total": 3077200
+              },
+              "cpu_total": {
+                "n": 1,
+                "p50": 35911100,
+                "p95": 35911100,
+                "total": 35911100
+              }
+            },
+            "ram_peak_bytes": 11448320
+          }
+        },
+        "p50_delta_ns": {
+          "load": -443500,
+          "scan": -1920600,
+          "save": -847400,
+          "cpu_total": -3211500
+        }
+      }
+    },
+    "objects-1000": {
+      "spec": {
+        "objects": 1000,
+        "triangles": 32000,
+        "grid": [
+          4,
+          4
+        ]
+      },
+      "samples": [
+        {
+          "version": "0.6.2",
+          "folder": "objects-1000/1/0.6.2",
+          "ns": {
+            "load": 34683900,
+            "scan": 481124100,
+            "save": 16233000,
+            "cpu_total": 532041000
+          },
+          "process_peak_bytes": {
+            "read": 32829440
+          },
+          "files": {
+            "source.mgb": "a3508924aebf48bc52a274ca56bcb0515dbbc3d36ee395a551c9bd1f7971d0c6",
+            "copy.mgb": "a3508924aebf48bc52a274ca56bcb0515dbbc3d36ee395a551c9bd1f7971d0c6"
+          },
+          "adapter": null,
+          "board_peak_mib": null,
+          "vram_status": "CPU only",
+          "render_status": "not requested",
+          "source_bytes": 3202132,
+          "query": {
+            "checked_objects": 1000,
+            "max_component_error_mm": 0
+          },
+          "geometry": {
+            "scope": "source_to_saved_mgb",
+            "byte_identical": true,
+            "max_error_mm": 0
+          },
+          "status": "pass",
+          "ram_peak_bytes": 32829440
+        },
+        {
+          "version": "0.7.0",
+          "folder": "objects-1000/1/0.7.0",
+          "ns": {
+            "load": 30526300,
+            "scan": 274576100,
+            "save": 5596000,
+            "cpu_total": 310698400
+          },
+          "process_peak_bytes": {
+            "read": 23957504
+          },
+          "files": {
+            "source.mgb": "a3508924aebf48bc52a274ca56bcb0515dbbc3d36ee395a551c9bd1f7971d0c6",
+            "copy.mgb": "a3508924aebf48bc52a274ca56bcb0515dbbc3d36ee395a551c9bd1f7971d0c6"
+          },
+          "adapter": null,
+          "board_peak_mib": null,
+          "vram_status": "CPU only",
+          "render_status": "not requested",
+          "source_bytes": 3202132,
+          "query": {
+            "checked_objects": 1000,
+            "max_component_error_mm": 0
+          },
+          "geometry": {
+            "scope": "source_to_saved_mgb",
+            "byte_identical": true,
+            "max_error_mm": 0
+          },
+          "status": "pass",
+          "ram_peak_bytes": 23957504
+        }
+      ],
+      "comparison": {
+        "status": "pass",
+        "equal": {
+          "adapter": true,
+          "files": true,
+          "query": true,
+          "geometry": true
+        },
+        "versions": {
+          "0.6.2": {
+            "ns": {
+              "load": {
+                "n": 1,
+                "p50": 34683900,
+                "p95": 34683900,
+                "total": 34683900
+              },
+              "scan": {
+                "n": 1,
+                "p50": 481124100,
+                "p95": 481124100,
+                "total": 481124100
+              },
+              "save": {
+                "n": 1,
+                "p50": 16233000,
+                "p95": 16233000,
+                "total": 16233000
+              },
+              "cpu_total": {
+                "n": 1,
+                "p50": 532041000,
+                "p95": 532041000,
+                "total": 532041000
+              }
+            },
+            "ram_peak_bytes": 32829440
+          },
+          "0.7.0": {
+            "ns": {
+              "load": {
+                "n": 1,
+                "p50": 30526300,
+                "p95": 30526300,
+                "total": 30526300
+              },
+              "scan": {
+                "n": 1,
+                "p50": 274576100,
+                "p95": 274576100,
+                "total": 274576100
+              },
+              "save": {
+                "n": 1,
+                "p50": 5596000,
+                "p95": 5596000,
+                "total": 5596000
+              },
+              "cpu_total": {
+                "n": 1,
+                "p50": 310698400,
+                "p95": 310698400,
+                "total": 310698400
+              }
+            },
+            "ram_peak_bytes": 23957504
+          }
+        },
+        "p50_delta_ns": {
+          "load": -4157600,
+          "scan": -206548000,
+          "save": -10637000,
+          "cpu_total": -221342600
+        }
+      }
+    },
+    "texture-2048": {
+      "spec": {
+        "objects": 1,
+        "triangles": 2,
+        "texture_px": 2048
+      },
+      "samples": [
+        {
+          "version": "0.7.0",
+          "folder": "texture-2048/1/0.7.0",
+          "ns": {
+            "convert": 624532700,
+            "embed": 88187300,
+            "load": 21820100,
+            "scan": 289600,
+            "save": 11741700,
+            "cpu_total": 746571400,
+            "gpu_transfer": 1157895000
+          },
+          "process_peak_bytes": {
+            "create": 126091264,
+            "read": 34123776,
+            "gpu": 197758976
+          },
+          "files": {
+            "pixels.bmp": "e465666c033ea17a27c9abb32ee02870e11dd7f6be854d65b8273017200e6518",
+            "color.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554",
+            "source.mgb": "1650f2907793482b6e5381a7b3073343f91f8ce734f726accdb7f73883658266",
+            "copy.mgb": "1650f2907793482b6e5381a7b3073343f91f8ce734f726accdb7f73883658266",
+            "readback.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554"
+          },
+          "adapter": {
+            "actual": "hardware",
+            "debug_layer": false,
+            "device_id": 7298,
+            "feature_level": "11_0",
+            "name": "NVIDIA GeForce GTX 1050 Ti",
+            "requested": "hardware",
+            "vendor_id": 4318
+          },
+          "board_peak_mib": {
+            "GPU-ab7104ad-d288-4a88-71d2-1c9b6427a5e7": 1166
+          },
+          "vram_status": "sampled_board_total",
+          "render_status": "not requested",
+          "source_bytes": 12588748,
+          "query": {
+            "checked_faces": 2
+          },
+          "geometry": {
+            "scope": "source_to_saved_mgb",
+            "byte_identical": true,
+            "max_error_mm": 0
+          },
+          "gpu_process_memory": {
+            "pid": 17716,
+            "interval_ms": 50,
+            "counters": {
+              "Dedicated Usage": {
+                "pid_17716_luid_0x00000000_0x0000C7E3_phys_0": {
+                  "samples": 8,
+                  "peak_bytes": 24895488
+                }
+              },
+              "Shared Usage": {
+                "pid_17716_luid_0x00000000_0x0000C7E3_phys_0": {
+                  "samples": 8,
+                  "peak_bytes": 34480128
+                }
+              }
+            },
+            "errors": [],
+            "status": "sampled"
+          },
+          "transfer": {
+            "status": "pass",
+            "gpu": {
+              "dxgi": "DXGI_FORMAT(28)",
+              "estimated_bytes": 33554432,
+              "rows": 2048
+            },
+            "max_error_q32": 0
+          },
+          "status": "pass",
+          "ram_peak_bytes": 197758976
+        },
+        {
+          "version": "0.6.2",
+          "folder": "texture-2048/1/0.6.2",
+          "ns": {
+            "convert": 637989800,
+            "embed": 88760700,
+            "load": 23466200,
+            "scan": 322000,
+            "save": 16633200,
+            "cpu_total": 767171900,
+            "gpu_transfer": 1108739200
+          },
+          "process_peak_bytes": {
+            "create": 126050304,
+            "read": 46596096,
+            "gpu": 197959680
+          },
+          "files": {
+            "pixels.bmp": "e465666c033ea17a27c9abb32ee02870e11dd7f6be854d65b8273017200e6518",
+            "color.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554",
+            "source.mgb": "1650f2907793482b6e5381a7b3073343f91f8ce734f726accdb7f73883658266",
+            "copy.mgb": "1650f2907793482b6e5381a7b3073343f91f8ce734f726accdb7f73883658266",
+            "readback.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554"
+          },
+          "adapter": {
+            "actual": "hardware",
+            "debug_layer": false,
+            "device_id": 7298,
+            "feature_level": "11_0",
+            "name": "NVIDIA GeForce GTX 1050 Ti",
+            "requested": "hardware",
+            "vendor_id": 4318
+          },
+          "board_peak_mib": {
+            "GPU-ab7104ad-d288-4a88-71d2-1c9b6427a5e7": 1165
+          },
+          "vram_status": "sampled_board_total",
+          "render_status": "not requested",
+          "source_bytes": 12588748,
+          "query": {
+            "checked_faces": 2
+          },
+          "geometry": {
+            "scope": "source_to_saved_mgb",
+            "byte_identical": true,
+            "max_error_mm": 0
+          },
+          "gpu_process_memory": {
+            "pid": 21216,
+            "interval_ms": 50,
+            "counters": {
+              "Dedicated Usage": {
+                "pid_21216_luid_0x00000000_0x0000C7E3_phys_0": {
+                  "samples": 14,
+                  "peak_bytes": 24895488
+                }
+              },
+              "Shared Usage": {
+                "pid_21216_luid_0x00000000_0x0000C7E3_phys_0": {
+                  "samples": 14,
+                  "peak_bytes": 34480128
+                }
+              }
+            },
+            "errors": [],
+            "status": "sampled"
+          },
+          "transfer": {
+            "status": "pass",
+            "gpu": {
+              "dxgi": "DXGI_FORMAT(28)",
+              "estimated_bytes": 33554432,
+              "rows": 2048
+            },
+            "max_error_q32": 0
+          },
+          "status": "pass",
+          "ram_peak_bytes": 197959680
+        }
+      ],
+      "comparison": {
+        "status": "pass",
+        "equal": {
+          "adapter": true,
+          "files": true,
+          "query": true,
+          "geometry": true,
+          "transfer": true
+        },
+        "versions": {
+          "0.6.2": {
+            "ns": {
+              "convert": {
+                "n": 1,
+                "p50": 637989800,
+                "p95": 637989800,
+                "total": 637989800
+              },
+              "embed": {
+                "n": 1,
+                "p50": 88760700,
+                "p95": 88760700,
+                "total": 88760700
+              },
+              "load": {
+                "n": 1,
+                "p50": 23466200,
+                "p95": 23466200,
+                "total": 23466200
+              },
+              "scan": {
+                "n": 1,
+                "p50": 322000,
+                "p95": 322000,
+                "total": 322000
+              },
+              "save": {
+                "n": 1,
+                "p50": 16633200,
+                "p95": 16633200,
+                "total": 16633200
+              },
+              "cpu_total": {
+                "n": 1,
+                "p50": 767171900,
+                "p95": 767171900,
+                "total": 767171900
+              },
+              "gpu_transfer": {
+                "n": 1,
+                "p50": 1108739200,
+                "p95": 1108739200,
+                "total": 1108739200
+              }
+            },
+            "ram_peak_bytes": 197959680
+          },
+          "0.7.0": {
+            "ns": {
+              "convert": {
+                "n": 1,
+                "p50": 624532700,
+                "p95": 624532700,
+                "total": 624532700
+              },
+              "embed": {
+                "n": 1,
+                "p50": 88187300,
+                "p95": 88187300,
+                "total": 88187300
+              },
+              "load": {
+                "n": 1,
+                "p50": 21820100,
+                "p95": 21820100,
+                "total": 21820100
+              },
+              "scan": {
+                "n": 1,
+                "p50": 289600,
+                "p95": 289600,
+                "total": 289600
+              },
+              "save": {
+                "n": 1,
+                "p50": 11741700,
+                "p95": 11741700,
+                "total": 11741700
+              },
+              "cpu_total": {
+                "n": 1,
+                "p50": 746571400,
+                "p95": 746571400,
+                "total": 746571400
+              },
+              "gpu_transfer": {
+                "n": 1,
+                "p50": 1157895000,
+                "p95": 1157895000,
+                "total": 1157895000
+              }
+            },
+            "ram_peak_bytes": 197758976
+          }
+        },
+        "p50_delta_ns": {
+          "convert": -13457100,
+          "embed": -573400,
+          "load": -1646100,
+          "scan": -32400,
+          "save": -4891500,
+          "cpu_total": -20600500,
+          "gpu_transfer": 49155800
+        }
+      }
+    },
+    "texture-4096": {
+      "spec": {
+        "objects": 1,
+        "triangles": 2,
+        "texture_px": 4096
+      },
+      "samples": [
+        {
+          "version": "0.6.2",
+          "folder": "texture-4096/1/0.6.2",
+          "ns": {
+            "convert": 2447224300,
+            "embed": 247886100,
+            "load": 85640200,
+            "scan": 303000,
+            "save": 81483000,
+            "cpu_total": 2862536600,
+            "gpu_transfer": 3645176100
+          },
+          "process_peak_bytes": {
+            "create": 478425088,
+            "read": 159866880,
+            "gpu": 688635904
+          },
+          "files": {
+            "pixels.bmp": "68b6b70410b35bed9bc2869ff674f32cec6109e8c196836ef3fbd1a5a555e46a",
+            "color.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef",
+            "source.mgb": "19ac0df2f1e2a994d86406f59cf4c69200efceb9441579e48caa8388f3d64e09",
+            "copy.mgb": "19ac0df2f1e2a994d86406f59cf4c69200efceb9441579e48caa8388f3d64e09",
+            "readback.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef"
+          },
+          "adapter": {
+            "actual": "hardware",
+            "debug_layer": false,
+            "device_id": 7298,
+            "feature_level": "11_0",
+            "name": "NVIDIA GeForce GTX 1050 Ti",
+            "requested": "hardware",
+            "vendor_id": 4318
+          },
+          "board_peak_mib": {
+            "GPU-ab7104ad-d288-4a88-71d2-1c9b6427a5e7": 1213
+          },
+          "vram_status": "sampled_board_total",
+          "render_status": "not requested",
+          "source_bytes": 50345480,
+          "query": {
+            "checked_faces": 2
+          },
+          "geometry": {
+            "scope": "source_to_saved_mgb",
+            "byte_identical": true,
+            "max_error_mm": 0
+          },
+          "gpu_process_memory": {
+            "pid": 13296,
+            "interval_ms": 50,
+            "counters": {
+              "Dedicated Usage": {
+                "pid_13296_luid_0x00000000_0x0000C7E3_phys_0": {
+                  "samples": 52,
+                  "peak_bytes": 75427840
+                }
+              },
+              "Shared Usage": {
+                "pid_13296_luid_0x00000000_0x0000C7E3_phys_0": {
+                  "samples": 52,
+                  "peak_bytes": 135143424
+                }
+              }
+            },
+            "errors": [],
+            "status": "sampled"
+          },
+          "transfer": {
+            "status": "pass",
+            "gpu": {
+              "dxgi": "DXGI_FORMAT(28)",
+              "estimated_bytes": 134217728,
+              "rows": 4096
+            },
+            "max_error_q32": 0
+          },
+          "status": "pass",
+          "ram_peak_bytes": 688635904
+        },
+        {
+          "version": "0.7.0",
+          "folder": "texture-4096/1/0.7.0",
+          "ns": {
+            "convert": 2441146600,
+            "embed": 247485100,
+            "load": 83676800,
+            "scan": 286500,
+            "save": 64872800,
+            "cpu_total": 2837467800,
+            "gpu_transfer": 4052431700
+          },
+          "process_peak_bytes": {
+            "create": 478404608,
+            "read": 109654016,
+            "gpu": 688648192
+          },
+          "files": {
+            "pixels.bmp": "68b6b70410b35bed9bc2869ff674f32cec6109e8c196836ef3fbd1a5a555e46a",
+            "color.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef",
+            "source.mgb": "19ac0df2f1e2a994d86406f59cf4c69200efceb9441579e48caa8388f3d64e09",
+            "copy.mgb": "19ac0df2f1e2a994d86406f59cf4c69200efceb9441579e48caa8388f3d64e09",
+            "readback.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef"
+          },
+          "adapter": {
+            "actual": "hardware",
+            "debug_layer": false,
+            "device_id": 7298,
+            "feature_level": "11_0",
+            "name": "NVIDIA GeForce GTX 1050 Ti",
+            "requested": "hardware",
+            "vendor_id": 4318
+          },
+          "board_peak_mib": {
+            "GPU-ab7104ad-d288-4a88-71d2-1c9b6427a5e7": 1213
+          },
+          "vram_status": "sampled_board_total",
+          "render_status": "not requested",
+          "source_bytes": 50345480,
+          "query": {
+            "checked_faces": 2
+          },
+          "geometry": {
+            "scope": "source_to_saved_mgb",
+            "byte_identical": true,
+            "max_error_mm": 0
+          },
+          "gpu_process_memory": {
+            "pid": 25868,
+            "interval_ms": 50,
+            "counters": {
+              "Dedicated Usage": {
+                "pid_25868_luid_0x00000000_0x0000C7E3_phys_0": {
+                  "samples": 59,
+                  "peak_bytes": 75427840
+                }
+              },
+              "Shared Usage": {
+                "pid_25868_luid_0x00000000_0x0000C7E3_phys_0": {
+                  "samples": 59,
+                  "peak_bytes": 135143424
+                }
+              }
+            },
+            "errors": [],
+            "status": "sampled"
+          },
+          "transfer": {
+            "status": "pass",
+            "gpu": {
+              "dxgi": "DXGI_FORMAT(28)",
+              "estimated_bytes": 134217728,
+              "rows": 4096
+            },
+            "max_error_q32": 0
+          },
+          "status": "pass",
+          "ram_peak_bytes": 688648192
+        }
+      ],
+      "comparison": {
+        "status": "pass",
+        "equal": {
+          "adapter": true,
+          "files": true,
+          "query": true,
+          "geometry": true,
+          "transfer": true
+        },
+        "versions": {
+          "0.6.2": {
+            "ns": {
+              "convert": {
+                "n": 1,
+                "p50": 2447224300,
+                "p95": 2447224300,
+                "total": 2447224300
+              },
+              "embed": {
+                "n": 1,
+                "p50": 247886100,
+                "p95": 247886100,
+                "total": 247886100
+              },
+              "load": {
+                "n": 1,
+                "p50": 85640200,
+                "p95": 85640200,
+                "total": 85640200
+              },
+              "scan": {
+                "n": 1,
+                "p50": 303000,
+                "p95": 303000,
+                "total": 303000
+              },
+              "save": {
+                "n": 1,
+                "p50": 81483000,
+                "p95": 81483000,
+                "total": 81483000
+              },
+              "cpu_total": {
+                "n": 1,
+                "p50": 2862536600,
+                "p95": 2862536600,
+                "total": 2862536600
+              },
+              "gpu_transfer": {
+                "n": 1,
+                "p50": 3645176100,
+                "p95": 3645176100,
+                "total": 3645176100
+              }
+            },
+            "ram_peak_bytes": 688635904
+          },
+          "0.7.0": {
+            "ns": {
+              "convert": {
+                "n": 1,
+                "p50": 2441146600,
+                "p95": 2441146600,
+                "total": 2441146600
+              },
+              "embed": {
+                "n": 1,
+                "p50": 247485100,
+                "p95": 247485100,
+                "total": 247485100
+              },
+              "load": {
+                "n": 1,
+                "p50": 83676800,
+                "p95": 83676800,
+                "total": 83676800
+              },
+              "scan": {
+                "n": 1,
+                "p50": 286500,
+                "p95": 286500,
+                "total": 286500
+              },
+              "save": {
+                "n": 1,
+                "p50": 64872800,
+                "p95": 64872800,
+                "total": 64872800
+              },
+              "cpu_total": {
+                "n": 1,
+                "p50": 2837467800,
+                "p95": 2837467800,
+                "total": 2837467800
+              },
+              "gpu_transfer": {
+                "n": 1,
+                "p50": 4052431700,
+                "p95": 4052431700,
+                "total": 4052431700
+              }
+            },
+            "ram_peak_bytes": 688648192
+          }
+        },
+        "p50_delta_ns": {
+          "convert": -6077700,
+          "embed": -401000,
+          "load": -1963400,
+          "scan": -16500,
+          "save": -16610200,
+          "cpu_total": -25068800,
+          "gpu_transfer": 407255600
+        }
+      }
+    }
+  }
+}

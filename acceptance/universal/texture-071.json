@@ -1,0 +1,2282 @@
+[
+  {
+    "binaries": {
+      "0.6.2": {
+        "path": "mandrel-baseline-062.exe",
+        "version": "mandrel 0.6.2",
+        "sha256": "c84052e6483ff96fd93db82ca87342ee0e11de0f23923811a87ee063f5e5ad83"
+      },
+      "0.7.0": {
+        "path": "mandrel-baseline-070.exe",
+        "version": "mandrel 0.7.0",
+        "sha256": "a99de20dd80628c0ff0916e44710f861c9829de3dc7ea6c412a0d0fa9405365a"
+      }
+    },
+    "n": 4,
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 79 Stepping 1, GenuineIntel",
+    "python": "3.15.3",
+    "cases": {
+      "texture-2048": {
+        "spec": {
+          "texture_px": 2048
+        },
+        "comparison": {
+          "status": "pass",
+          "equal": {
+            "adapter": true,
+            "files": true,
+            "transfer": true,
+            "adapter_luid": true
+          },
+          "versions": {
+            "0.6.2": {
+              "ns": {
+                "cpu_png": {
+                  "n": 4,
+                  "p50": 642846800,
+                  "p95": 700378300,
+                  "total": 2669746000
+                },
+                "gpu_transfer": {
+                  "n": 4,
+                  "p50": 1150824200,
+                  "p95": 1187962400,
+                  "total": 4643198300
+                },
+                "readback": {
+                  "n": 4,
+                  "p50": 11685400,
+                  "p95": 12461800,
+                  "total": 47586200
+                },
+                "outside_readback": {
+                  "n": 4,
+                  "p50": 1139138800,
+                  "p95": 1175500600,
+                  "total": 4595612100
+                }
+              },
+              "ram_peak_bytes": 198062080,
+              "trace": "readback_only",
+              "video_memory_bytes": {
+                "dedicated_peak": {
+                  "n": 4,
+                  "p50": 24895488,
+                  "p95": 24895488,
+                  "total": 99581952
+                },
+                "shared_peak": {
+                  "n": 4,
+                  "p50": 34480128,
+                  "p95": 34480128,
+                  "total": 137920512
+                }
+              }
+            },
+            "0.7.0": {
+              "ns": {
+                "cpu_png": {
+                  "n": 4,
+                  "p50": 637587500,
+                  "p95": 696451200,
+                  "total": 2645390700
+                },
+                "gpu_transfer": {
+                  "n": 4,
+                  "p50": 1183978200,
+                  "p95": 1384533900,
+                  "total": 5007403300
+                },
+                "readback": {
+                  "n": 4,
+                  "p50": 12314600,
+                  "p95": 14921300,
+                  "total": 53081600
+                },
+                "outside_readback": {
+                  "n": 4,
+                  "p50": 1171663600,
+                  "p95": 1370669800,
+                  "total": 4954321700
+                }
+              },
+              "ram_peak_bytes": 197984256,
+              "trace": "readback_only",
+              "video_memory_bytes": {
+                "dedicated_peak": {
+                  "n": 4,
+                  "p50": 24895488,
+                  "p95": 24895488,
+                  "total": 99581952
+                },
+                "shared_peak": {
+                  "n": 4,
+                  "p50": 34480128,
+                  "p95": 34480128,
+                  "total": 137920512
+                }
+              }
+            }
+          },
+          "p50_delta_ns": {
+            "cpu_png": -5259300,
+            "gpu_transfer": 33154000,
+            "readback": 629200,
+            "outside_readback": 32524800
+          },
+          "paired_delta_ns": {
+            "cpu_png": {
+              "n": 4,
+              "p50": -15936200,
+              "p95": 47637200,
+              "total": -24355300
+            },
+            "gpu_transfer": {
+              "n": 4,
+              "p50": 46450700,
+              "p95": 233709700,
+              "total": 364205000
+            },
+            "readback": {
+              "n": 4,
+              "p50": 622300,
+              "p95": 2841600,
+              "total": 5495400
+            },
+            "outside_readback": {
+              "n": 4,
+              "p50": 45828400,
+              "p95": 231531000,
+              "total": 358709600
+            }
+          }
+        },
+        "samples": [
+          {
+            "version": "0.6.2",
+            "status": "pass",
+            "adapter": {
+              "actual": "hardware",
+              "debug_layer": false,
+              "device_id": 7298,
+              "feature_level": "11_0",
+              "name": "NVIDIA GeForce GTX 1050 Ti",
+              "requested": "hardware",
+              "vendor_id": 4318
+            },
+            "adapter_luid": "000000000000c7e3",
+            "trace": "readback_only",
+            "ns": {
+              "cpu_png": 642846800,
+              "gpu_transfer": 1150824200,
+              "readback": 11685400,
+              "outside_readback": 1139138800
+            },
+            "files": {
+              "color.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554",
+              "control.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554",
+              "readback.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554"
+            },
+            "transfer": {
+              "status": "pass",
+              "gpu": {
+                "dxgi": "DXGI_FORMAT(28)",
+                "estimated_bytes": 33554432,
+                "rows": 2048
+              },
+              "max_error_q32": 0
+            },
+            "video_memory_bytes": {
+              "dedicated_peak": 24895488,
+              "shared_peak": 34480128
+            }
+          },
+          {
+            "version": "0.7.0",
+            "status": "pass",
+            "adapter": {
+              "actual": "hardware",
+              "debug_layer": false,
+              "device_id": 7298,
+              "feature_level": "11_0",
+              "name": "NVIDIA GeForce GTX 1050 Ti",
+              "requested": "hardware",
+              "vendor_id": 4318
+            },
+            "adapter_luid": "000000000000c7e3",
+            "trace": "readback_only",
+            "ns": {
+              "cpu_png": 626910600,
+              "gpu_transfer": 1384533900,
+              "readback": 13864100,
+              "outside_readback": 1370669800
+            },
+            "files": {
+              "color.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554",
+              "control.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554",
+              "readback.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554"
+            },
+            "transfer": {
+              "status": "pass",
+              "gpu": {
+                "dxgi": "DXGI_FORMAT(28)",
+                "estimated_bytes": 33554432,
+                "rows": 2048
+              },
+              "max_error_q32": 0
+            },
+            "video_memory_bytes": {
+              "dedicated_peak": 24895488,
+              "shared_peak": 34480128
+            }
+          },
+          {
+            "version": "0.7.0",
+            "status": "pass",
+            "adapter": {
+              "actual": "hardware",
+              "debug_layer": false,
+              "device_id": 7298,
+              "feature_level": "11_0",
+              "name": "NVIDIA GeForce GTX 1050 Ti",
+              "requested": "hardware",
+              "vendor_id": 4318
+            },
+            "adapter_luid": "000000000000c7e3",
+            "trace": "readback_only",
+            "ns": {
+              "cpu_png": 696451200,
+              "gpu_transfer": 1262447900,
+              "readback": 14921300,
+              "outside_readback": 1247526600
+            },
+            "files": {
+              "color.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554",
+              "control.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554",
+              "readback.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554"
+            },
+            "transfer": {
+              "status": "pass",
+              "gpu": {
+                "dxgi": "DXGI_FORMAT(28)",
+                "estimated_bytes": 33554432,
+                "rows": 2048
+              },
+              "max_error_q32": 0
+            },
+            "video_memory_bytes": {
+              "dedicated_peak": 24895488,
+              "shared_peak": 34480128
+            }
+          },
+          {
+            "version": "0.6.2",
+            "status": "pass",
+            "adapter": {
+              "actual": "hardware",
+              "debug_layer": false,
+              "device_id": 7298,
+              "feature_level": "11_0",
+              "name": "NVIDIA GeForce GTX 1050 Ti",
+              "requested": "hardware",
+              "vendor_id": 4318
+            },
+            "adapter_luid": "000000000000c7e3",
+            "trace": "readback_only",
+            "ns": {
+              "cpu_png": 689716700,
+              "gpu_transfer": 1174419100,
+              "readback": 12079700,
+              "outside_readback": 1162339400
+            },
+            "files": {
+              "color.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554",
+              "control.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554",
+              "readback.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554"
+            },
+            "transfer": {
+              "status": "pass",
+              "gpu": {
+                "dxgi": "DXGI_FORMAT(28)",
+                "estimated_bytes": 33554432,
+                "rows": 2048
+              },
+              "max_error_q32": 0
+            },
+            "video_memory_bytes": {
+              "dedicated_peak": 24895488,
+              "shared_peak": 34480128
+            }
+          },
+          {
+            "version": "0.6.2",
+            "status": "pass",
+            "adapter": {
+              "actual": "hardware",
+              "debug_layer": false,
+              "device_id": 7298,
+              "feature_level": "11_0",
+              "name": "NVIDIA GeForce GTX 1050 Ti",
+              "requested": "hardware",
+              "vendor_id": 4318
+            },
+            "adapter_luid": "000000000000c7e3",
+            "trace": "readback_only",
+            "ns": {
+              "cpu_png": 700378300,
+              "gpu_transfer": 1129992600,
+              "readback": 11359300,
+              "outside_readback": 1118633300
+            },
+            "files": {
+              "color.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554",
+              "control.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554",
+              "readback.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554"
+            },
+            "transfer": {
+              "status": "pass",
+              "gpu": {
+                "dxgi": "DXGI_FORMAT(28)",
+                "estimated_bytes": 33554432,
+                "rows": 2048
+              },
+              "max_error_q32": 0
+            },
+            "video_memory_bytes": {
+              "dedicated_peak": 24895488,
+              "shared_peak": 34480128
+            }
+          },
+          {
+            "version": "0.7.0",
+            "status": "pass",
+            "adapter": {
+              "actual": "hardware",
+              "debug_layer": false,
+              "device_id": 7298,
+              "feature_level": "11_0",
+              "name": "NVIDIA GeForce GTX 1050 Ti",
+              "requested": "hardware",
+              "vendor_id": 4318
+            },
+            "adapter_luid": "000000000000c7e3",
+            "trace": "readback_only",
+            "ns": {
+              "cpu_png": 637587500,
+              "gpu_transfer": 1176443300,
+              "readback": 11981600,
+              "outside_readback": 1164461700
+            },
+            "files": {
+              "color.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554",
+              "control.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554",
+              "readback.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554"
+            },
+            "transfer": {
+              "status": "pass",
+              "gpu": {
+                "dxgi": "DXGI_FORMAT(28)",
+                "estimated_bytes": 33554432,
+                "rows": 2048
+              },
+              "max_error_q32": 0
+            },
+            "video_memory_bytes": {
+              "dedicated_peak": 24895488,
+              "shared_peak": 34480128
+            }
+          },
+          {
+            "version": "0.7.0",
+            "status": "pass",
+            "adapter": {
+              "actual": "hardware",
+              "debug_layer": false,
+              "device_id": 7298,
+              "feature_level": "11_0",
+              "name": "NVIDIA GeForce GTX 1050 Ti",
+              "requested": "hardware",
+              "vendor_id": 4318
+            },
+            "adapter_luid": "000000000000c7e3",
+            "trace": "readback_only",
+            "ns": {
+              "cpu_png": 684441400,
+              "gpu_transfer": 1183978200,
+              "readback": 12314600,
+              "outside_readback": 1171663600
+            },
+            "files": {
+              "color.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554",
+              "control.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554",
+              "readback.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554"
+            },
+            "transfer": {
+              "status": "pass",
+              "gpu": {
+                "dxgi": "DXGI_FORMAT(28)",
+                "estimated_bytes": 33554432,
+                "rows": 2048
+              },
+              "max_error_q32": 0
+            },
+            "video_memory_bytes": {
+              "dedicated_peak": 24895488,
+              "shared_peak": 34480128
+            }
+          },
+          {
+            "version": "0.6.2",
+            "status": "pass",
+            "adapter": {
+              "actual": "hardware",
+              "debug_layer": false,
+              "device_id": 7298,
+              "feature_level": "11_0",
+              "name": "NVIDIA GeForce GTX 1050 Ti",
+              "requested": "hardware",
+              "vendor_id": 4318
+            },
+            "adapter_luid": "000000000000c7e3",
+            "trace": "readback_only",
+            "ns": {
+              "cpu_png": 636804200,
+              "gpu_transfer": 1187962400,
+              "readback": 12461800,
+              "outside_readback": 1175500600
+            },
+            "files": {
+              "color.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554",
+              "control.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554",
+              "readback.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554"
+            },
+            "transfer": {
+              "status": "pass",
+              "gpu": {
+                "dxgi": "DXGI_FORMAT(28)",
+                "estimated_bytes": 33554432,
+                "rows": 2048
+              },
+              "max_error_q32": 0
+            },
+            "video_memory_bytes": {
+              "dedicated_peak": 24895488,
+              "shared_peak": 34480128
+            }
+          }
+        ]
+      },
+      "texture-4096": {
+        "spec": {
+          "texture_px": 4096
+        },
+        "comparison": {
+          "status": "pass",
+          "equal": {
+            "adapter": true,
+            "files": true,
+            "transfer": true,
+            "adapter_luid": true
+          },
+          "versions": {
+            "0.6.2": {
+              "ns": {
+                "cpu_png": {
+                  "n": 4,
+                  "p50": 2494100800,
+                  "p95": 2569224300,
+                  "total": 10062086000
+                },
+                "gpu_transfer": {
+                  "n": 4,
+                  "p50": 3683844200,
+                  "p95": 3791323500,
+                  "total": 14895921500
+                },
+                "readback": {
+                  "n": 4,
+                  "p50": 40418900,
+                  "p95": 40940300,
+                  "total": 162031800
+                },
+                "outside_readback": {
+                  "n": 4,
+                  "p50": 3642903900,
+                  "p95": 3751405100,
+                  "total": 14733889700
+                }
+              },
+              "ram_peak_bytes": 688836608,
+              "trace": "readback_only",
+              "video_memory_bytes": {
+                "dedicated_peak": {
+                  "n": 4,
+                  "p50": 75427840,
+                  "p95": 75427840,
+                  "total": 301711360
+                },
+                "shared_peak": {
+                  "n": 4,
+                  "p50": 135143424,
+                  "p95": 135143424,
+                  "total": 540573696
+                }
+              }
+            },
+            "0.7.0": {
+              "ns": {
+                "cpu_png": {
+                  "n": 4,
+                  "p50": 2573551000,
+                  "p95": 2640603500,
+                  "total": 10274500100
+                },
+                "gpu_transfer": {
+                  "n": 4,
+                  "p50": 3801474400,
+                  "p95": 4568429700,
+                  "total": 15965488900
+                },
+                "readback": {
+                  "n": 4,
+                  "p50": 40121500,
+                  "p95": 76186000,
+                  "total": 201596500
+                },
+                "outside_readback": {
+                  "n": 4,
+                  "p50": 3761352900,
+                  "p95": 4492243700,
+                  "total": 15763892400
+                }
+              },
+              "ram_peak_bytes": 688812032,
+              "trace": "readback_only",
+              "video_memory_bytes": {
+                "dedicated_peak": {
+                  "n": 4,
+                  "p50": 75427840,
+                  "p95": 75427840,
+                  "total": 301711360
+                },
+                "shared_peak": {
+                  "n": 4,
+                  "p50": 135143424,
+                  "p95": 135159808,
+                  "total": 540606464
+                }
+              }
+            }
+          },
+          "p50_delta_ns": {
+            "cpu_png": 79450200,
+            "gpu_transfer": 117630200,
+            "readback": -297400,
+            "outside_readback": 118449000
+          },
+          "paired_delta_ns": {
+            "cpu_png": {
+              "n": 4,
+              "p50": 71379200,
+              "p95": 123981500,
+              "total": 212414100
+            },
+            "gpu_transfer": {
+              "n": 4,
+              "p50": 32920800,
+              "p95": 884585500,
+              "total": 1069567400
+            },
+            "readback": {
+              "n": 4,
+              "p50": -632700,
+              "p95": 35245700,
+              "total": 39564700
+            },
+            "outside_readback": {
+              "n": 4,
+              "p50": 34395800,
+              "p95": 849339800,
+              "total": 1030002700
+            }
+          }
+        },
+        "samples": [
+          {
+            "version": "0.7.0",
+            "status": "pass",
+            "adapter": {
+              "actual": "hardware",
+              "debug_layer": false,
+              "device_id": 7298,
+              "feature_level": "11_0",
+              "name": "NVIDIA GeForce GTX 1050 Ti",
+              "requested": "hardware",
+              "vendor_id": 4318
+            },
+            "adapter_luid": "000000000000c7e3",
+            "trace": "readback_only",
+            "ns": {
+              "cpu_png": 2573551000,
+              "gpu_transfer": 3678943200,
+              "readback": 38943900,
+              "outside_readback": 3639999300
+            },
+            "files": {
+              "color.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef",
+              "control.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef",
+              "readback.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef"
+            },
+            "transfer": {
+              "status": "pass",
+              "gpu": {
+                "dxgi": "DXGI_FORMAT(28)",
+                "estimated_bytes": 134217728,
+                "rows": 4096
+              },
+              "max_error_q32": 0
+            },
+            "video_memory_bytes": {
+              "dedicated_peak": 75427840,
+              "shared_peak": 135159808
+            }
+          },
+          {
+            "version": "0.6.2",
+            "status": "pass",
+            "adapter": {
+              "actual": "hardware",
+              "debug_layer": false,
+              "device_id": 7298,
+              "feature_level": "11_0",
+              "name": "NVIDIA GeForce GTX 1050 Ti",
+              "requested": "hardware",
+              "vendor_id": 4318
+            },
+            "adapter_luid": "000000000000c7e3",
+            "trace": "readback_only",
+            "ns": {
+              "cpu_png": 2456300500,
+              "gpu_transfer": 3646022400,
+              "readback": 40418900,
+              "outside_readback": 3605603500
+            },
+            "files": {
+              "color.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef",
+              "control.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef",
+              "readback.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef"
+            },
+            "transfer": {
+              "status": "pass",
+              "gpu": {
+                "dxgi": "DXGI_FORMAT(28)",
+                "estimated_bytes": 134217728,
+                "rows": 4096
+              },
+              "max_error_q32": 0
+            },
+            "video_memory_bytes": {
+              "dedicated_peak": 75427840,
+              "shared_peak": 135143424
+            }
+          },
+          {
+            "version": "0.6.2",
+            "status": "pass",
+            "adapter": {
+              "actual": "hardware",
+              "debug_layer": false,
+              "device_id": 7298,
+              "feature_level": "11_0",
+              "name": "NVIDIA GeForce GTX 1050 Ti",
+              "requested": "hardware",
+              "vendor_id": 4318
+            },
+            "adapter_luid": "000000000000c7e3",
+            "trace": "readback_only",
+            "ns": {
+              "cpu_png": 2542460400,
+              "gpu_transfer": 3774731400,
+              "readback": 40754200,
+              "outside_readback": 3733977200
+            },
+            "files": {
+              "color.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef",
+              "control.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef",
+              "readback.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef"
+            },
+            "transfer": {
+              "status": "pass",
+              "gpu": {
+                "dxgi": "DXGI_FORMAT(28)",
+                "estimated_bytes": 134217728,
+                "rows": 4096
+              },
+              "max_error_q32": 0
+            },
+            "video_memory_bytes": {
+              "dedicated_peak": 75427840,
+              "shared_peak": 135143424
+            }
+          },
+          {
+            "version": "0.7.0",
+            "status": "pass",
+            "adapter": {
+              "actual": "hardware",
+              "debug_layer": false,
+              "device_id": 7298,
+              "feature_level": "11_0",
+              "name": "NVIDIA GeForce GTX 1050 Ti",
+              "requested": "hardware",
+              "vendor_id": 4318
+            },
+            "adapter_luid": "000000000000c7e3",
+            "trace": "readback_only",
+            "ns": {
+              "cpu_png": 2442263300,
+              "gpu_transfer": 3801474400,
+              "readback": 40121500,
+              "outside_readback": 3761352900
+            },
+            "files": {
+              "color.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef",
+              "control.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef",
+              "readback.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef"
+            },
+            "transfer": {
+              "status": "pass",
+              "gpu": {
+                "dxgi": "DXGI_FORMAT(28)",
+                "estimated_bytes": 134217728,
+                "rows": 4096
+              },
+              "max_error_q32": 0
+            },
+            "video_memory_bytes": {
+              "dedicated_peak": 75427840,
+              "shared_peak": 135143424
+            }
+          },
+          {
+            "version": "0.7.0",
+            "status": "pass",
+            "adapter": {
+              "actual": "hardware",
+              "debug_layer": false,
+              "device_id": 7298,
+              "feature_level": "11_0",
+              "name": "NVIDIA GeForce GTX 1050 Ti",
+              "requested": "hardware",
+              "vendor_id": 4318
+            },
+            "adapter_luid": "000000000000c7e3",
+            "trace": "readback_only",
+            "ns": {
+              "cpu_png": 2640603500,
+              "gpu_transfer": 3916641600,
+              "readback": 46345100,
+              "outside_readback": 3870296500
+            },
+            "files": {
+              "color.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef",
+              "control.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef",
+              "readback.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef"
+            },
+            "transfer": {
+              "status": "pass",
+              "gpu": {
+                "dxgi": "DXGI_FORMAT(28)",
+                "estimated_bytes": 134217728,
+                "rows": 4096
+              },
+              "max_error_q32": 0
+            },
+            "video_memory_bytes": {
+              "dedicated_peak": 75427840,
+              "shared_peak": 135159808
+            }
+          },
+          {
+            "version": "0.6.2",
+            "status": "pass",
+            "adapter": {
+              "actual": "hardware",
+              "debug_layer": false,
+              "device_id": 7298,
+              "feature_level": "11_0",
+              "name": "NVIDIA GeForce GTX 1050 Ti",
+              "requested": "hardware",
+              "vendor_id": 4318
+            },
+            "adapter_luid": "000000000000c7e3",
+            "trace": "readback_only",
+            "ns": {
+              "cpu_png": 2569224300,
+              "gpu_transfer": 3791323500,
+              "readback": 39918400,
+              "outside_readback": 3751405100
+            },
+            "files": {
+              "color.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef",
+              "control.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef",
+              "readback.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef"
+            },
+            "transfer": {
+              "status": "pass",
+              "gpu": {
+                "dxgi": "DXGI_FORMAT(28)",
+                "estimated_bytes": 134217728,
+                "rows": 4096
+              },
+              "max_error_q32": 0
+            },
+            "video_memory_bytes": {
+              "dedicated_peak": 75427840,
+              "shared_peak": 135143424
+            }
+          },
+          {
+            "version": "0.6.2",
+            "status": "pass",
+            "adapter": {
+              "actual": "hardware",
+              "debug_layer": false,
+              "device_id": 7298,
+              "feature_level": "11_0",
+              "name": "NVIDIA GeForce GTX 1050 Ti",
+              "requested": "hardware",
+              "vendor_id": 4318
+            },
+            "adapter_luid": "000000000000c7e3",
+            "trace": "readback_only",
+            "ns": {
+              "cpu_png": 2494100800,
+              "gpu_transfer": 3683844200,
+              "readback": 40940300,
+              "outside_readback": 3642903900
+            },
+            "files": {
+              "color.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef",
+              "control.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef",
+              "readback.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef"
+            },
+            "transfer": {
+              "status": "pass",
+              "gpu": {
+                "dxgi": "DXGI_FORMAT(28)",
+                "estimated_bytes": 134217728,
+                "rows": 4096
+              },
+              "max_error_q32": 0
+            },
+            "video_memory_bytes": {
+              "dedicated_peak": 75427840,
+              "shared_peak": 135143424
+            }
+          },
+          {
+            "version": "0.7.0",
+            "status": "pass",
+            "adapter": {
+              "actual": "hardware",
+              "debug_layer": false,
+              "device_id": 7298,
+              "feature_level": "11_0",
+              "name": "NVIDIA GeForce GTX 1050 Ti",
+              "requested": "hardware",
+              "vendor_id": 4318
+            },
+            "adapter_luid": "000000000000c7e3",
+            "trace": "readback_only",
+            "ns": {
+              "cpu_png": 2618082300,
+              "gpu_transfer": 4568429700,
+              "readback": 76186000,
+              "outside_readback": 4492243700
+            },
+            "files": {
+              "color.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef",
+              "control.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef",
+              "readback.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef"
+            },
+            "transfer": {
+              "status": "pass",
+              "gpu": {
+                "dxgi": "DXGI_FORMAT(28)",
+                "estimated_bytes": 134217728,
+                "rows": 4096
+              },
+              "max_error_q32": 0
+            },
+            "video_memory_bytes": {
+              "dedicated_peak": 75427840,
+              "shared_peak": 135143424
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "binaries": {
+      "0.7.0": {
+        "path": "mandrel-baseline-070.exe",
+        "version": "mandrel 0.7.0",
+        "sha256": "a99de20dd80628c0ff0916e44710f861c9829de3dc7ea6c412a0d0fa9405365a"
+      },
+      "0.7.1": {
+        "path": "mandrel.exe",
+        "version": "mandrel 0.7.1",
+        "sha256": "6398b9e1267bb28581bd32f3e36c8e263a763fe24edc8abab289465db2f336dd"
+      }
+    },
+    "n": 4,
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 79 Stepping 1, GenuineIntel",
+    "python": "3.15.3",
+    "cases": {
+      "texture-2048": {
+        "spec": {
+          "texture_px": 2048
+        },
+        "comparison": {
+          "status": "pass",
+          "equal": {
+            "adapter": true,
+            "files": true,
+            "transfer": true,
+            "adapter_luid": true
+          },
+          "versions": {
+            "0.7.0": {
+              "ns": {
+                "cpu_png": {
+                  "n": 4,
+                  "p50": 628956400,
+                  "p95": 652435800,
+                  "total": 2532854500
+                },
+                "gpu_transfer": {
+                  "n": 4,
+                  "p50": 1129222700,
+                  "p95": 1200258000,
+                  "total": 4578819200
+                },
+                "readback": {
+                  "n": 4,
+                  "p50": 10864400,
+                  "p95": 11207100,
+                  "total": 43587700
+                },
+                "outside_readback": {
+                  "n": 4,
+                  "p50": 1118482500,
+                  "p95": 1189393600,
+                  "total": 4535231500
+                }
+              },
+              "ram_peak_bytes": 198029312,
+              "trace": "readback_only",
+              "video_memory_bytes": {
+                "dedicated_peak": {
+                  "n": 4,
+                  "p50": 24895488,
+                  "p95": 24895488,
+                  "total": 99581952
+                },
+                "shared_peak": {
+                  "n": 4,
+                  "p50": 34480128,
+                  "p95": 34480128,
+                  "total": 137920512
+                }
+              }
+            },
+            "0.7.1": {
+              "ns": {
+                "cpu_png": {
+                  "n": 4,
+                  "p50": 635726400,
+                  "p95": 648244600,
+                  "total": 2545701200
+                },
+                "gpu_transfer": {
+                  "n": 4,
+                  "p50": 1132187100,
+                  "p95": 1193180900,
+                  "total": 4578151700
+                },
+                "texture_read": {
+                  "n": 4,
+                  "p50": 6830200,
+                  "p95": 7061200,
+                  "total": 27536400
+                },
+                "texture_decode": {
+                  "n": 4,
+                  "p50": 41470000,
+                  "p95": 41906000,
+                  "total": 165718200
+                },
+                "texture_device": {
+                  "n": 4,
+                  "p50": 235263200,
+                  "p95": 245760700,
+                  "total": 954266500
+                },
+                "texture_allocate": {
+                  "n": 4,
+                  "p50": 821400,
+                  "p95": 968000,
+                  "total": 3358600
+                },
+                "texture_pack": {
+                  "n": 4,
+                  "p50": 78988600,
+                  "p95": 82797900,
+                  "total": 319370200
+                },
+                "texture_upload": {
+                  "n": 4,
+                  "p50": 5322200,
+                  "p95": 5666900,
+                  "total": 21765400
+                },
+                "readback_sync": {
+                  "n": 4,
+                  "p50": 5663500,
+                  "p95": 6120800,
+                  "total": 22674500
+                },
+                "readback_rows": {
+                  "n": 4,
+                  "p50": 5015300,
+                  "p95": 5129600,
+                  "total": 20219700
+                },
+                "readback": {
+                  "n": 4,
+                  "p50": 11438100,
+                  "p95": 11951800,
+                  "total": 45916800
+                },
+                "texture_verify_unpack": {
+                  "n": 4,
+                  "p50": 143510100,
+                  "p95": 144576900,
+                  "total": 573921500
+                },
+                "texture_encode": {
+                  "n": 4,
+                  "p50": 529722200,
+                  "p95": 582150400,
+                  "total": 2163079400
+                },
+                "texture_write": {
+                  "n": 4,
+                  "p50": 14408500,
+                  "p95": 14544500,
+                  "total": 57728600
+                },
+                "texture_report": {
+                  "n": 4,
+                  "p50": 29435500,
+                  "p95": 30044900,
+                  "total": 118875800
+                },
+                "texture_release": {
+                  "n": 4,
+                  "p50": 19365500,
+                  "p95": 21064600,
+                  "total": 79766400
+                },
+                "exchange_texture_input": {
+                  "n": 4,
+                  "p50": 21489000,
+                  "p95": 22108800,
+                  "total": 86810500
+                },
+                "exchange_texture_decode": {
+                  "n": 4,
+                  "p50": 41639800,
+                  "p95": 43292800,
+                  "total": 168092400
+                },
+                "exchange_texture_encode": {
+                  "n": 4,
+                  "p50": 533684700,
+                  "p95": 545978400,
+                  "total": 2141851600
+                },
+                "outside_readback": {
+                  "n": 4,
+                  "p50": 1120749000,
+                  "p95": 1181229100,
+                  "total": 4532234900
+                },
+                "texture_codec": {
+                  "n": 4,
+                  "p50": 571206900,
+                  "p95": 624056400,
+                  "total": 2328797600
+                },
+                "texture_disk": {
+                  "n": 4,
+                  "p50": 21144500,
+                  "p95": 21605700,
+                  "total": 85265000
+                },
+                "texture_other": {
+                  "n": 4,
+                  "p50": 10948400,
+                  "p95": 12834400,
+                  "total": 46847900
+                }
+              },
+              "ram_peak_bytes": 198090752,
+              "trace": "stages",
+              "video_memory_bytes": {
+                "dedicated_peak": {
+                  "n": 4,
+                  "p50": 24895488,
+                  "p95": 24895488,
+                  "total": 99581952
+                },
+                "dxgi_local_budget": {
+                  "n": 4,
+                  "p50": 3568723559,
+                  "p95": 3568723559,
+                  "total": 14274894236
+                },
+                "dxgi_local_headroom": {
+                  "n": 4,
+                  "p50": 3544495719,
+                  "p95": 3544495719,
+                  "total": 14177982876
+                },
+                "dxgi_local_usage": {
+                  "n": 4,
+                  "p50": 24227840,
+                  "p95": 24227840,
+                  "total": 96911360
+                },
+                "shared_peak": {
+                  "n": 4,
+                  "p50": 34480128,
+                  "p95": 34480128,
+                  "total": 137920512
+                }
+              }
+            }
+          },
+          "p50_delta_ns": {
+            "cpu_png": 6770000,
+            "gpu_transfer": 2964400,
+            "readback": 573700,
+            "outside_readback": 2266500
+          },
+          "paired_delta_ns": {
+            "cpu_png": {
+              "n": 4,
+              "p50": 1441700,
+              "p95": 13393200,
+              "total": 12846700
+            },
+            "gpu_transfer": {
+              "n": 4,
+              "p50": -7077100,
+              "p95": 12244200,
+              "total": -667500
+            },
+            "readback": {
+              "n": 4,
+              "p50": 231000,
+              "p95": 1087400,
+              "total": 2329100
+            },
+            "outside_readback": {
+              "n": 4,
+              "p50": -8164500,
+              "p95": 12013200,
+              "total": -2996600
+            }
+          }
+        },
+        "samples": [
+          {
+            "version": "0.7.0",
+            "status": "pass",
+            "adapter": {
+              "actual": "hardware",
+              "debug_layer": false,
+              "device_id": 7298,
+              "feature_level": "11_0",
+              "name": "NVIDIA GeForce GTX 1050 Ti",
+              "requested": "hardware",
+              "vendor_id": 4318
+            },
+            "adapter_luid": "000000000000c7e3",
+            "trace": "readback_only",
+            "ns": {
+              "cpu_png": 634284700,
+              "gpu_transfer": 1200258000,
+              "readback": 10864400,
+              "outside_readback": 1189393600
+            },
+            "files": {
+              "color.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554",
+              "control.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554",
+              "readback.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554"
+            },
+            "transfer": {
+              "status": "pass",
+              "gpu": {
+                "dxgi": "DXGI_FORMAT(28)",
+                "estimated_bytes": 33554432,
+                "rows": 2048
+              },
+              "max_error_q32": 0
+            },
+            "video_memory_bytes": {
+              "dedicated_peak": 24895488,
+              "shared_peak": 34480128
+            }
+          },
+          {
+            "version": "0.7.1",
+            "status": "pass",
+            "adapter": {
+              "actual": "hardware",
+              "debug_layer": false,
+              "device_id": 7298,
+              "feature_level": "11_0",
+              "name": "NVIDIA GeForce GTX 1050 Ti",
+              "requested": "hardware",
+              "vendor_id": 4318
+            },
+            "adapter_luid": "000000000000c7e3",
+            "trace": "stages",
+            "ns": {
+              "cpu_png": 635726400,
+              "gpu_transfer": 1193180900,
+              "texture_read": 6663000,
+              "texture_decode": 41906000,
+              "texture_device": 245760700,
+              "texture_allocate": 968000,
+              "texture_pack": 78210400,
+              "texture_upload": 5666900,
+              "readback_sync": 6120800,
+              "readback_rows": 5129600,
+              "readback": 11951800,
+              "texture_verify_unpack": 144576900,
+              "texture_encode": 582150400,
+              "texture_write": 14461300,
+              "texture_report": 29435500,
+              "texture_release": 19225900,
+              "exchange_texture_input": 21912700,
+              "exchange_texture_decode": 42212700,
+              "exchange_texture_encode": 533684700,
+              "outside_readback": 1181229100,
+              "texture_codec": 624056400,
+              "texture_disk": 21124300,
+              "texture_other": 12204100
+            },
+            "files": {
+              "color.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554",
+              "control.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554",
+              "readback.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554"
+            },
+            "transfer": {
+              "status": "pass",
+              "gpu": {
+                "dxgi": "DXGI_FORMAT(28)",
+                "estimated_bytes": 33554432,
+                "rows": 2048
+              },
+              "max_error_q32": 0
+            },
+            "video_memory_bytes": {
+              "dedicated_peak": 24895488,
+              "shared_peak": 34480128,
+              "dxgi_local_usage": 24227840,
+              "dxgi_local_budget": 3568723559,
+              "dxgi_local_headroom": 3544495719
+            }
+          },
+          {
+            "version": "0.7.1",
+            "status": "pass",
+            "adapter": {
+              "actual": "hardware",
+              "debug_layer": false,
+              "device_id": 7298,
+              "feature_level": "11_0",
+              "name": "NVIDIA GeForce GTX 1050 Ti",
+              "requested": "hardware",
+              "vendor_id": 4318
+            },
+            "adapter_luid": "000000000000c7e3",
+            "trace": "stages",
+            "ns": {
+              "cpu_png": 642349600,
+              "gpu_transfer": 1132831900,
+              "texture_read": 7061200,
+              "texture_decode": 41484700,
+              "texture_device": 235263200,
+              "texture_allocate": 830300,
+              "texture_pack": 82797900,
+              "texture_upload": 5575200,
+              "readback_sync": 5001500,
+              "readback_rows": 5015300,
+              "readback": 10732900,
+              "texture_verify_unpack": 143510100,
+              "texture_encode": 529722200,
+              "texture_write": 14544500,
+              "texture_report": 29384100,
+              "texture_release": 21064600,
+              "exchange_texture_input": 21489000,
+              "exchange_texture_decode": 41639800,
+              "exchange_texture_encode": 541968900,
+              "outside_readback": 1122099000,
+              "texture_codec": 571206900,
+              "texture_disk": 21605700,
+              "texture_other": 10861000
+            },
+            "files": {
+              "color.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554",
+              "control.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554",
+              "readback.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554"
+            },
+            "transfer": {
+              "status": "pass",
+              "gpu": {
+                "dxgi": "DXGI_FORMAT(28)",
+                "estimated_bytes": 33554432,
+                "rows": 2048
+              },
+              "max_error_q32": 0
+            },
+            "video_memory_bytes": {
+              "dedicated_peak": 24895488,
+              "shared_peak": 34480128,
+              "dxgi_local_usage": 24227840,
+              "dxgi_local_budget": 3568723559,
+              "dxgi_local_headroom": 3544495719
+            }
+          },
+          {
+            "version": "0.7.0",
+            "status": "pass",
+            "adapter": {
+              "actual": "hardware",
+              "debug_layer": false,
+              "device_id": 7298,
+              "feature_level": "11_0",
+              "name": "NVIDIA GeForce GTX 1050 Ti",
+              "requested": "hardware",
+              "vendor_id": 4318
+            },
+            "adapter_luid": "000000000000c7e3",
+            "trace": "readback_only",
+            "ns": {
+              "cpu_png": 628956400,
+              "gpu_transfer": 1129222700,
+              "readback": 10603100,
+              "outside_readback": 1118619600
+            },
+            "files": {
+              "color.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554",
+              "control.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554",
+              "readback.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554"
+            },
+            "transfer": {
+              "status": "pass",
+              "gpu": {
+                "dxgi": "DXGI_FORMAT(28)",
+                "estimated_bytes": 33554432,
+                "rows": 2048
+              },
+              "max_error_q32": 0
+            },
+            "video_memory_bytes": {
+              "dedicated_peak": 24895488,
+              "shared_peak": 34480128
+            }
+          },
+          {
+            "version": "0.7.0",
+            "status": "pass",
+            "adapter": {
+              "actual": "hardware",
+              "debug_layer": false,
+              "device_id": 7298,
+              "feature_level": "11_0",
+              "name": "NVIDIA GeForce GTX 1050 Ti",
+              "requested": "hardware",
+              "vendor_id": 4318
+            },
+            "adapter_luid": "000000000000c7e3",
+            "trace": "readback_only",
+            "ns": {
+              "cpu_png": 617177600,
+              "gpu_transfer": 1119942900,
+              "readback": 11207100,
+              "outside_readback": 1108735800
+            },
+            "files": {
+              "color.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554",
+              "control.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554",
+              "readback.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554"
+            },
+            "transfer": {
+              "status": "pass",
+              "gpu": {
+                "dxgi": "DXGI_FORMAT(28)",
+                "estimated_bytes": 33554432,
+                "rows": 2048
+              },
+              "max_error_q32": 0
+            },
+            "video_memory_bytes": {
+              "dedicated_peak": 24895488,
+              "shared_peak": 34480128
+            }
+          },
+          {
+            "version": "0.7.1",
+            "status": "pass",
+            "adapter": {
+              "actual": "hardware",
+              "debug_layer": false,
+              "device_id": 7298,
+              "feature_level": "11_0",
+              "name": "NVIDIA GeForce GTX 1050 Ti",
+              "requested": "hardware",
+              "vendor_id": 4318
+            },
+            "adapter_luid": "000000000000c7e3",
+            "trace": "stages",
+            "ns": {
+              "cpu_png": 619380600,
+              "gpu_transfer": 1132187100,
+              "texture_read": 6982000,
+              "texture_decode": 41470000,
+              "texture_device": 233774900,
+              "texture_allocate": 821400,
+              "texture_pack": 79373300,
+              "texture_upload": 5322200,
+              "readback_sync": 5663500,
+              "readback_rows": 4983800,
+              "readback": 11438100,
+              "texture_verify_unpack": 143746100,
+              "texture_encode": 531894500,
+              "texture_write": 14408500,
+              "texture_report": 30011300,
+              "texture_release": 20110400,
+              "exchange_texture_input": 21300000,
+              "exchange_texture_decode": 40947100,
+              "exchange_texture_encode": 520219600,
+              "outside_readback": 1120749000,
+              "texture_codec": 573364500,
+              "texture_disk": 21390500,
+              "texture_other": 12834400
+            },
+            "files": {
+              "color.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554",
+              "control.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554",
+              "readback.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554"
+            },
+            "transfer": {
+              "status": "pass",
+              "gpu": {
+                "dxgi": "DXGI_FORMAT(28)",
+                "estimated_bytes": 33554432,
+                "rows": 2048
+              },
+              "max_error_q32": 0
+            },
+            "video_memory_bytes": {
+              "dedicated_peak": 24895488,
+              "shared_peak": 34480128,
+              "dxgi_local_usage": 24227840,
+              "dxgi_local_budget": 3568723559,
+              "dxgi_local_headroom": 3544495719
+            }
+          },
+          {
+            "version": "0.7.1",
+            "status": "pass",
+            "adapter": {
+              "actual": "hardware",
+              "debug_layer": false,
+              "device_id": 7298,
+              "feature_level": "11_0",
+              "name": "NVIDIA GeForce GTX 1050 Ti",
+              "requested": "hardware",
+              "vendor_id": 4318
+            },
+            "adapter_luid": "000000000000c7e3",
+            "trace": "stages",
+            "ns": {
+              "cpu_png": 648244600,
+              "gpu_transfer": 1119951800,
+              "texture_read": 6830200,
+              "texture_decode": 40857500,
+              "texture_device": 239467700,
+              "texture_allocate": 738900,
+              "texture_pack": 78988600,
+              "texture_upload": 5201100,
+              "readback_sync": 5888700,
+              "readback_rows": 5091000,
+              "readback": 11794000,
+              "texture_verify_unpack": 142088400,
+              "texture_encode": 519312300,
+              "texture_write": 14314300,
+              "texture_report": 30044900,
+              "texture_release": 19365500,
+              "exchange_texture_input": 22108800,
+              "exchange_texture_decode": 43292800,
+              "exchange_texture_encode": 545978400,
+              "outside_readback": 1108157800,
+              "texture_codec": 560169800,
+              "texture_disk": 21144500,
+              "texture_other": 10948400
+            },
+            "files": {
+              "color.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554",
+              "control.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554",
+              "readback.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554"
+            },
+            "transfer": {
+              "status": "pass",
+              "gpu": {
+                "dxgi": "DXGI_FORMAT(28)",
+                "estimated_bytes": 33554432,
+                "rows": 2048
+              },
+              "max_error_q32": 0
+            },
+            "video_memory_bytes": {
+              "dedicated_peak": 24895488,
+              "shared_peak": 34480128,
+              "dxgi_local_usage": 24227840,
+              "dxgi_local_budget": 3568723559,
+              "dxgi_local_headroom": 3544495719
+            }
+          },
+          {
+            "version": "0.7.0",
+            "status": "pass",
+            "adapter": {
+              "actual": "hardware",
+              "debug_layer": false,
+              "device_id": 7298,
+              "feature_level": "11_0",
+              "name": "NVIDIA GeForce GTX 1050 Ti",
+              "requested": "hardware",
+              "vendor_id": 4318
+            },
+            "adapter_luid": "000000000000c7e3",
+            "trace": "readback_only",
+            "ns": {
+              "cpu_png": 652435800,
+              "gpu_transfer": 1129395600,
+              "readback": 10913100,
+              "outside_readback": 1118482500
+            },
+            "files": {
+              "color.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554",
+              "control.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554",
+              "readback.png": "e38aac077d4e467ec2f0eb7ad2289778f3f5e3a111bc421167aaeccd3824f554"
+            },
+            "transfer": {
+              "status": "pass",
+              "gpu": {
+                "dxgi": "DXGI_FORMAT(28)",
+                "estimated_bytes": 33554432,
+                "rows": 2048
+              },
+              "max_error_q32": 0
+            },
+            "video_memory_bytes": {
+              "dedicated_peak": 24895488,
+              "shared_peak": 34480128
+            }
+          }
+        ]
+      },
+      "texture-4096": {
+        "spec": {
+          "texture_px": 4096
+        },
+        "comparison": {
+          "status": "pass",
+          "equal": {
+            "adapter": true,
+            "files": true,
+            "transfer": true,
+            "adapter_luid": true
+          },
+          "versions": {
+            "0.7.0": {
+              "ns": {
+                "cpu_png": {
+                  "n": 4,
+                  "p50": 2505322000,
+                  "p95": 2910470900,
+                  "total": 10402811100
+                },
+                "gpu_transfer": {
+                  "n": 4,
+                  "p50": 3977436400,
+                  "p95": 4303898200,
+                  "total": 16171045800
+                },
+                "readback": {
+                  "n": 4,
+                  "p50": 54785900,
+                  "p95": 70110600,
+                  "total": 229645500
+                },
+                "outside_readback": {
+                  "n": 4,
+                  "p50": 3907325800,
+                  "p95": 4241229000,
+                  "total": 15941400300
+                }
+              },
+              "ram_peak_bytes": 688865280,
+              "trace": "readback_only",
+              "video_memory_bytes": {
+                "dedicated_peak": {
+                  "n": 4,
+                  "p50": 75427840,
+                  "p95": 75427840,
+                  "total": 301711360
+                },
+                "shared_peak": {
+                  "n": 4,
+                  "p50": 135143424,
+                  "p95": 135159808,
+                  "total": 540590080
+                }
+              }
+            },
+            "0.7.1": {
+              "ns": {
+                "cpu_png": {
+                  "n": 4,
+                  "p50": 2500419900,
+                  "p95": 2547899900,
+                  "total": 10015405500
+                },
+                "gpu_transfer": {
+                  "n": 4,
+                  "p50": 3775539500,
+                  "p95": 3924106100,
+                  "total": 15325598200
+                },
+                "texture_read": {
+                  "n": 4,
+                  "p50": 25622900,
+                  "p95": 27014200,
+                  "total": 103700100
+                },
+                "texture_decode": {
+                  "n": 4,
+                  "p50": 169097400,
+                  "p95": 178383900,
+                  "total": 684409000
+                },
+                "texture_device": {
+                  "n": 4,
+                  "p50": 245520300,
+                  "p95": 257401200,
+                  "total": 1003091000
+                },
+                "texture_allocate": {
+                  "n": 4,
+                  "p50": 1055100,
+                  "p95": 1118800,
+                  "total": 4280900
+                },
+                "texture_pack": {
+                  "n": 4,
+                  "p50": 312909600,
+                  "p95": 328023100,
+                  "total": 1264397300
+                },
+                "texture_upload": {
+                  "n": 4,
+                  "p50": 20950700,
+                  "p95": 21356000,
+                  "total": 83849700
+                },
+                "readback_sync": {
+                  "n": 4,
+                  "p50": 21338000,
+                  "p95": 26955100,
+                  "total": 90179900
+                },
+                "readback_rows": {
+                  "n": 4,
+                  "p50": 20879000,
+                  "p95": 39662300,
+                  "total": 114425700
+                },
+                "readback": {
+                  "n": 4,
+                  "p50": 43292000,
+                  "p95": 67590500,
+                  "total": 208609500
+                },
+                "texture_verify_unpack": {
+                  "n": 4,
+                  "p50": 573289600,
+                  "p95": 589302500,
+                  "total": 2317930200
+                },
+                "texture_encode": {
+                  "n": 4,
+                  "p50": 2160724300,
+                  "p95": 2226494100,
+                  "total": 8684261600
+                },
+                "texture_write": {
+                  "n": 4,
+                  "p50": 57300000,
+                  "p95": 65606300,
+                  "total": 237005700
+                },
+                "texture_report": {
+                  "n": 4,
+                  "p50": 120006400,
+                  "p95": 122366800,
+                  "total": 484530100
+                },
+                "texture_release": {
+                  "n": 4,
+                  "p50": 21191700,
+                  "p95": 21373300,
+                  "total": 83661000
+                },
+                "exchange_texture_input": {
+                  "n": 4,
+                  "p50": 85015900,
+                  "p95": 94477800,
+                  "total": 355929500
+                },
+                "exchange_texture_decode": {
+                  "n": 4,
+                  "p50": 168887500,
+                  "p95": 179364400,
+                  "total": 693933300
+                },
+                "exchange_texture_encode": {
+                  "n": 4,
+                  "p50": 2089846900,
+                  "p95": 2136971300,
+                  "total": 8401215600
+                },
+                "outside_readback": {
+                  "n": 4,
+                  "p50": 3733337800,
+                  "p95": 3868580800,
+                  "total": 15116988700
+                },
+                "texture_codec": {
+                  "n": 4,
+                  "p50": 2326647900,
+                  "p95": 2395591500,
+                  "total": 9368670600
+                },
+                "texture_disk": {
+                  "n": 4,
+                  "p50": 84314200,
+                  "p95": 91011000,
+                  "total": 340705800
+                },
+                "texture_other": {
+                  "n": 4,
+                  "p50": 34676900,
+                  "p95": 56095700,
+                  "total": 165872100
+                }
+              },
+              "ram_peak_bytes": 688939008,
+              "trace": "stages",
+              "video_memory_bytes": {
+                "dedicated_peak": {
+                  "n": 4,
+                  "p50": 75427840,
+                  "p95": 75427840,
+                  "total": 301711360
+                },
+                "dxgi_local_budget": {
+                  "n": 4,
+                  "p50": 3568723559,
+                  "p95": 3568723559,
+                  "total": 14274894236
+                },
+                "dxgi_local_headroom": {
+                  "n": 4,
+                  "p50": 3494164071,
+                  "p95": 3494164071,
+                  "total": 13976656284
+                },
+                "dxgi_local_usage": {
+                  "n": 4,
+                  "p50": 74559488,
+                  "p95": 74559488,
+                  "total": 298237952
+                },
+                "shared_peak": {
+                  "n": 4,
+                  "p50": 135143424,
+                  "p95": 135143424,
+                  "total": 540573696
+                }
+              }
+            }
+          },
+          "p50_delta_ns": {
+            "cpu_png": -4902100,
+            "gpu_transfer": -201896900,
+            "readback": -11493900,
+            "outside_readback": -173988000
+          },
+          "paired_delta_ns": {
+            "cpu_png": {
+              "n": 4,
+              "p50": -12258900,
+              "p95": 42577900,
+              "total": -387405600
+            },
+            "gpu_transfer": {
+              "n": 4,
+              "p50": -201896900,
+              "p95": -103417000,
+              "total": -845447600
+            },
+            "readback": {
+              "n": 4,
+              "p50": 739400,
+              "p95": 4921300,
+              "total": -21036000
+            },
+            "outside_readback": {
+              "n": 4,
+              "p50": -173988000,
+              "p95": -104156400,
+              "total": -824411600
+            }
+          }
+        },
+        "samples": [
+          {
+            "version": "0.7.1",
+            "status": "pass",
+            "adapter": {
+              "actual": "hardware",
+              "debug_layer": false,
+              "device_id": 7298,
+              "feature_level": "11_0",
+              "name": "NVIDIA GeForce GTX 1050 Ti",
+              "requested": "hardware",
+              "vendor_id": 4318
+            },
+            "adapter_luid": "000000000000c7e3",
+            "trace": "stages",
+            "ns": {
+              "cpu_png": 2462554100,
+              "gpu_transfer": 3775539500,
+              "texture_read": 25622900,
+              "texture_decode": 165923600,
+              "texture_device": 245304900,
+              "texture_allocate": 1055100,
+              "texture_pack": 309392500,
+              "texture_upload": 21356000,
+              "readback_sync": 20476500,
+              "readback_rows": 20748700,
+              "readback": 42201700,
+              "texture_verify_unpack": 569445700,
+              "texture_encode": 2160724300,
+              "texture_write": 60348100,
+              "texture_report": 119972900,
+              "texture_release": 19769500,
+              "exchange_texture_input": 83466600,
+              "exchange_texture_decode": 166676300,
+              "exchange_texture_encode": 2073108600,
+              "outside_readback": 3733337800,
+              "texture_codec": 2326647900,
+              "texture_disk": 85971000,
+              "texture_other": 34422300
+            },
+            "files": {
+              "color.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef",
+              "control.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef",
+              "readback.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef"
+            },
+            "transfer": {
+              "status": "pass",
+              "gpu": {
+                "dxgi": "DXGI_FORMAT(28)",
+                "estimated_bytes": 134217728,
+                "rows": 4096
+              },
+              "max_error_q32": 0
+            },
+            "video_memory_bytes": {
+              "dedicated_peak": 75427840,
+              "shared_peak": 135143424,
+              "dxgi_local_usage": 74559488,
+              "dxgi_local_budget": 3568723559,
+              "dxgi_local_headroom": 3494164071
+            }
+          },
+          {
+            "version": "0.7.0",
+            "status": "pass",
+            "adapter": {
+              "actual": "hardware",
+              "debug_layer": false,
+              "device_id": 7298,
+              "feature_level": "11_0",
+              "name": "NVIDIA GeForce GTX 1050 Ti",
+              "requested": "hardware",
+              "vendor_id": 4318
+            },
+            "adapter_luid": "000000000000c7e3",
+            "trace": "readback_only",
+            "ns": {
+              "cpu_png": 2910470900,
+              "gpu_transfer": 3977436400,
+              "readback": 70110600,
+              "outside_readback": 3907325800
+            },
+            "files": {
+              "color.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef",
+              "control.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef",
+              "readback.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef"
+            },
+            "transfer": {
+              "status": "pass",
+              "gpu": {
+                "dxgi": "DXGI_FORMAT(28)",
+                "estimated_bytes": 134217728,
+                "rows": 4096
+              },
+              "max_error_q32": 0
+            },
+            "video_memory_bytes": {
+              "dedicated_peak": 75427840,
+              "shared_peak": 135143424
+            }
+          },
+          {
+            "version": "0.7.0",
+            "status": "pass",
+            "adapter": {
+              "actual": "hardware",
+              "debug_layer": false,
+              "device_id": 7298,
+              "feature_level": "11_0",
+              "name": "NVIDIA GeForce GTX 1050 Ti",
+              "requested": "hardware",
+              "vendor_id": 4318
+            },
+            "adapter_luid": "000000000000c7e3",
+            "trace": "readback_only",
+            "ns": {
+              "cpu_png": 2516790500,
+              "gpu_transfer": 4027523100,
+              "readback": 54785900,
+              "outside_readback": 3972737200
+            },
+            "files": {
+              "color.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef",
+              "control.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef",
+              "readback.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef"
+            },
+            "transfer": {
+              "status": "pass",
+              "gpu": {
+                "dxgi": "DXGI_FORMAT(28)",
+                "estimated_bytes": 134217728,
+                "rows": 4096
+              },
+              "max_error_q32": 0
+            },
+            "video_memory_bytes": {
+              "dedicated_peak": 75427840,
+              "shared_peak": 135159808
+            }
+          },
+          {
+            "version": "0.7.1",
+            "status": "pass",
+            "adapter": {
+              "actual": "hardware",
+              "debug_layer": false,
+              "device_id": 7298,
+              "feature_level": "11_0",
+              "name": "NVIDIA GeForce GTX 1050 Ti",
+              "requested": "hardware",
+              "vendor_id": 4318
+            },
+            "adapter_luid": "000000000000c7e3",
+            "trace": "stages",
+            "ns": {
+              "cpu_png": 2504531600,
+              "gpu_transfer": 3924106100,
+              "texture_read": 25404700,
+              "texture_decode": 169097400,
+              "texture_device": 257401200,
+              "texture_allocate": 1071700,
+              "texture_pack": 314072100,
+              "texture_upload": 20477800,
+              "readback_sync": 21410300,
+              "readback_rows": 33135700,
+              "readback": 55525300,
+              "texture_verify_unpack": 589302500,
+              "texture_encode": 2226494100,
+              "texture_write": 65606300,
+              "texture_report": 122184000,
+              "texture_release": 21373300,
+              "exchange_texture_input": 85015900,
+              "exchange_texture_decode": 179364400,
+              "exchange_texture_encode": 2101288800,
+              "outside_readback": 3868580800,
+              "texture_codec": 2395591500,
+              "texture_disk": 91011000,
+              "texture_other": 56095700
+            },
+            "files": {
+              "color.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef",
+              "control.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef",
+              "readback.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef"
+            },
+            "transfer": {
+              "status": "pass",
+              "gpu": {
+                "dxgi": "DXGI_FORMAT(28)",
+                "estimated_bytes": 134217728,
+                "rows": 4096
+              },
+              "max_error_q32": 0
+            },
+            "video_memory_bytes": {
+              "dedicated_peak": 75427840,
+              "shared_peak": 135143424,
+              "dxgi_local_usage": 74559488,
+              "dxgi_local_budget": 3568723559,
+              "dxgi_local_headroom": 3494164071
+            }
+          },
+          {
+            "version": "0.7.1",
+            "status": "pass",
+            "adapter": {
+              "actual": "hardware",
+              "debug_layer": false,
+              "device_id": 7298,
+              "feature_level": "11_0",
+              "name": "NVIDIA GeForce GTX 1050 Ti",
+              "requested": "hardware",
+              "vendor_id": 4318
+            },
+            "adapter_luid": "000000000000c7e3",
+            "trace": "stages",
+            "ns": {
+              "cpu_png": 2500419900,
+              "gpu_transfer": 3716916600,
+              "texture_read": 25658300,
+              "texture_decode": 171004100,
+              "texture_device": 245520300,
+              "texture_allocate": 1118800,
+              "texture_pack": 312909600,
+              "texture_upload": 20950700,
+              "readback_sync": 21338000,
+              "readback_rows": 20879000,
+              "readback": 43292000,
+              "texture_verify_unpack": 573289600,
+              "texture_encode": 2091186500,
+              "texture_write": 53751300,
+              "texture_report": 122366800,
+              "texture_release": 21191700,
+              "exchange_texture_input": 94477800,
+              "exchange_texture_decode": 168887500,
+              "exchange_texture_encode": 2089846900,
+              "outside_readback": 3673624600,
+              "texture_codec": 2262190600,
+              "texture_disk": 79409600,
+              "texture_other": 34676900
+            },
+            "files": {
+              "color.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef",
+              "control.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef",
+              "readback.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef"
+            },
+            "transfer": {
+              "status": "pass",
+              "gpu": {
+                "dxgi": "DXGI_FORMAT(28)",
+                "estimated_bytes": 134217728,
+                "rows": 4096
+              },
+              "max_error_q32": 0
+            },
+            "video_memory_bytes": {
+              "dedicated_peak": 75427840,
+              "shared_peak": 135143424,
+              "dxgi_local_usage": 74559488,
+              "dxgi_local_budget": 3568723559,
+              "dxgi_local_headroom": 3494164071
+            }
+          },
+          {
+            "version": "0.7.0",
+            "status": "pass",
+            "adapter": {
+              "actual": "hardware",
+              "debug_layer": false,
+              "device_id": 7298,
+              "feature_level": "11_0",
+              "name": "NVIDIA GeForce GTX 1050 Ti",
+              "requested": "hardware",
+              "vendor_id": 4318
+            },
+            "adapter_luid": "000000000000c7e3",
+            "trace": "readback_only",
+            "ns": {
+              "cpu_png": 2470227700,
+              "gpu_transfer": 3862188100,
+              "readback": 42079800,
+              "outside_readback": 3820108300
+            },
+            "files": {
+              "color.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef",
+              "control.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef",
+              "readback.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef"
+            },
+            "transfer": {
+              "status": "pass",
+              "gpu": {
+                "dxgi": "DXGI_FORMAT(28)",
+                "estimated_bytes": 134217728,
+                "rows": 4096
+              },
+              "max_error_q32": 0
+            },
+            "video_memory_bytes": {
+              "dedicated_peak": 75427840,
+              "shared_peak": 135143424
+            }
+          },
+          {
+            "version": "0.7.0",
+            "status": "pass",
+            "adapter": {
+              "actual": "hardware",
+              "debug_layer": false,
+              "device_id": 7298,
+              "feature_level": "11_0",
+              "name": "NVIDIA GeForce GTX 1050 Ti",
+              "requested": "hardware",
+              "vendor_id": 4318
+            },
+            "adapter_luid": "000000000000c7e3",
+            "trace": "readback_only",
+            "ns": {
+              "cpu_png": 2505322000,
+              "gpu_transfer": 4303898200,
+              "readback": 62669200,
+              "outside_readback": 4241229000
+            },
+            "files": {
+              "color.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef",
+              "control.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef",
+              "readback.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef"
+            },
+            "transfer": {
+              "status": "pass",
+              "gpu": {
+                "dxgi": "DXGI_FORMAT(28)",
+                "estimated_bytes": 134217728,
+                "rows": 4096
+              },
+              "max_error_q32": 0
+            },
+            "video_memory_bytes": {
+              "dedicated_peak": 75427840,
+              "shared_peak": 135143424
+            }
+          },
+          {
+            "version": "0.7.1",
+            "status": "pass",
+            "adapter": {
+              "actual": "hardware",
+              "debug_layer": false,
+              "device_id": 7298,
+              "feature_level": "11_0",
+              "name": "NVIDIA GeForce GTX 1050 Ti",
+              "requested": "hardware",
+              "vendor_id": 4318
+            },
+            "adapter_luid": "000000000000c7e3",
+            "trace": "stages",
+            "ns": {
+              "cpu_png": 2547899900,
+              "gpu_transfer": 3909036000,
+              "texture_read": 27014200,
+              "texture_decode": 178383900,
+              "texture_device": 254864600,
+              "texture_allocate": 1035300,
+              "texture_pack": 328023100,
+              "texture_upload": 21065200,
+              "readback_sync": 26955100,
+              "readback_rows": 39662300,
+              "readback": 67590500,
+              "texture_verify_unpack": 585892400,
+              "texture_encode": 2205856700,
+              "texture_write": 57300000,
+              "texture_report": 120006400,
+              "texture_release": 21326500,
+              "exchange_texture_input": 92969200,
+              "exchange_texture_decode": 179005100,
+              "exchange_texture_encode": 2136971300,
+              "outside_readback": 3841445500,
+              "texture_codec": 2384240600,
+              "texture_disk": 84314200,
+              "texture_other": 40677200
+            },
+            "files": {
+              "color.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef",
+              "control.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef",
+              "readback.png": "efc27d4cd0b24a6010884e051cc0b73c76d7ea9d924b3620cd8492a3f30e72ef"
+            },
+            "transfer": {
+              "status": "pass",
+              "gpu": {
+                "dxgi": "DXGI_FORMAT(28)",
+                "estimated_bytes": 134217728,
+                "rows": 4096
+              },
+              "max_error_q32": 0
+            },
+            "video_memory_bytes": {
+              "dedicated_peak": 75427840,
+              "shared_peak": 135143424,
+              "dxgi_local_usage": 74559488,
+              "dxgi_local_budget": 3568723559,
+              "dxgi_local_headroom": 3494164071
+            }
+          }
+        ]
+      }
+    }
+  }
+]
